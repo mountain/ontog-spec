@@ -30,19 +30,18 @@ reports
 
 一个名字空间必须恰有一个挂载根。各挂载根解析后不得相同或互相包含。目录缺失、越出部署根目录、通往挂载根的路径含符号链接、扫描遇到链接或特殊文件、挂载目录没有源文件，都须报错。递归扫描普通文件，跳过名字以点开头的条目和部署根目录自己的 `mounts.schemeta` 与 `libraries.schemeta`。其余文件必须是名为 `instance.kind` 的 UTF-8 源文件。说明和测试放在挂载范围之外。宿主必须保证加载期间读到一致的内容。
 
-## N3. 可移植布局
+## N3. 从文件名到全名
 
-普通目录只用于整理文件，不参与命名。以 `geo/cn` 挂载根为例。
+加载器必须把挂载的名字空间、一个斜杠和文件名 `instance.kind` 依次相接，得到源文件的逻辑全名。子目录只用于整理文件，不参与命名。以 `geo/cn` 挂载根为例。
 
 | 相对路径 | 全名 |
 | --- | --- |
 | `regions/province.vocabulary` | `geo/cn/province.vocabulary` |
+| `jiangsu/suzhou/district.vocabulary` | `geo/cn/district.vocabulary` |
 | `jiangsu-suzhou-district.vocabulary` | `geo/cn/jiangsu-suzhou-district.vocabulary` |
-| `@/jiangsu/suzhou/district.vocabulary` | `geo/cn/jiangsu-suzhou-district.vocabulary` |
+| `districts/jiangsu-suzhou-district.vocabulary` | `geo/cn/jiangsu-suzhou-district.vocabulary` |
 
-分发时优先用平铺文件名。为兼容分层布局，在挂载根的直接子目录 `@` 下，把后续各级目录名和实例名用连字符相接，种类不变。两个源文件对应同一全名时必须报错，所以上表末两行只能取其一。禁止按扫描次序决定取舍。
-
-在 POSIX 下，`@/` 可指名为 `@` 的目录，斜杠分隔路径成分。POSIX 的[可移植文件名字符集](https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap03.html)不含 `@`。这项目录约定不进入模板、导入或全名。可移植库包完全可以采用平铺文件。路径及各段的长度仍需满足目标宿主的限制。
+动态子表的文件名须写全 N5 所要求的实例名。末两行是同一张表的两种存放位置。若两处都存在，无论扫描次序如何，加载器都必须报告重名。N4 对 `imports.schemeta` 存放位置的规定仍然适用。
 
 ## N4. 可见名与导入
 

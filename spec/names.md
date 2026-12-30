@@ -30,19 +30,18 @@ If absent, mount `main` at `.`. If present, require at least one record. Resolve
 
 Each namespace MUST have one root, and the resolved roots MUST be disjoint, with neither equal nor nested directories. Reject missing roots, escapes, symbolic links on the way to a root, links and special files encountered in a scan, and mounts without sources. Recursively scan regular files. Skip dot-prefixed entries and the deployment's own `mounts.schemeta` and `libraries.schemeta`. Each remaining file MUST be a UTF-8 source named `instance.kind`. Keep documentation and tests outside the mount. Hosts MUST supply a consistent view while loading.
 
-## N3. Portable layout
+## N3. From filename to full name
 
-Ordinary folders organize files. They contribute no name segments. Within the `geo/cn` mount the following spellings illustrate the rule.
+For each source, the loader MUST join the mounted namespace, one slash and the filename `instance.kind`. Subdirectories organize files and contribute no part of the name. For example, under the `geo/cn` mount the following paths have these names.
 
 | Relative source | Full name |
 | --- | --- |
 | `regions/province.vocabulary` | `geo/cn/province.vocabulary` |
+| `jiangsu/suzhou/district.vocabulary` | `geo/cn/district.vocabulary` |
 | `jiangsu-suzhou-district.vocabulary` | `geo/cn/jiangsu-suzhou-district.vocabulary` |
-| `@/jiangsu/suzhou/district.vocabulary` | `geo/cn/jiangsu-suzhou-district.vocabulary` |
+| `districts/jiangsu-suzhou-district.vocabulary` | `geo/cn/jiangsu-suzhou-district.vocabulary` |
 
-Prefer the flat filename for interchange. As a compatibility layout, a directory named `@` directly under a mount joins the following directory atoms and the instance with hyphens. Keep the kind unchanged. Reject two sources for one full name, including the last two rows together. A loader MUST never choose by traversal order.
-
-On POSIX, `@/` can denote a directory named `@`. The slash separates path components. The [portable filename character set](https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap03.html) excludes `@`. The convention has no role in templates, imports or full names. A portable package can use flat files exclusively. Check path and component length limits on the target host.
+A dependent table must carry the full instance name required by N5 in its filename. The last two rows are alternative locations for that table. If both exist, the loader MUST reject the duplicate regardless of scan order. The location rule for `imports.schemeta` in N4 still applies.
 
 ## N4. Visible names and imports
 

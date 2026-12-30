@@ -16,7 +16,7 @@ Today's weather in {{p}-city:c}
 Rain in {{p}-city:c}, {province:p}.
 ~~~
 
-Follow [the import](conformance/corpus/reports/imports.schemeta) from `province` to [its vocabulary](conformance/corpus/labels/regions/province.vocabulary). If the province is Jiangsu, the next choice comes from [its cities](conformance/corpus/labels/jiangsu-city.vocabulary). A project can move those files by changing [its mounts](conformance/corpus/mounts.schemeta). The template stays the same.
+Follow [the import](conformance/corpus/reports/imports.schemeta) from `province` to [its vocabulary](conformance/corpus/labels/regions/province.vocabulary). If the province is Jiangsu, the next choice comes from [its cities](conformance/corpus/labels/jiangsu-city.vocabulary). Move a vocabulary within its mount and keep its filename. Neither the template nor the import changes. If the mount root moves, update [the mount record](conformance/corpus/mounts.schemeta).
 
 ## Read the draft
 
@@ -26,7 +26,7 @@ Follow [the import](conformance/corpus/reports/imports.schemeta) from `province`
 | [N1–N6 · Names and mounts](spec/names.md) | Logical identity, physical layout, imports, name resolution and interpretation |
 | [L1–L5 · Library references](spec/libraries.md) | Reusable packages, installation, dependency bindings and optional revision locks |
 | [Initial profile](profile/) | Six readable relation files used to interpret the examples |
-| [Conformance](conformance/README.md) | 44 positive and negative cases, their source trees and an adapter contract |
+| [Conformance](conformance/README.md) | 48 positive and negative cases, their source trees and an adapter contract |
 
 ## Check the examples
 

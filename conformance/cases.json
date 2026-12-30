@@ -254,7 +254,7 @@
     "first": "1 paths, mass 1/4"
   },
   {
-    "id": "N22-hierarchical",
+    "id": "N22-move-dependent-table",
     "argv": [
       "reverse",
       "weather",
@@ -265,10 +265,13 @@
     "move": [
       [
         "labels/jiangsu-suzhou-district.vocabulary",
-        "labels/@/jiangsu/suzhou/district.vocabulary"
+        "labels/districts/jiangsu-suzhou-district.vocabulary"
       ]
     ],
-    "first": "1 paths, mass 1/4"
+    "first": "1 paths, mass 1/4",
+    "contains": [
+      "geo/cn/jiangsu-suzhou-district.vocabulary"
+    ]
   },
   {
     "id": "N23-duplicate",
@@ -276,9 +279,9 @@
       "list"
     ],
     "write": {
-      "labels/@/jiangsu/city.vocabulary": "{word:zh}｜{word:en}\n\n甲\nA\n"
+      "labels/cities/jiangsu-city.vocabulary": "{word:zh}｜{word:en}\n\n甲\nA\n"
     },
-    "reject": "duplicate"
+    "reject": "duplicate geo/cn/jiangsu-city.vocabulary"
   },
   {
     "id": "N24-shadow",
@@ -417,6 +420,42 @@
     "first": "0 paths, mass 0"
   },
   {
+    "id": "N37-literal-filename",
+    "argv": [
+      "where",
+      "geo/cn",
+      "city"
+    ],
+    "write": {
+      "labels/@/jiangsu/city.vocabulary": "{word:zh}｜{word:en}\n\n甲\nA\n"
+    },
+    "first": "geo/cn/city.vocabulary"
+  },
+  {
+    "id": "N38-no-directory-prefix",
+    "argv": [
+      "list"
+    ],
+    "move": [
+      [
+        "labels/jiangsu-city.vocabulary",
+        "labels/@/jiangsu/city.vocabulary"
+      ]
+    ],
+    "reject": "geo/cn/jiangsu-city.vocabulary"
+  },
+  {
+    "id": "N39-duplicate-across-directories",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "labels/@/jiangsu/district.vocabulary": "{word:zh}｜{word:en}\n\n甲\nA\n",
+      "labels/regions/district.vocabulary": "{word:zh}｜{word:en}\n\n甲\nA\n"
+    },
+    "reject": "duplicate geo/cn/district.vocabulary"
+  },
+  {
     "id": "L01-pinned",
     "pin": true,
     "argv": [
@@ -505,19 +544,33 @@
     "pin": true,
     "argv": [
       "where",
-      "weather",
-      "province"
+      "geo/cn",
+      "jiangsu-city"
+    ],
+    "move": [
+      [
+        "labels/jiangsu-city.vocabulary",
+        "labels/@/jiangsu/jiangsu-city.vocabulary"
+      ],
+      [
+        "labels/jiangsu-suzhou-district.vocabulary",
+        "labels/districts/jiangsu-suzhou-district.vocabulary"
+      ]
+    ],
+    "first": "geo/cn/jiangsu-city.vocabulary"
+  },
+  {
+    "id": "L09-filename-changed",
+    "pin": true,
+    "argv": [
+      "list"
     ],
     "move": [
       [
         "labels/jiangsu-city.vocabulary",
         "labels/@/jiangsu/city.vocabulary"
-      ],
-      [
-        "labels/jiangsu-suzhou-district.vocabulary",
-        "labels/@/jiangsu/suzhou/district.vocabulary"
       ]
     ],
-    "first": "geo/cn/province.vocabulary"
+    "reject": "library content mismatch for geo/cn"
   }
 ]

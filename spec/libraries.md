@@ -65,7 +65,7 @@ The installer records the origin and exact revision as nonempty strings without 
 3. For each source feed two fields in order, full name in UTF-8 and original source bytes. Prefix **each** field with its byte length as an unsigned 64-bit big-endian integer. Add no separators or terminators.
 4. Write `sha256:` followed by the 64 lowercase hexadecimal digits of the result.
 
-Comments, BOM, line endings, spelling and record order count. Moving a mount, reordering mounts or flattening an equivalent `@/` path leaves this digest unchanged. [The standalone checker](../conformance/check.py) recomputes the five fixture digests.
+Comments, BOM, line endings, spelling and record order count. Moving or reordering mounts leaves the digest unchanged. Moving a source between visible directories within its mount also preserves the digest if the filename and bytes stay the same. Renaming the file changes the logical name covered by the digest. [The standalone checker](../conformance/check.py) recomputes the five fixture digests.
 
 ## L5. Upgrades and reproducibility
 

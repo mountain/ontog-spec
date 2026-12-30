@@ -80,8 +80,7 @@ def baseline():
             parts = path.relative_to(package).parts
             if any(p.startswith(".") for p in parts) or not path.is_file():
                 continue
-            name = "-".join(parts[1:]) if parts[0] == "@" else path.name
-            key = (space + "/" + name).encode("utf-8")
+            key = (space + "/" + path.name).encode("utf-8")
             if key in sources:
                 raise ValueError(f"duplicate source {key}")
             sources[key] = path.read_bytes()

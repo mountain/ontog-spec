@@ -16,7 +16,7 @@ Today's weather in {{p}-city:c}
 Rain in {{p}-city:c}, {province:p}.
 ~~~
 
-沿[导入关系](conformance/corpus/reports/imports.schemeta)可以从 `province` 找到[省份词表](conformance/corpus/labels/regions/province.vocabulary)。如果抽到江苏，下一步便从[江苏城市表](conformance/corpus/labels/jiangsu-city.vocabulary)抽取城市。移动这些文件只需调整[挂载关系](conformance/corpus/mounts.schemeta)，模板保持原样。
+沿[导入关系](conformance/corpus/reports/imports.schemeta)可以从 `province` 找到[省份词表](conformance/corpus/labels/regions/province.vocabulary)。如果抽到江苏，下一步便从[江苏城市表](conformance/corpus/labels/jiangsu-city.vocabulary)抽取城市。在同一挂载范围内移动词表，保留文件名，模板和导入关系就都不用改。若移动挂载根目录，更新[挂载记录](conformance/corpus/mounts.schemeta)即可。
 
 ## 阅读草案
 
@@ -26,7 +26,7 @@ Rain in {{p}-city:c}, {province:p}.
 | [N1–N6 · 名字与挂载](spec/names.zh-CN.md) | 逻辑身份、物理布局、导入、名字解析和解释规则 |
 | [L1–L5 · 库的引用](spec/libraries.zh-CN.md) | 库包复用、安装、依赖绑定和可选的版本锁定 |
 | [初始解释规则](profile/) | 用于解释示例的六份关系文件 |
-| [一致性用例](conformance/README.zh-CN.md) | 44 项正反用例、源文件及适配器约定 |
+| [一致性用例](conformance/README.zh-CN.md) | 48 项正反用例、源文件及适配器约定 |
 
 ## 检查示例
 

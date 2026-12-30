@@ -1,0 +1,8 @@
+{relation:sequence}｜{template:link}
+
+# Combine fragments before expanding the shared slots.
+sequence
+{text:before}｜{text:next}
+
+inline
+{text:before} · {text:next}

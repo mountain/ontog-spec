@@ -1,0 +1,523 @@
+[
+  {
+    "id": "N01-qualified",
+    "argv": [
+      "where",
+      "weather",
+      "province"
+    ],
+    "first": "geo/cn/province.vocabulary"
+  },
+  {
+    "id": "N02-ambiguous",
+    "argv": [
+      "where",
+      "geometry",
+      "chords"
+    ],
+    "reject": "ambiguous"
+  },
+  {
+    "id": "N03-explicit-kind",
+    "argv": [
+      "where",
+      "geometry",
+      "chords.law"
+    ],
+    "first": "geometry/chords.law"
+  },
+  {
+    "id": "N04-no-global-search",
+    "argv": [
+      "where",
+      "proof",
+      "province"
+    ],
+    "reject": "unbound name"
+  },
+  {
+    "id": "N05-no-path-reference",
+    "argv": [
+      "where",
+      "weather",
+      "../labels"
+    ],
+    "reject": "unbound name"
+  },
+  {
+    "id": "N06-identity-projection",
+    "argv": [
+      "run",
+      "weather",
+      "known"
+    ],
+    "exact": "ah-sz"
+  },
+  {
+    "id": "N07-repeated-members",
+    "argv": [
+      "reverse",
+      "geo/cn",
+      "weighted",
+      "zh",
+      "杭州"
+    ],
+    "first": "2 paths, mass 2/3"
+  },
+  {
+    "id": "N08-lexical-child",
+    "argv": [
+      "reverse",
+      "weather",
+      "place",
+      "zh",
+      "江苏苏州姑苏区"
+    ],
+    "first": "1 paths, mass 1/4",
+    "contains": [
+      "geo/cn/jiangsu-city.vocabulary",
+      "geo/cn/jiangsu-suzhou-district.vocabulary"
+    ]
+  },
+  {
+    "id": "N09-homonym",
+    "argv": [
+      "reverse",
+      "weather",
+      "place",
+      "zh",
+      "安徽宿州埇桥区"
+    ],
+    "first": "1 paths, mass 1/2",
+    "contains": [
+      "geo/cn/anhui-suzhou-district.vocabulary"
+    ]
+  },
+  {
+    "id": "N10-same-role",
+    "argv": [
+      "reverse",
+      "weather",
+      "double",
+      "zh",
+      "江苏与安徽"
+    ],
+    "first": "0 paths, mass 0"
+  },
+  {
+    "id": "N11-alias-probability",
+    "argv": [
+      "reverse",
+      "weather",
+      "double",
+      "zh",
+      "江苏与江苏"
+    ],
+    "first": "1 paths, mass 1/2"
+  },
+  {
+    "id": "N12-forward-binding",
+    "argv": [
+      "reverse",
+      "proof",
+      "forecast",
+      "zh",
+      "苏州今日天气｜江苏省苏州有雨。"
+    ],
+    "first": "1 paths, mass 1/2",
+    "contains": [
+      "weather/today.article",
+      "geo/cn/jiangsu-city.vocabulary"
+    ]
+  },
+  {
+    "id": "N13-hash",
+    "argv": [
+      "run",
+      "weather",
+      "hash"
+    ],
+    "exact": "# Heading\n\n#1b3548\n\n/199#"
+  },
+  {
+    "id": "N14-sequence",
+    "argv": [
+      "run",
+      "proof",
+      "chords"
+    ],
+    "contains": [
+      "math = {n:a} × {n:b} = {n:m}｜{n:c} × {n:x} = {n:m}"
+    ]
+  },
+  {
+    "id": "N15-imported-laws",
+    "argv": [
+      "run",
+      "proof",
+      "problem",
+      "42",
+      "a=4",
+      "b=9",
+      "c=3"
+    ],
+    "exact": "a = 4\nb = 9\nc = 3\nm = 36\nx = 12"
+  },
+  {
+    "id": "N16-reverse-order",
+    "argv": [
+      "run",
+      "proof",
+      "problem",
+      "42",
+      "a=4",
+      "b=9",
+      "c=3"
+    ],
+    "write": {
+      "problems/chords.law": "{template:zh}｜{template:math}\n\n{n:c} 与 {n:x} 的积为 {n:m}。\n{n:c} × {n:x} = {n:m}\n\n{n:a} 与 {n:b} 的积为 {n:m}。\n{n:a} × {n:b} = {n:m}\n"
+    },
+    "exact": "a = 4\nb = 9\nc = 3\nm = 36\nx = 12"
+  },
+  {
+    "id": "N17-conflict",
+    "argv": [
+      "run",
+      "proof",
+      "problem",
+      "42",
+      "a=4",
+      "b=9",
+      "c=5"
+    ],
+    "exact": "Conflict"
+  },
+  {
+    "id": "N18-incomplete",
+    "argv": [
+      "run",
+      "proof",
+      "problem",
+      "42",
+      "a=4",
+      "c=3"
+    ],
+    "reject": "underdetermined"
+  },
+  {
+    "id": "N19-inverse",
+    "argv": [
+      "run",
+      "geometry",
+      "chords.law",
+      "42",
+      "x=12",
+      "b=9",
+      "c=3"
+    ],
+    "exact": "a = 4\nb = 9\nc = 3\nm = 36\nx = 12"
+  },
+  {
+    "id": "N20-alias-operation",
+    "argv": [
+      "run",
+      "proof",
+      "problem",
+      "42",
+      "a=4",
+      "b=9"
+    ],
+    "write": {
+      "problems/imports.schemeta": "{name:local}｜{name:source}\n\ntimes\nmath/sum.predicate\n",
+      "problems/chords.law": "{template:zh}｜{template:math}\n\n{n:a} 与 {n:b} 的和为 {n:x}。\n{n:a} + {n:b} = {n:x}\n"
+    },
+    "exact": "a = 4\nb = 9\nx = 13"
+  },
+  {
+    "id": "N21-relocate",
+    "argv": [
+      "reverse",
+      "weather",
+      "place",
+      "zh",
+      "江苏苏州吴中区"
+    ],
+    "move": [
+      [
+        "labels",
+        "移动 地名"
+      ]
+    ],
+    "write": {
+      "mounts.schemeta": "{namespace:space}｜{directory:root}\n\nproof\nnotes\n\ngeometry\nproblems\n\nmath\nnumbers\n\nweather\nreports\n\ngeo/cn\n移动 地名\n"
+    },
+    "first": "1 paths, mass 1/4"
+  },
+  {
+    "id": "N22-hierarchical",
+    "argv": [
+      "reverse",
+      "weather",
+      "place",
+      "zh",
+      "江苏苏州吴中区"
+    ],
+    "move": [
+      [
+        "labels/jiangsu-suzhou-district.vocabulary",
+        "labels/@/jiangsu/suzhou/district.vocabulary"
+      ]
+    ],
+    "first": "1 paths, mass 1/4"
+  },
+  {
+    "id": "N23-duplicate",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "labels/@/jiangsu/city.vocabulary": "{word:zh}｜{word:en}\n\n甲\nA\n"
+    },
+    "reject": "duplicate"
+  },
+  {
+    "id": "N24-shadow",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "reports/province.vocabulary": "{word:zh}｜{word:en}\n\n甲\nA\n"
+    },
+    "reject": "conflicts with"
+  },
+  {
+    "id": "N25-missing-target",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "notes/imports.schemeta": "{name:local}｜{name:source}\n\nx\nmath/missing.predicate\n"
+    },
+    "reject": "unknown qualified definition"
+  },
+  {
+    "id": "N26-duplicate-import",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "reports/imports.schemeta": "{name:local}｜{name:source}\n\nprovince\ngeo/cn/province.vocabulary\n\nregion\ngeo/cn/province.vocabulary\n\ntown\ngeo/cn/cities.relation\n\nprovince\ngeo/cn/province.vocabulary\n"
+    },
+    "reject": "conflicts with"
+  },
+  {
+    "id": "N27-missing-child",
+    "argv": [
+      "list"
+    ],
+    "write": {},
+    "reject": "geo/cn/jiangsu-city.vocabulary",
+    "remove": [
+      "labels/jiangsu-city.vocabulary"
+    ]
+  },
+  {
+    "id": "N28-parent",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "mounts.schemeta": "{namespace:space}｜{directory:root}\n\na\n../labels\n"
+    },
+    "reject": "invalid relative directory"
+  },
+  {
+    "id": "N29-overlap",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "mounts.schemeta": "{namespace:space}｜{directory:root}\n\na\nlabels\n\nb\nlabels/regions\n"
+    },
+    "reject": "conflicting mounts"
+  },
+  {
+    "id": "N30-qualified-bypass",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "reports/direct.article": "{template:zh}｜{template:en}\n\n{geo/cn/province.vocabulary:p}\n{geo/cn/province.vocabulary:p}\n"
+    },
+    "reject": "Unknown class"
+  },
+  {
+    "id": "N31-reexport",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "notes/imports.schemeta": "{name:local}｜{name:source}\n\nx\nweather/province.vocabulary\n"
+    },
+    "reject": "unknown qualified definition"
+  },
+  {
+    "id": "N32-cyclic-parts",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "notes/parts.schemeta": "{relation:whole}｜{relation:part}\n\nschemeta\nfacts\n\nlaw\nloop\n\nloop\nlaw\n"
+    },
+    "reject": "cycle"
+  },
+  {
+    "id": "N33-sentence-dependency",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "reports/another.relation": "{known:c}。\n\n宿州。\n"
+    },
+    "reject": "expected a field dictionary"
+  },
+  {
+    "id": "N34-unknown-parent",
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "mounts.schemeta": "{namespace:space}｜{directory:root}\n\na\n/labels\n"
+    },
+    "reject": "invalid relative directory"
+  },
+  {
+    "id": "N35-inline-link",
+    "argv": [
+      "run",
+      "proof",
+      "chords"
+    ],
+    "write": {
+      "notes/parts.schemeta": "{relation:whole}｜{relation:part}\n\nschemeta\nfacts\n\nlaw\ninline\n"
+    },
+    "contains": [
+      "math = {n:a} × {n:b} = {n:m} · {n:c} × {n:x} = {n:m}"
+    ]
+  },
+  {
+    "id": "N36-identity-conflict",
+    "argv": [
+      "reverse",
+      "weather",
+      "today",
+      "zh",
+      "苏州今日天气｜安徽省宿州有雨。"
+    ],
+    "first": "0 paths, mass 0"
+  },
+  {
+    "id": "L01-pinned",
+    "pin": true,
+    "argv": [
+      "where",
+      "weather",
+      "province"
+    ],
+    "first": "geo/cn/province.vocabulary"
+  },
+  {
+    "id": "L02-relocated",
+    "pin": true,
+    "argv": [
+      "where",
+      "weather",
+      "province"
+    ],
+    "move": [
+      [
+        "labels",
+        "新目录"
+      ]
+    ],
+    "write": {
+      "mounts.schemeta": "{namespace:space}｜{directory:root}\n\ngeo/cn\n新目录\n\nweather\nreports\n\nmath\nnumbers\n\ngeometry\nproblems\n\nproof\nnotes\n"
+    },
+    "first": "geo/cn/province.vocabulary"
+  },
+  {
+    "id": "L03-altered-import",
+    "pin": true,
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "reports/imports.schemeta": "{name:local}｜{name:source}\n\nprovince\ngeo/cn/weighted.vocabulary\n\nregion\ngeo/cn/province.vocabulary\n\ntown\ngeo/cn/cities.relation\n"
+    },
+    "reject": "library content mismatch for weather"
+  },
+  {
+    "id": "L04-altered-content",
+    "pin": true,
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "labels/weighted.vocabulary": "{word:zh}｜{word:en}\n\n绍兴\nHangzhou\n\n绍兴\nHangzhou\n\n宁波\nNingbo\n"
+    },
+    "reject": "library content mismatch for geo/cn"
+  },
+  {
+    "id": "L05-duplicate",
+    "pin": true,
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "libraries.schemeta": "{namespace:space}｜{library:origin}｜{revision:revision}｜{digest:digest}\n\ngeo/cn\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:8d5e5fde34ba5f42e4a402d7434332c0c99b7ba22eb25f24c58f0498c50839a5\n\ngeometry\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:0fab01ad5514e3db8bca201a8868c0d4e6b37b72863703e797264f84962ecbc1\n\nmath\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:cc7bafe213f7f44e439ec2a5773863f0d898754318836714023c9e23182aa7a5\n\nproof\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:b905678d32ecf0ec22cc28bb8779337ab4a9fb574f53a8797ca63ea42262e547\n\nweather\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:a580bb9b36825b9fbae50fd0e8b8d877f6c04d113353f2d2071e12c546de3fe1\n\ngeo/cn\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:8d5e5fde34ba5f42e4a402d7434332c0c99b7ba22eb25f24c58f0498c50839a5\n"
+    },
+    "reject": "duplicate library pin"
+  },
+  {
+    "id": "L06-incomplete",
+    "pin": true,
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "libraries.schemeta": "{namespace:space}｜{library:origin}｜{revision:revision}｜{digest:digest}\n\ngeo/cn\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:8d5e5fde34ba5f42e4a402d7434332c0c99b7ba22eb25f24c58f0498c50839a5\n\ngeometry\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:0fab01ad5514e3db8bca201a8868c0d4e6b37b72863703e797264f84962ecbc1\n\nmath\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:cc7bafe213f7f44e439ec2a5773863f0d898754318836714023c9e23182aa7a5\n\nproof\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:b905678d32ecf0ec22cc28bb8779337ab4a9fb574f53a8797ca63ea42262e547\n"
+    },
+    "reject": "missing library pin"
+  },
+  {
+    "id": "L07-unknown",
+    "pin": true,
+    "argv": [
+      "list"
+    ],
+    "write": {
+      "libraries.schemeta": "{namespace:space}｜{library:origin}｜{revision:revision}｜{digest:digest}\n\ngeo/cn\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:8d5e5fde34ba5f42e4a402d7434332c0c99b7ba22eb25f24c58f0498c50839a5\n\ngeometry\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:0fab01ad5514e3db8bca201a8868c0d4e6b37b72863703e797264f84962ecbc1\n\nmath\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:cc7bafe213f7f44e439ec2a5773863f0d898754318836714023c9e23182aa7a5\n\nproof\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:b905678d32ecf0ec22cc28bb8779337ab4a9fb574f53a8797ca63ea42262e547\n\nweather\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:a580bb9b36825b9fbae50fd0e8b8d877f6c04d113353f2d2071e12c546de3fe1\n\nunmounted\nurn:ontog:wd1:example\nwd1-fixture-1\nsha256:8d5e5fde34ba5f42e4a402d7434332c0c99b7ba22eb25f24c58f0498c50839a5\n"
+    },
+    "reject": "unmounted library"
+  },
+  {
+    "id": "L08-equivalent-layout",
+    "pin": true,
+    "argv": [
+      "where",
+      "weather",
+      "province"
+    ],
+    "move": [
+      [
+        "labels/jiangsu-city.vocabulary",
+        "labels/@/jiangsu/city.vocabulary"
+      ],
+      [
+        "labels/jiangsu-suzhou-district.vocabulary",
+        "labels/@/jiangsu/suzhou/district.vocabulary"
+      ]
+    ],
+    "first": "geo/cn/province.vocabulary"
+  }
+]

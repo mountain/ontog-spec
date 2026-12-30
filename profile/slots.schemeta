@@ -1,0 +1,9 @@
+{kind:k}｜{role:r}
+
+# The first slot in the header has kind "kind" and role "k".
+kind
+k
+
+# The second has kind "role" and role "r".
+role
+r

@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+{province:p}{{p}-city:c}{{c}-district:d}
+{{c}-district:d}, {{p}-city:c}, {province:p}

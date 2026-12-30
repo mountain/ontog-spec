@@ -1,0 +1,3 @@
+{template:svg}
+
+<path stroke="#1b3548" d="M{p:A} L{p:C}"/>

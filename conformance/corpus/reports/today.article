@@ -1,0 +1,8 @@
+{template:zh}｜{template:en}
+
+# The first paragraph refers forward to p.
+{{p}-city:c}今日天气
+Today's weather in {{p}-city:c}
+
+{province:p}省{{p}-city:c}有雨。
+Rain in {{p}-city:c}, {province:p}.

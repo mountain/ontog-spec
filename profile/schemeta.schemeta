@@ -1,0 +1,6 @@
+{file:source}｜{text:pattern}
+
+# This row describes the catalog itself.
+# Other rows come directly from each file's first logical line.
+schemeta.schemeta
+{file:source}｜{text:pattern}

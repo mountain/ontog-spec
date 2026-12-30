@@ -1,0 +1,10 @@
+{name:local}｜{name:source}
+
+province
+geo/cn/province.vocabulary
+
+region
+geo/cn/province.vocabulary
+
+town
+geo/cn/cities.relation

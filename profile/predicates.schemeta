@@ -1,0 +1,21 @@
+{relation:conditions}｜{relation:predicate}
+
+# The names refer to existing OntoG dictionaries.
+conditions
+product
+
+conditions
+square
+
+conditions
+sum
+
+conditions
+ratio
+
+conditions
+range
+
+# A smaller vocabulary for the two-product example.
+products
+product

@@ -1,0 +1,37 @@
+# OntoG language specification
+
+[简体中文](README.zh-CN.md) · [Engine and demos](https://github.com/mountain/ontog) · [Standard library](https://github.com/mountain/ontog-stdlib) · [MIT](LICENSE)
+
+**Working Draft 1 · 2026-12-30.** English is the primary text. The Chinese edition uses the same section numbers. This draft is open for review. The released engine and the draft have different feature sets.
+
+An OntoG source describes a relation. Its first logical line describes one record. Its kind determines how the records combine. In [this weather article](conformance/corpus/reports/today.article) the two paragraphs share one city, and the two languages describe the same choice.
+
+~~~text
+{template:zh}｜{template:en}
+
+{{p}-city:c}今日天气
+Today's weather in {{p}-city:c}
+
+{province:p}省{{p}-city:c}有雨。
+Rain in {{p}-city:c}, {province:p}.
+~~~
+
+Follow [the import](conformance/corpus/reports/imports.schemeta) from `province` to [its vocabulary](conformance/corpus/labels/regions/province.vocabulary). If the province is Jiangsu, the next choice comes from [its cities](conformance/corpus/labels/jiangsu-city.vocabulary). A project can move those files by changing [its mounts](conformance/corpus/mounts.schemeta). The template stays the same.
+
+## Read the draft
+
+| Section | What it specifies |
+| --- | --- |
+| [C1–C8 · Core](spec/core.md) | Records, comments, shared roles, dependent selection, composition, sampling, replay and optional solvers |
+| [N1–N6 · Names and mounts](spec/names.md) | Logical identity, physical layout, imports, name resolution and interpretation |
+| [L1–L5 · Library references](spec/libraries.md) | Reusable packages, installation, dependency bindings and optional revision locks |
+| [Initial profile](profile/) | Six readable relation files used to interpret the examples |
+| [Conformance](conformance/README.md) | 44 positive and negative cases, their source trees and an adapter contract |
+
+## Check the examples
+
+~~~sh
+python3 conformance/check.py
+~~~
+
+This checks five baseline library digests and prepares the cases. To test an implementation, follow the [adapter instructions](conformance/README.md). Implementations should state which optional features they support. The examples are test data. Admission to the standard library is a separate editorial decision.

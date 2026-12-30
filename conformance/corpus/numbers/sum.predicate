@@ -1,0 +1,4 @@
+{template:zh}｜{template:math}
+
+{v:1} 与 {v:2} 的和为 {v:3}。
+{v:1} + {v:2} = {v:3}

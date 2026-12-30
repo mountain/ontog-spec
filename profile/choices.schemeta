@@ -1,0 +1,21 @@
+{relation:choice}｜{template:identity}
+
+# A repeated value at two positions gives two chances.
+alternatives
+{occurrence:index}
+
+# Equal identifiers name one candidate within the current group.
+by-province
+{province:p}
+
+by-city
+{city:c}
+
+by-district
+{district:d}
+
+by-edition
+{edition:edition}
+
+by-problem
+{exercise:problem}

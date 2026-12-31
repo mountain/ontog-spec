@@ -1,0 +1,23 @@
+no-shortcuts public=16 goals=138 splits=73 hits=24 bytes=298293
+Static basis matched, 13 fixed axioms, 168 proofs, 11 scoped essential hypotheses.
+16 public conclusions matched exactly, 103 Boolean valuations passed.
+Both verified 168 proofs, 60307 M0.7 steps.
+arithmetic public=65 goals=65 splits=0 hits=0 bytes=40613
+Static basis matched, 13 fixed axioms, 144 proofs, 11 scoped essential hypotheses.
+65 public conclusions matched exactly, 65 Boolean valuations passed.
+Both verified 144 proofs, 5788 M0.7 steps.
+pairs2 public=1 goals=7 splits=3 hits=0 bytes=19571
+Static basis matched, 13 fixed axioms, 22 proofs, 11 scoped essential hypotheses.
+1 public conclusions matched exactly, 16 Boolean valuations passed.
+Both verified 22 proofs, 3793 M0.7 steps.
+pairs4 public=1 goals=43 splits=29 hits=16 bytes=111306
+Static basis matched, 13 fixed axioms, 58 proofs, 11 scoped essential hypotheses.
+1 public conclusions matched exactly, 256 Boolean valuations passed.
+Both verified 58 proofs, 23820 M0.7 steps.
+pairs6 public=1 goals=187 splits=145 hits=104 bytes=636898
+Static basis matched, 13 fixed axioms, 202 proofs, 11 scoped essential hypotheses.
+1 public conclusions matched exactly, 4096 Boolean valuations passed.
+Both verified 202 proofs, 139844 M0.7 steps.
+a (a) requested counterexample [a=unmarked] unmarked != marked
+a ab requested counterexample [a=unmarked b=marked] unmarked != marked
+(ab(ab)c) () requested counterexample [a=unmarked b=unmarked c=unmarked] unmarked != marked

@@ -1,0 +1,71 @@
+claims.relation {
+    {name:claim}｜{form:left}｜{form:right}
+
+    # Arithmetic. An empty space is written as ε in a nonempty field.
+    a1
+    ()()
+    ()
+
+    a2
+    (())
+    ε
+
+    nested
+    (()())(((())()))
+    ()
+
+    # Chapter 6. The solver has no table of answers for these requests.
+    position
+    (({form:a}){form:a})
+    ε
+
+    transposition
+    (({form:a}{form:c})({form:b}{form:c}))
+    (({form:a})({form:b})){form:c}
+
+    c1-reflexion
+    ((a))
+    a
+
+    c2-generation
+    (ab)b
+    (a)b
+
+    c3-integration
+    ()a
+    ()
+
+    c4-occultation
+    ((a)b)a
+    a
+
+    c5-iteration
+    aa
+    a
+
+    c6-extension
+    ((a)(b))((a)b)
+    a
+
+    c7-echelon
+    (((a)b)c)
+    (ac)((b)c)
+
+    c8-modified-transposition
+    ((a)(br)(cr))
+    ((a)(b)(c))((a)(r))
+
+    c9-crosstransposition
+    (((a)(r))((b)(r))((x)r)((y)r))
+    ((r)ab)(rxy)
+
+    # A simultaneous substitution inside a boundary.
+    nested-substitution
+    (ab(ab)c)
+    ε
+
+    # Reordered grouping needs contextual equality.
+    commute-under
+    ((ab)c)
+    ((ba)c)
+}

@@ -1,0 +1,6 @@
+Static basis matched, 13 fixed axioms, 82 proofs, 11 scoped essential hypotheses.
+16 public conclusions matched exactly, 103 Boolean valuations passed.
+Both verifiers and M0.7 replay matched 82 theorem labels.
+All four controls behaved as expected, including axiom injection.
+m07 {'wall_ns': 24572313, 'verify_ns': 8348290, 'setup_ns': 13017643} peak KiB 4700
+proofscaffold {'wall_ns': 102040947} peak KiB 10488

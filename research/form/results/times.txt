@@ -1,0 +1,16 @@
+setup             447.155 us   1.52 MiB
+closed           7782.372 us  23.89 MiB inputs=23714 marked=16892
+parse-closed    18900.913 us   3.38 MiB inputs=23714 marked=16892
+select              0.205 us   1.51 MiB
+early               0.163 us   1.52 MiB
+arith              68.828 us   1.53 MiB goals=3 splits=0 hits=0 bytes=11889
+all              1300.525 us   1.90 MiB goals=52 splits=20 hits=4 bytes=89045
+cases            3854.667 us   2.18 MiB goals=138 splits=73 hits=24 bytes=298293
+c9                744.591 us   1.73 MiB goals=11 splits=7 hits=4 bytes=48101
+inactive          117.640 us   1.56 MiB goals=1 splits=0 hits=0 bytes=19073
+false              61.647 us   1.53 MiB
+pairs2            195.818 us   1.55 MiB goals=7 splits=3 hits=0 bytes=19571
+pairs4           1480.837 us   1.88 MiB goals=43 splits=29 hits=16 bytes=111306
+pairs6           9325.011 us   2.68 MiB goals=187 splits=145 hits=104 bytes=636898
+membership       1163.890 us   3.80 MiB
+ticket           1090.294 us   3.80 MiB

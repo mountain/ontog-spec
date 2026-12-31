@@ -1,0 +1,9 @@
+weighted | P(Hangzhou) = 2/3 | position counts [356, 337, 331]
+contracted | P(Hangzhou) = 1/2 | position counts [513, 511]
+scaled | P(Hangzhou) = 1/2 | position counts [182, 174, 164, 173, 180, 151]
+twice | P(Hangzhou) = 1/1 | position counts [513, 511]
+one | P(Hangzhou) = 1/1 | position counts [1024]
+5120 WD1 paired draws (1024 seeds per population), bilingual output, position, 624 words and cursor all matched.
+weighted -> contracted | same set true | same law false | same trace false | changed outputs 494, (bound,index) 1024, RNG states 331 of 1024
+scaled -> contracted | same set true | same law true | same trace false | changed outputs 321, (bound,index) 1024, RNG states 331 of 1024
+twice -> one | same set true | same law true | same trace false | changed outputs 0, (bound,index) 1024, RNG states 0 of 1024

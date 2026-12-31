@@ -41,3 +41,5 @@ python3 conformance/check.py
 [命名、单复数与 schema 迁移预演](research/naming/README.zh-CN.md)（非规范性）
 
 [R0 · 结构与集合的双向读写](research/r0/README.zh-CN.md)（非规范性研究）
+
+[F0 · 区分、指示与等式核验](research/form/README.zh-CN.md)（非规范性研究）

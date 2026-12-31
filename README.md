@@ -41,3 +41,5 @@ This checks five baseline library digests and prepares the cases. To test an imp
 [Research note · Naming and a staged schema migration](research/naming/README.md) (non-normative)
 
 [R0 · Reading and writing structured collections](research/r0/README.md) (non-normative)
+
+[F0 · Distinctions, indications and checked equations](research/form/README.md) (non-normative)

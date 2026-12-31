@@ -1,0 +1,173 @@
+# The two states belong to one boundary. A sign indicates a state.
+form.schema {
+    {relation:distinction}｜{relation:indication}｜{relation:crossing}｜{relation:signs}｜{relation:juxtaposition}｜{relation:simplification}｜{relation:branches}｜{relation:observation}
+
+    distinctions.relation
+    indications.relation
+    crossings.relation
+    signs.relation
+    together.relation
+    reductions.relation
+    cases.relation
+    readings.relation
+}
+
+# A boundary separates the finite domain. A missing row is an error.
+distinctions.relation {
+    {name:boundary}｜{city:point}｜{state:side}
+
+    zhejiang
+    hangzhou
+    marked
+
+    zhejiang
+    ningbo
+    marked
+
+    zhejiang
+    nanjing
+    unmarked
+
+    hangzhou
+    hangzhou
+    marked
+
+    hangzhou
+    ningbo
+    unmarked
+
+    hangzhou
+    nanjing
+    unmarked
+}
+
+# A role points to one side of an existing boundary.
+indications.relation {
+    {role:role}｜{name:boundary}｜{state:side}
+
+    a
+    zhejiang
+    marked
+
+    b
+    hangzhou
+    marked
+
+    c
+    hangzhou
+    unmarked
+}
+
+crossings.relation {
+    {state:from}｜{state:to}｜{theorem:by}
+
+    unmarked
+    marked
+    id
+
+    marked
+    unmarked
+    crossing
+}
+
+signs.relation {
+    {state:state}｜{form:sign}
+
+    unmarked
+    ε
+
+    marked
+    ()
+}
+
+together.relation {
+    {state:left}｜{state:right}｜{state:value}｜{theorem:by}
+
+    unmarked
+    unmarked
+    unmarked
+    unit
+
+    unmarked
+    marked
+    marked
+    left-unit
+
+    marked
+    unmarked
+    marked
+    unit
+
+    marked
+    marked
+    marked
+    calling
+}
+
+# Each reduction needs a proved identity. Position is one of the two initials.
+reductions.relation {
+    {form:before}｜{form:after}｜{theorem:by}
+
+    (){form:a}
+    ()
+    integrate
+
+    {form:a}()
+    ()
+    right-top
+
+    ε{form:a}
+    {form:a}
+    left-unit
+
+    {form:a}ε
+    {form:a}
+    unit
+
+    (({form:a}))
+    {form:a}
+    reflect
+
+    (({form:a}){form:a})
+    ε
+    J1
+
+    ({form:a}){form:a}
+    ()
+    position-open
+
+    {form:a}{form:a}
+    {form:a}
+    iterate
+
+    ({form:a}{form:b}){form:b}
+    ({form:a}){form:b}
+    generate
+}
+
+# The first counterexample wins. A proof requires all remaining branches.
+cases.relation {
+    {state:first}
+
+    unmarked
+
+    marked
+}
+
+readings.relation {
+    {name:observer}｜{reading:meaning}
+
+    membership
+    set
+
+    ticket
+    occurrence
+
+    by-name
+    group
+}
+
+# To measure case splitting alone, select this instead of reductions.relation.
+without-shortcuts.relation {
+    {form:before}｜{form:after}｜{theorem:by}
+}

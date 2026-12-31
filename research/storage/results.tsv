@@ -1,0 +1,12 @@
+case	plan	quote	inspected	moved	answer	cursor
+cold-small	fetch	7	3	3	0	-
+cold-full	scan	16	9	0	2	-
+warm-full	reuse	1	0	0	2	-
+warm-slice	combine(fetch,reuse)	9	3	3	2	-
+warm-first	reuse	1	0	0	5	-
+warm-other-version	scan	16	9	0	1	-
+guest-total	reuse	1	0	0	2	-
+no-scan	fetch	19	9	9	2	-
+new-price	scan	3	3	0	0	-
+prefix-only	combine(reuse,fetch)	9	0	0	5	-
+live	pull	6	6	0	5	6

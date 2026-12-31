@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OntoG · 0003 · Publication</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#183b35;font:16px/1.6 system-ui,"Noto Sans CJK SC",sans-serif}
+main{max-width:940px;margin:auto;padding:25px 24px 35px}header,.bar,.controls,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{padding-bottom:14px;border-bottom:1px solid #c7d3cd}header b{font-family:Georgia,serif;font-size:24px}small,.tag,.mono{font:14px/1.6 monospace}
+h1{font:500 clamp(27px,4.4vw,42px)/1.3 Georgia,"Noto Serif CJK SC",serif;margin:23px 0 8px}p{margin:8px 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+article{border-radius:14px;background:white;padding:18px;border:1px solid #d4dbd3;min-width:0}
+.candidate{background:#ebece4;border-style:dashed;border-color:#9caea2}
+h2{font-size:17px;margin:0}.tag{background:#e1f1e8;padding:3px 10px;border-radius:12px;color:#15513d}
+.candidate .tag{background:#faf3d9;color:#80481b}.body{font:500 26px/36px monospace;white-space:pre;min-height:120px;padding:6px 0}
+.fold .body{white-space:normal}.digits{display:grid;grid-template-columns:repeat(9,1fr);gap:3px;margin:8px 0 15px}
+.cell{text-align:center;font:15px/1.8 monospace;background:#eef2ee;border-radius:5px;color:#244b45}.cell small{display:block;font-size:11px;color:#5d756d}
+.cell.hit{background:#bde5da}.cell.changed{background:#ffe0a8;color:#663502}
+#preview:empty{padding:36px 0;color:#496159}.controls{margin:15px 0 8px;justify-content:flex-start}
+button,select{font:inherit;font-size:14px;border:1px solid #9cb2a6;color:inherit;padding:8px 13px;border-radius:7px;background:#fff;cursor:pointer}
+.controls>*{margin:3px 8px 3px 0}button.action:enabled{color:white;background:#106452;border-color:#106452}
+button:disabled,select:disabled{opacity:.45;cursor:default}button:focus-visible,select:focus-visible{outline:3px solid #ca8c3e}
+#status{margin:13px 0;min-height:2em}footer{border-top:1px solid #c7d3cd;margin-top:18px;padding-top:15px;font-size:14px}footer p{margin-bottom:4px}
+[lang=en] .zh,[lang=zh-CN] .en{display:none}
+@media(max-width:660px){.grid{grid-template-columns:1fr}main{padding:14px}.cell{font-size:13px}article{padding:13px}.body{font-size:22px;line-height:30px;min-height:98px}}
+</style>
+</head>
+<body>
+<main>
+<header><b>OntoG <small> / 0003</small></b><button id="lang">简体中文</button></header>
+<h1><span class="en">When does the next version become visible?</span><span class="zh">何时才能看见下一版？</span></h1>
+<p><span class="en">Edit one byte. Verify the candidate, then publish it. The reader sees only the current version.</span><span class="zh">改动一个字节，核验后再发布。读者只观察当前版本，候选区供实验者查看。</span></p>
+<div class="grid">
+<article><div class="bar"><h2><span class="en">Reader · current</span><span class="zh">读者 · 当前版本</span></h2><span class="tag" id="gen"></span></div><div id="frame"><div></div></div></article>
+<article class="candidate"><div class="bar"><h2><span class="en">Inspector · candidate</span><span class="zh">实验者 · 候选版本</span></h2><span class="tag" id="phase"></span></div><div id="preview"></div></article>
+</div>
+<div class="controls">
+<select id="edit" aria-label="Edit / 修改"><option value="7"></option><option value="6"></option></select>
+<button class="action" data-op="stage"></button><button class="action" data-op="verify"></button><button class="action" data-op="publish"></button><button data-op="discard"></button>
+<button id="reset"><span class="en">Reset</span><span class="zh">重置</span></button>
+</div>
+<div id="status" role="status"></div>
+<footer>
+<div class="row"><strong><span class="en">One more observation</span><span class="zh">换一种观察</span></strong>
+<label><input id="fold" type="checkbox"> <span class="en">Collapse whitespace</span><span class="zh">折叠空白</span></label></div>
+<p><span class="en">Change byte 6. The count and first LF stay equal while a letter changes. Collapse whitespace. The bytes stay equal while the line layout changes.</span><span class="zh">改第 6 号字节，计数和首个 LF 位置不变，字母变了。再折叠空白，字节完全相同，页面却重新分行。</span></p>
+<div class="mono" id="observation"></div>
+</footer>
+</main>
+<script id="rules" type="application/json">
+[["published","stage","read-current","staging"],
+ ["staging","verify","exact-update","ready"],
+ ["ready","publish","current-base","published"],
+ ["staging","discard","keep-current","published"],
+ ["ready","discard","keep-current","published"]]
+</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), rules=JSON.parse(el("rules").textContent);
+const buttons=Array.from(document.querySelectorAll("[data-op]"));
+const labels={stage:["Prepare","准备"],verify:["Verify","核验"],publish:["Publish","发布"],discard:["Discard","丢弃"]};
+let zh=navigator.language.startsWith("zh"), phase, current, pending;
+const pick=(en,cn)=>zh?cn:en;
+const text=bytes=>new TextDecoder("utf-8",{fatal:true}).decode(bytes);
+const summarize=bytes=>[bytes.filter(x=>x===10).length, bytes.indexOf(10)<0?bytes.length:bytes.indexOf(10)];
+function draw(o,changed){
+  const node=document.createElement("div");node.dataset.generation=o.g;
+  const body=document.createElement("div");body.className="body";
+  const span=document.createElement("span");span.textContent=text(o.bytes);body.append(span);
+  const digits=document.createElement("div");digits.className="digits";
+  o.bytes.forEach((x,i)=>{
+    const d=document.createElement("div"),small=document.createElement("small");
+    d.className="cell"+(i===changed?" changed":x===10?" hit":"");
+    small.textContent=i;d.append(small,x.toString(16).padStart(2,"0").toUpperCase());digits.append(d);
+  });
+  const out=document.createElement("div");out.className="mono";
+  out.textContent="g"+o.g+"   (count, prefix) = ("+summarize(o.bytes).join(", ")+")";
+  node.append(body,digits,out);return node;
+}
+function reset(){
+  phase="published";pending=null;
+  current={g:0,bytes:new TextEncoder().encode("A中B\nC\nD")};
+  el("edit").value="7";el("fold").checked=false;document.body.classList.remove("fold");
+  el("frame").firstChild.replaceWith(draw(current,-1));refresh();
+}
+function act(op){
+  const row=rules.find(r=>r[0]===phase&&r[1]===op);
+  if(!row)return false;
+  const guard=row[2];
+  if(guard==="read-current"){
+    const i=Number(el("edit").value),bytes=current.bytes.slice();
+    const v=i===7?(bytes[i]===10?46:10):(bytes[i]===67?69:67);
+    bytes[i]=v;pending={base:current.g,g:current.g+1,i,v,bytes};
+  }else if(guard==="exact-update"){
+    if(pending.base!==current.g||pending.bytes.length!==current.bytes.length||
+       !current.bytes.every((x,j)=>pending.bytes[j]===(j===pending.i?pending.v:x)))return false;
+    pending.node=draw(pending,pending.i);
+  }else if(guard==="current-base"){
+    if(pending.base!==current.g||!pending.node)return false;
+    el("frame").firstChild.replaceWith(pending.node);
+    current={g:pending.g,bytes:pending.bytes};pending=null;
+  }else if(guard==="keep-current")pending=null;
+  else return false;
+  phase=row[3];refresh();return true;
+}
+
+function lines(){
+  const rects=Array.from(document.querySelector("#frame .body span").getClientRects());
+  return new Set(rects.map(r=>Math.round(r.top))).size;
+}
+function observe(){
+  el("observation").textContent="white-space = "+(el("fold").checked?"normal":"pre")+
+    pick("    ·    text rows = ","    ·    文字行数 = ")+lines();
+}
+function refresh(){
+  document.documentElement.lang=zh?"zh-CN":"en";el("lang").textContent=zh?"English":"简体中文";
+  el("edit").options[0].textContent=pick("Byte ","字节 ")+ "7  ·  LF ⇄ .";
+  el("edit").options[1].textContent=pick("Byte ","字节 ")+ "6  ·  C ⇄ E";
+  el("edit").disabled=!!pending;
+  buttons.forEach(b=>{
+    const op=b.dataset.op;
+    b.textContent=pick(...labels[op]);
+    b.disabled=!rules.some(r=>r[0]===phase&&r[1]===op);
+  });
+  el("gen").textContent="g"+current.g;el("phase").textContent=phase;
+  el("preview").textContent="";
+  if(pending)el("preview").append(draw(pending,pending.i));
+  else el("preview").textContent=pick("No pending edit.","尚无待发布的改动。");
+  el("status").textContent=phase==="ready"?pick("Verified. The reader still sees the old version.","核验通过。读者仍看见旧版。"):
+    phase==="staging"?pick("The highlighted byte changed. Check all other bytes too.","高亮的字节改了，还要核对其余字节。"):
+    pick("The reader sees generation ","读者当前看见第 ")+current.g+pick("."," 代。");
+  observe();
+}
+el("lang").onclick=()=>{zh=!zh;refresh()};
+el("fold").onchange=()=>{document.body.classList.toggle("fold",el("fold").checked);observe()};
+buttons.forEach(b=>b.onclick=()=>act(b.dataset.op));el("reset").onclick=reset;
+window.addEventListener("resize",observe);
+function replay(){
+  const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+  const view=()=>document.querySelector("#frame .body").textContent;
+  reset();const old=el("frame").firstChild;
+  const observer=new MutationObserver(()=>{});observer.observe(el("frame"),{subtree:true,childList:true,characterData:true});
+  check(view()==="A中B\nC\nD"&&lines()===3,"initial state");
+  check(!act("publish")&&act("stage")&&!act("publish")&&act("discard"),"premature publication");
+  check(act("stage")&&act("verify")&&act("discard")&&el("frame").firstChild===old,"discard");
+  check(act("stage")&&act("verify")&&el("frame").firstChild===old&&observer.takeRecords().length===0,"private preparation");
+  check(act("publish")&&view()==="A中B\nC.D"&&lines()===2&&observer.takeRecords().length===1,"first replacement");
+  const before=summarize(current.bytes).join();el("edit").value="6";
+  check(act("stage")&&act("verify")&&act("publish")&&view()==="A中B\nE.D"&&observer.takeRecords().length===1,"second replacement");
+  check(summarize(current.bytes).join()===before&&lines()===2,"same summary");
+  observer.disconnect();const fixed=view();el("fold").click();
+  check(view()===fixed&&lines()===1,"CSS layout");
+  el("fold").click();check(lines()===2,"layout recovery");
+  reset();return "PASS 3/2/2/1/2";
+}
+if(location.hash==="#zh")zh=true;
+reset();
+if(location.hash==="#test"){
+  try{document.title=replay();el("status").textContent=document.title}
+  catch(e){document.title="FAIL "+e.message;el("status").textContent=document.title}
+}
+</script>
+</body>
+</html>

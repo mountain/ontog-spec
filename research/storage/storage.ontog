@@ -1,0 +1,401 @@
+# 0003. The schema names the relations used by the experiment.
+# 模式指明实验所用的关系。操作名是记录中的值。
+storage.schema {
+    {relation:storage}｜{relation:forms}｜{relation:offers}｜{relation:access}｜{relation:methods}｜{relation:cuts}｜{relation:summaries}｜{relation:joins}
+
+    placements.relation
+    interfaces.relation
+    capabilities.relation
+    permissions.relation
+    methods.relation
+    boundaries.relation
+    claims.relation
+    composition.relation
+}
+
+# Sizes come from the host. One stream reads the same initial bytes.
+# 长度由宿主提供。流从相同的初始字节开始。
+placements.relation {
+    {object:source}｜{version:revision}｜{form:as}｜{site:at}
+
+    notice
+    r1
+    rope
+    archive
+
+    notice
+    r2
+    rope
+    archive
+
+    live
+    r1
+    stream
+    channel
+}
+
+interfaces.relation {
+    {form:as}｜{protocol:under}
+
+    rope
+    snapshot.protocol
+
+    stream
+    sequential.protocol
+}
+
+snapshot.protocol {
+    {operation:ask}｜{observation:keep}｜{law:require}
+
+    count-lf
+    count
+    preserve
+
+    first-lf
+    offset
+    preserve
+}
+
+sequential.protocol {
+    {operation:ask}｜{observation:keep}｜{law:require}
+
+    consume-lf
+    offset-and-suffix
+    advance
+}
+
+# The host checks each obligation before admitting the method.
+# 宿主核对每种方法所负的义务。
+methods.relation {
+    {law:under}｜{operation:via}｜{obligation:check}
+
+    preserve
+    fetch
+    exact-copy
+
+    preserve
+    scan
+    same-query
+
+    preserve
+    reuse
+    exact-evidence
+
+    preserve
+    combine
+    ordered-cover
+
+    advance
+    pull
+    consume-prefix
+
+    deliver
+    transfer
+    byte-round-trip
+}
+
+# Quoted costs are examples, in abstract units. No clocks involved.
+# 示例报价按抽象单位计算，与机器时间无关。
+capabilities.relation {
+    {site:at}｜{operation:via}｜{cost:fixed}｜{cost:per-byte}
+
+    archive
+    fetch
+    1
+    2
+
+    archive
+    scan
+    7
+    1
+
+    archive
+    reuse
+    1
+    0
+
+    archive
+    combine
+    1
+    0
+
+    channel
+    pull
+    0
+    1
+}
+
+# Extents are public metadata. Only the total may be disclosed to a guest.
+# 区间边界公开。访客只可取得整个快照的总数。
+permissions.relation {
+    {role:holder}｜{operation:ask}｜{scope:extent}｜{operation:via}
+
+    owner
+    count-lf
+    range
+    fetch
+
+    owner
+    count-lf
+    range
+    scan
+
+    owner
+    count-lf
+    range
+    reuse
+
+    owner
+    count-lf
+    range
+    combine
+
+    owner
+    first-lf
+    range
+    fetch
+
+    owner
+    first-lf
+    range
+    scan
+
+    owner
+    first-lf
+    range
+    reuse
+
+    owner
+    first-lf
+    range
+    combine
+
+    owner
+    consume-lf
+    cursor
+    pull
+
+    guest
+    count-lf
+    whole
+    scan
+
+    guest
+    count-lf
+    whole
+    reuse
+
+    owner
+    summarize-lf
+    whole
+    fetch
+
+    owner
+    summarize-lf
+    whole
+    scan
+
+    owner
+    summarize-lf
+    whole
+    reuse
+
+    owner
+    write-read
+    whole
+    transfer
+}
+
+boundaries.relation {
+    {object:source}｜{version:revision}｜{number:cut}
+
+    notice
+    r1
+    4
+
+    notice
+    r2
+    4
+}
+
+# Candidate claims. The checker reconstructs both fields, including at the root.
+# 待核验的断言。两个字段都要重算，根节点也一样。
+claims.relation {
+    {claim:name}｜{object:source}｜{version:revision}｜{unit:by}｜{number:begin}｜{number:end}｜{law:reading}｜{number:count}｜{number:prefix}
+
+    opening
+    notice
+    r1
+    byte
+    0
+    4
+    lf-v1
+    0
+    4
+
+    ending
+    notice
+    r1
+    byte
+    4
+    9
+    lf-v1
+    2
+    1
+
+    whole
+    notice
+    r1
+    byte
+    0
+    9
+    lf-v1
+    2
+    5
+}
+
+composition.relation {
+    {claim:whole}｜{claim:left}｜{claim:right}
+
+    whole
+    opening
+    ending
+}
+
+# Measure each implementation of a declared operation on the same input.
+# 对同一输入，逐一测量操作所声明的各项实现。
+measurement.schema {
+    {relation:trials}｜{relation:contracts}
+
+    providers.relation
+    methods.relation
+}
+
+summary.protocol {
+    {operation:ask}｜{observation:keep}｜{law:require}
+
+    summarize-lf
+    count-and-prefix
+    preserve
+}
+
+transfer.protocol {
+    {operation:ask}｜{observation:keep}｜{law:require}
+
+    write-read
+    ordered-bytes
+    deliver
+}
+
+providers.relation {
+    {form:as}｜{protocol:under}｜{operation:ask}｜{operation:via}｜{provider:using}
+
+    array
+    summary.protocol
+    summarize-lf
+    scan
+    scalar
+
+    array
+    summary.protocol
+    summarize-lf
+    scan
+    word
+
+    array
+    summary.protocol
+    summarize-lf
+    scan
+    simd
+
+    array
+    summary.protocol
+    summarize-lf
+    reuse
+    checked-tree
+
+    file
+    summary.protocol
+    summarize-lf
+    fetch
+    buffered
+
+    file
+    summary.protocol
+    summarize-lf
+    fetch
+    direct
+
+    file-stream
+    transfer.protocol
+    write-read
+    transfer
+    file-copy
+
+    file-stream
+    sequential.protocol
+    consume-lf
+    pull
+    file-prefix
+
+    tcp-stream
+    transfer.protocol
+    write-read
+    transfer
+    tcp-copy
+
+    tcp-stream
+    sequential.protocol
+    consume-lf
+    pull
+    tcp-prefix
+
+    remote-array
+    summary.protocol
+    summarize-lf
+    fetch
+    tcp-fetch
+
+    remote-array
+    summary.protocol
+    summarize-lf
+    scan
+    tcp-scan
+
+    remote-array
+    summary.protocol
+    summarize-lf
+    reuse
+    tcp-reuse
+}
+
+# One visible generation and one private candidate. “Published” admits a new attempt.
+# 当前代可见，候选代私有。回到已发布状态后可以开始下一次尝试。
+publication.protocol {
+    {state:before}｜{operation:ask}｜{obligation:check}｜{state:after}
+
+    published
+    stage
+    read-current
+    staging
+
+    staging
+    verify
+    exact-update
+    ready
+
+    ready
+    publish
+    current-base
+    published
+
+    staging
+    discard
+    keep-current
+    published
+
+    ready
+    discard
+    keep-current
+    published
+}

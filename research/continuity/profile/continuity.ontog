@@ -1,0 +1,291 @@
+# O2. The rule tables never name an occurrence or a desired endpoint.
+continuity.schema {
+    {relation:snapshots}｜{relation:actions}｜{relation:ports}｜{relation:rewrites}｜{relation:composition}｜{relation:continuity}｜{relation:probes}｜{relation:experiments}
+
+    routes.relation
+    actions.relation
+    readings.relation
+    changes.relation
+    transitions.relation
+    inheritance.relation
+    calibrations.relation
+    trials.relation
+}
+
+# A path visits its snapshots in source order.
+routes.relation {
+    {path:route}｜{snapshot:visit}
+
+    cities
+    source
+
+    cities
+    sorted
+
+    cities
+    sorted
+
+    divisors
+    codes
+
+    divisors
+    codes
+
+    divisors
+    codes
+
+    forms
+    initial
+
+    forms
+    exchanged
+
+    forms
+    initial
+}
+
+# An event acts once on an entire batch.
+actions.relation {
+    {path:route}｜{event:letter}｜{transformation:apply}
+
+    cities
+    A
+    stable-sort
+
+    cities
+    B
+    reverse-ties
+
+    divisors
+    A
+    pass
+
+    divisors
+    B
+    invert-five
+
+    forms
+    A
+    change-indication
+
+    forms
+    B
+    rename-roles
+}
+
+# Conjoin field comparisons within a transformation.
+# Front and back are the ranks within a group of equal English spellings.
+readings.relation {
+    {transformation:name}｜{feature:read}｜{rule:via}｜{feature:write}
+
+    stable-sort
+    english
+    same
+    english
+
+    stable-sort
+    front
+    same
+    front
+
+    reverse-ties
+    english
+    same
+    english
+
+    reverse-ties
+    front
+    same
+    back
+
+    pass
+    first-five
+    same
+    first-five
+
+    pass
+    by-five
+    same
+    by-five
+
+    invert-five
+    first-five
+    same
+    first-five
+
+    invert-five
+    by-five
+    invert
+    by-five
+
+    change-indication
+    role
+    same
+    role
+
+    rename-roles
+    region
+    same
+    region
+}
+
+changes.relation {
+    {rule:name}｜{bit:before}｜{bit:after}
+
+    invert
+    0
+    1
+
+    invert
+    1
+    0
+}
+
+# Start at start. The next state carries information to the following step.
+transitions.relation {
+    {protocol:name}｜{state:before}｜{event:allow}｜{state:after}
+
+    free
+    start
+    A
+    start
+
+    free
+    start
+    B
+    start
+
+    reuse
+    start
+    A
+    after-a
+
+    reuse
+    start
+    B
+    after-b
+
+    reuse
+    after-a
+    A
+    after-a
+
+    reuse
+    after-b
+    B
+    after-b
+
+    alternate
+    start
+    A
+    after-a
+
+    alternate
+    start
+    B
+    after-b
+
+    alternate
+    after-a
+    B
+    after-b
+
+    alternate
+    after-b
+    A
+    after-a
+}
+
+# These premises are separate from the changes of representation.
+inheritance.relation {
+    {policy:name}｜{fate:allow}
+
+    carry
+    carry
+
+    open
+    carry
+
+    open
+    replace
+
+    replace
+    replace
+}
+
+# A device also processes a reference signal outside the catalogue.
+# Its readings constrain whole histories, never a particular item.
+calibrations.relation {
+    {experiment:log}｜{feature:channel}｜{stage:at}｜{bit:observed}
+
+    restored
+    by-five
+    0
+    0
+
+    restored
+    by-five
+    2
+    0
+
+    reversed
+    by-five
+    0
+    0
+
+    reversed
+    by-five
+    2
+    1
+
+    witnessed
+    by-five
+    0
+    0
+
+    witnessed
+    by-five
+    1
+    1
+
+    witnessed
+    by-five
+    2
+    0
+}
+
+# Run each matching path × protocol × inheritance choice.
+# The first experiment covers all three domains.
+trials.relation {
+    {path:route}｜{protocol:under}｜{policy:inherit}｜{experiment:log}
+
+    all
+    all
+    all
+    none
+
+    divisors
+    free
+    carry
+    restored
+
+    divisors
+    free
+    carry
+    reversed
+
+    divisors
+    free
+    carry
+    witnessed
+
+    divisors
+    free
+    open
+    witnessed
+
+    divisors
+    reuse
+    carry
+    reversed
+}

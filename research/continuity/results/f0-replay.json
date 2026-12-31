@@ -1,0 +1,175 @@
+{
+  "method": "Warm file cache. Separate fresh processes in alternating order. Wall includes fork, exec, setup, verification and exit with captured output. M0.7 internal timers exclude process launch. Peak KiB is the maximum wait4 ru_maxrss on Linux. Trace, replay, export audit and negative tests are separate, untimed operations.",
+  "cpu": 0,
+  "python": "3.12.16",
+  "arch": "x86_64",
+  "database_bytes": 89045,
+  "database_sha256": "1515b64d86099abd26d2e97122ccffc3791669508eb488fb3fa3a899400e2749",
+  "basis_sha256": "01a2b85c495c54680d2398b23b69006178736397b62f72147b09485a9c89115f",
+  "claims_sha256": "1986818f2592809ff927aa5239ad063dfe9a83df52f2324152a253575e6cf133",
+  "proofscaffold_sha256": "65c0e68edf5d5c46043599c0794be44a48f7143dff9da82f05e4cabe6ede93e5",
+  "m07_binary_sha256": "911262bb26b2bbd5b62d70f8a634b42082bdc05c4517c784724117cef923bff4",
+  "m07_trace_and_replay_sha256": "c453287a6993e24af75cba6d8264a77d3534a25920b99358db8cd3dd7325251d",
+  "matched_theorems": [
+    "left-unit",
+    "reflect",
+    "generate",
+    "position-open",
+    "integrate",
+    "right-top",
+    "iterate",
+    "calling",
+    "crossing",
+    "take-blank",
+    "take-mark",
+    "guard-mark",
+    "guard-join",
+    "cases",
+    "part-1",
+    "a1",
+    "part-2",
+    "a2",
+    "part-3",
+    "nested",
+    "part-4",
+    "position",
+    "part-5",
+    "part-6",
+    "part-7",
+    "part-8",
+    "part-9",
+    "transposition",
+    "part-10",
+    "c1-reflexion",
+    "part-11",
+    "c2-generation",
+    "part-12",
+    "c3-integration",
+    "part-13",
+    "part-14",
+    "part-15",
+    "c4-occultation",
+    "part-16",
+    "c5-iteration",
+    "part-17",
+    "part-18",
+    "part-19",
+    "part-20",
+    "part-21",
+    "c6-extension",
+    "part-22",
+    "part-23",
+    "part-24",
+    "part-25",
+    "part-26",
+    "c7-echelon",
+    "part-27",
+    "part-28",
+    "part-29",
+    "part-30",
+    "part-31",
+    "part-32",
+    "part-33",
+    "c8-modified-transposition",
+    "part-34",
+    "part-35",
+    "part-36",
+    "part-37",
+    "part-38",
+    "part-39",
+    "part-40",
+    "part-41",
+    "part-42",
+    "part-43",
+    "part-44",
+    "c9-crosstransposition",
+    "part-45",
+    "part-46",
+    "part-47",
+    "part-48",
+    "part-49",
+    "nested-substitution",
+    "part-50",
+    "part-51",
+    "part-52",
+    "commute-under"
+  ],
+  "counters": {
+    "axioms": 13,
+    "checks": 1659,
+    "dependencies": 725,
+    "events": 10713,
+    "most_events": [
+      "part-44",
+      637
+    ],
+    "most_nodes": [
+      "part-44",
+      406
+    ],
+    "nodes": 7899,
+    "proofs": 6208,
+    "reads": 0,
+    "retained_edges": 725,
+    "retained_graphs": 0,
+    "saves": 0,
+    "steps": 18058,
+    "theorems": 82
+  },
+  "audit": [
+    "Static basis matched, 13 fixed axioms, 82 proofs, 11 scoped essential hypotheses.",
+    "16 public conclusions matched exactly, 103 Boolean valuations passed."
+  ],
+  "negative_controls": {
+    "missing-C1-binding": {
+      "m07": "Error: Custom { kind: InvalidData, error: \"c1-reflexion: stack underflow\" }",
+      "proofscaffold": "MMError: stack underflow",
+      "audit": "unchanged claims and axioms"
+    },
+    "wrong-guard": {
+      "m07": "Error: Custom { kind: InvalidData, error: \"part-9: essential-mismatch hc at token 3\" }",
+      "proofscaffold": "MMError: stack entry ('eq', 'beside', 'a', 'cross', 'a', 'beside', 'cross', 'blank', 'cross', 'a') doesn't match hypothesis ('eq', 'beside', 'a', 'a', 'beside', 'blank', 'a')",
+      "audit": "unchanged claims and axioms"
+    },
+    "wrong-C1-target": {
+      "m07": "Error: Custom { kind: InvalidData, error: \"c1-reflexion: claim-mismatch c1-reflexion at token 4\" }",
+      "proofscaffold": "MMError: assertion proved doesn't match",
+      "audit": "literal conclusion mismatch for c1-reflexion"
+    },
+    "axiom-injection": {
+      "m07": "accepted relative to changed axioms",
+      "proofscaffold": "accepted relative to changed axioms",
+      "audit": "unexpected $a after a1"
+    }
+  },
+  "benchmarks": {
+    "m07": {
+      "median": {
+        "wall_ns": 25089447,
+        "verify_ns": 9432422,
+        "setup_ns": 12501676
+      },
+      "peak_kib": 4780,
+      "trials": [
+        {
+          "wall_ns": 25089447,
+          "peak_kib": 4780,
+          "verify_ns": 9432422,
+          "setup_ns": 12501676
+        }
+      ]
+    },
+    "proofscaffold": {
+      "median": {
+        "wall_ns": 168624956
+      },
+      "peak_kib": 10488,
+      "trials": [
+        {
+          "wall_ns": 168624956,
+          "peak_kib": 10488
+        }
+      ]
+    }
+  }
+}

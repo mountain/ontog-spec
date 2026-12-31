@@ -1,0 +1,5 @@
+case	same-source	same-parsed-term	same-extension	F0-proof	control
+same-slot	false	true	true	true	-
+iteration	false	false	true	true	-
+local-agreement	false	false	true	false	test-goal counterexample [b=unmarked c=unmarked] unmarked != marked
+local-disagreement	false	false	false	false	test-goal counterexample [b=unmarked c=marked] unmarked != marked

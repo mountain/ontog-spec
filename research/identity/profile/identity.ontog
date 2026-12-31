@@ -1,0 +1,228 @@
+# A record locator only identifies an occurrence within one snapshot.
+identity.schema {
+    {relation:cases}｜{relation:invariants}｜{relation:links}｜{relation:questions}
+
+    comparisons.relation
+    invariants.relation
+    links.relation
+    expressions.relation
+}
+
+# Each listed reading must be preserved on a continuation edge.
+# Absence of an invariant does not create a persistent identity.
+invariants.relation {
+    {protocol:name}｜{observation:keep}
+
+    english
+    english
+
+    qualified
+    english
+
+    qualified
+    province
+
+    prime-support
+    by-two
+
+    prime-support
+    by-three
+
+    prime-support
+    by-five
+
+    exponents
+    by-two
+
+    exponents
+    by-four
+
+    exponents
+    by-eight
+
+    exponents
+    by-three
+
+    exponents
+    by-nine
+
+    exponents
+    by-five
+
+    number
+    value
+
+    same-role
+    role
+
+    same-region
+    extension
+
+    both
+    role
+
+    both
+    extension
+}
+
+# Hypothetical archival assertions. Neither link was inferred from the name.
+links.relation {
+    {domain:over}｜{evidence:source}｜{record:before}｜{record:after}
+
+    cities
+    direct
+    t0-5
+    t1-5
+
+    cities
+    crossed
+    t0-5
+    t1-2
+}
+
+# Closed assumes exactly one continuation in each direction.
+# Open allows unpaired records in either snapshot.
+comparisons.relation {
+    {case:name}｜{domain:over}｜{reading:coverage}｜{protocol:under}｜{evidence:given}
+
+    cities-none
+    cities
+    closed
+    none
+    none
+
+    cities-english
+    cities
+    closed
+    english
+    none
+
+    cities-english-province
+    cities
+    closed
+    qualified
+    none
+
+    cities-english-same
+    cities
+    closed
+    english
+    direct
+
+    cities-english-cross
+    cities
+    closed
+    english
+    crossed
+
+    cities-english-cross-province
+    cities
+    closed
+    qualified
+    crossed
+
+    cities-same
+    cities
+    closed
+    none
+    direct
+
+    divisors-none
+    divisors
+    closed
+    none
+    none
+
+    divisors-235
+    divisors
+    closed
+    prime-support
+    none
+
+    divisors-powers
+    divisors
+    closed
+    exponents
+    none
+
+    divisors-value
+    divisors
+    closed
+    number
+    none
+
+    forms-none
+    forms
+    closed
+    none
+    none
+
+    forms-role
+    forms
+    closed
+    same-role
+    none
+
+    forms-extension
+    forms
+    closed
+    same-region
+    none
+
+    forms-role-extension
+    forms
+    closed
+    both
+    none
+
+    cities-open
+    cities
+    open
+    qualified
+    none
+
+    cities-open-link
+    cities
+    open
+    qualified
+    direct
+
+    cities-open-english
+    cities
+    open
+    english
+    none
+
+    divisors-open
+    divisors
+    open
+    exponents
+    none
+
+    forms-open
+    forms
+    open
+    both
+    none
+}
+
+# Definitional comparison unfolds spelling into the scoped F0 term only.
+expressions.relation {
+    {name:case}｜{form:left}｜{form:right}
+
+    same-slot
+    b
+    {form:b}
+
+    iteration
+    bb
+    b
+
+    local-agreement
+    b
+    (c)
+
+    local-disagreement
+    b
+    c
+}

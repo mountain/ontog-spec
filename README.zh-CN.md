@@ -47,3 +47,5 @@ python3 conformance/check.py
 [P0 · 观察、函数与协议的证明义务](research/protocol/README.zh-CN.md)（非规范性研究）
 
 [O0 · 区分、指示与对象](research/foundation/README.zh-CN.md)（非规范性研究）
+
+[O1 · 区分充分，就能认出同一个对象吗？](research/identity/README.zh-CN.md)（非规范性研究）

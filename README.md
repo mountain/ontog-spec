@@ -57,3 +57,5 @@ This checks five baseline library digests and prepares the cases. To test an imp
 [O4 · Protocol identity and composition](research/protocol-identity/README.md) (non-normative)
 
 [O5 · How much must we observe?](research/distinction/README.md) (non-normative)
+
+[Vocabulary · Nine groups of concepts for review](research/vocabulary/README.md) (non-normative)

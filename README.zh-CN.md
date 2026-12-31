@@ -57,3 +57,5 @@ python3 conformance/check.py
 [O4 · 协议的同一性与组合](research/protocol-identity/README.zh-CN.md)（非规范性研究）
 
 [O5 · 最少要观察什么？](research/distinction/README.zh-CN.md)（非规范性研究）
+
+[词汇草案 · 九组概念及其用例](research/vocabulary/README.zh-CN.md)（非规范性研究）

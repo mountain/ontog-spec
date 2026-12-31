@@ -1,0 +1,899 @@
+scope	left	right	input	steps	left-result	right-result
+city-names	free	reuse-name	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	free	change-name	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	free	reuse-effect	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	free	change-effect	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	free	change-observation	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	free	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	free	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	free	either-name	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	free	reuse-then-change	杭州	preserve-order reverse-ties reverse-ties	ok(Hangzhou)	rejected
+city-names	free	change-then-reuse	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	free	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	free	reuse-twice	杭州	preserve-order reverse-ties preserve-order	ok(Hangzhou)	rejected
+city-names	free	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	free	either-order	杭州	preserve-order preserve-order reverse-ties reverse-ties	ok(Hangzhou)	rejected
+city-names	reuse-name	change-name	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-name	reuse-effect	杭州	preserve-order reverse-twice	rejected	ok(Hangzhou)
+city-names	reuse-name	change-effect	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-name	reuse-observation	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-name	change-observation	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-name	reuse-context	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-name	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-name	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-name	either-name	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-name	reuse-then-change	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-name	change-then-reuse	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-name	two-steps	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-name	reuse-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-name	change-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-name	either-order	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	change-name	reuse-effect	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-name	change-effect	杭州	preserve-order reverse-twice	ok(Hangzhou)	rejected
+city-names	change-name	reuse-observation	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-name	change-observation	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	change-name	reuse-context	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-name	change-context	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	change-name	one-step	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	change-name	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-name	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-name	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-name	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-name	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-name	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-name	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	reuse-effect	change-effect	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-effect	reuse-observation	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-effect	change-observation	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-effect	reuse-context	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-effect	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-effect	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-effect	either-name	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-effect	reuse-then-change	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-effect	change-then-reuse	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-effect	two-steps	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-effect	reuse-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-effect	change-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-effect	either-order	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	change-effect	reuse-observation	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-effect	change-observation	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	change-effect	reuse-context	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-effect	change-context	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	change-effect	one-step	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	change-effect	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-effect	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-effect	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-effect	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-effect	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-effect	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-effect	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	reuse-observation	change-observation	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-observation	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-observation	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-observation	either-name	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	reuse-observation	reuse-then-change	杭州	preserve-order reverse-ties reverse-ties	ok(Hangzhou)	rejected
+city-names	reuse-observation	change-then-reuse	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	reuse-observation	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-observation	reuse-twice	杭州	preserve-order reverse-ties preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-observation	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-observation	either-order	杭州	preserve-order preserve-order reverse-ties reverse-ties	ok(Hangzhou)	rejected
+city-names	change-observation	reuse-context	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-observation	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-observation	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-observation	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-observation	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-observation	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-observation	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-observation	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	reuse-context	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-context	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-context	either-name	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	reuse-context	reuse-then-change	杭州	preserve-order reverse-ties reverse-ties	ok(Hangzhou)	rejected
+city-names	reuse-context	change-then-reuse	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	reuse-context	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-context	reuse-twice	杭州	preserve-order reverse-ties preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-context	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-context	either-order	杭州	preserve-order preserve-order reverse-ties reverse-ties	ok(Hangzhou)	rejected
+city-names	change-context	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-context	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-context	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-context	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-context	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-context	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	change-context	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	one-step	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	one-step	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	one-step	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	one-step	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	one-step	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	one-step	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	one-step	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	either-name	reuse-then-change	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	either-name	change-then-reuse	杭州	preserve-order reverse-ties reverse-ties	rejected	ok(Hangzhou)
+city-names	either-name	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	either-name	reuse-twice	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	either-name	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	either-name	either-order	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	reuse-then-change	change-then-reuse	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-names	reuse-then-change	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-then-change	reuse-twice	杭州	preserve-order reverse-ties preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-then-change	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-then-change	either-order	杭州	preserve-order reverse-ties reverse-ties	rejected	ok(Hangzhou)
+city-names	change-then-reuse	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	change-then-reuse	reuse-twice	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	change-then-reuse	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	change-then-reuse	either-order	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	two-steps	reuse-twice	杭州	preserve-order preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	two-steps	change-twice	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-names	two-steps	either-order	杭州	preserve-order preserve-order preserve-order	rejected	ok(Hangzhou)
+city-names	reuse-twice	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-names	reuse-twice	either-order	杭州	preserve-order reverse-ties preserve-order	rejected	ok(Hangzhou)
+city-names	change-twice	either-order	杭州	preserve-order preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	free	reuse-name	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	free	change-name	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	free	reuse-effect	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	free	change-effect	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	free	reuse-observation	杭州	preserve-order capital	ok(Hangzhou)	rejected
+city-service	free	change-observation	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	free	reuse-context	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	free	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	free	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	free	either-name	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	free	reuse-then-change	杭州	preserve-order reverse-ties reverse-ties	ok(Hangzhou)	rejected
+city-service	free	change-then-reuse	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	free	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	free	reuse-twice	杭州	preserve-order reverse-ties preserve-order	ok(Hangzhou)	rejected
+city-service	free	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	free	either-order	杭州	preserve-order preserve-order reverse-ties reverse-ties	ok(Hangzhou)	rejected
+city-service	reuse-name	change-name	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-name	reuse-effect	杭州	preserve-order reverse-twice	rejected	ok(Hangzhou)
+city-service	reuse-name	change-effect	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-name	reuse-observation	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-name	change-observation	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-name	reuse-context	杭州	preserve-order reverse-twice	rejected	ok(Hangzhou)
+city-service	reuse-name	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-name	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-name	either-name	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-name	reuse-then-change	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-name	change-then-reuse	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-name	two-steps	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-name	reuse-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-name	change-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-name	either-order	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	change-name	reuse-effect	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-name	change-effect	杭州	preserve-order reverse-twice	ok(Hangzhou)	rejected
+city-service	change-name	reuse-observation	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-name	change-observation	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	change-name	reuse-context	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-name	change-context	杭州	preserve-order reverse-twice	ok(Hangzhou)	rejected
+city-service	change-name	one-step	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	change-name	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-name	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-name	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-name	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-name	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-name	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-name	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	reuse-effect	change-effect	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-effect	reuse-observation	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-effect	change-observation	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-effect	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-effect	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-effect	either-name	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-effect	reuse-then-change	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-effect	change-then-reuse	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-effect	two-steps	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-effect	reuse-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-effect	change-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-effect	either-order	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	change-effect	reuse-observation	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-effect	change-observation	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	change-effect	reuse-context	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-effect	one-step	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	change-effect	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-effect	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-effect	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-effect	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-effect	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-effect	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-effect	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	reuse-observation	change-observation	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-observation	reuse-context	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	reuse-observation	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-observation	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-observation	either-name	杭州	preserve-order capital	rejected	ok(Hangzhou)
+city-service	reuse-observation	reuse-then-change	杭州	preserve-order capital	rejected	ok(Hangzhou)
+city-service	reuse-observation	change-then-reuse	杭州	preserve-order capital	rejected	ok(Hangzhou)
+city-service	reuse-observation	two-steps	杭州	preserve-order capital	rejected	ok(Hangzhou)
+city-service	reuse-observation	reuse-twice	杭州	preserve-order capital	rejected	ok(Hangzhou)
+city-service	reuse-observation	change-twice	杭州	preserve-order capital	rejected	ok(Hangzhou)
+city-service	reuse-observation	either-order	杭州	preserve-order capital	rejected	ok(Hangzhou)
+city-service	change-observation	reuse-context	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-observation	change-context	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	change-observation	one-step	杭州	preserve-order capital	ok(Hangzhou)	rejected
+city-service	change-observation	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-observation	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-observation	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-observation	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-observation	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-observation	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-observation	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	reuse-context	change-context	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-context	one-step	杭州	preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-context	either-name	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-context	reuse-then-change	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-context	change-then-reuse	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-context	two-steps	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-context	reuse-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-context	change-twice	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-context	either-order	杭州	preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	change-context	one-step	杭州	preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	change-context	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-context	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-context	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-context	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-context	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-context	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	change-context	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	one-step	either-name	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	one-step	reuse-then-change	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	one-step	change-then-reuse	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	one-step	two-steps	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	one-step	reuse-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	one-step	change-twice	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	one-step	either-order	杭州	preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	either-name	reuse-then-change	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	either-name	change-then-reuse	杭州	preserve-order reverse-ties reverse-ties	rejected	ok(Hangzhou)
+city-service	either-name	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	either-name	reuse-twice	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	either-name	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	either-name	either-order	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	reuse-then-change	change-then-reuse	杭州	preserve-order preserve-order reverse-ties	ok(Hangzhou)	rejected
+city-service	reuse-then-change	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-then-change	reuse-twice	杭州	preserve-order reverse-ties preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-then-change	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-then-change	either-order	杭州	preserve-order reverse-ties reverse-ties	rejected	ok(Hangzhou)
+city-service	change-then-reuse	two-steps	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	change-then-reuse	reuse-twice	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	change-then-reuse	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	change-then-reuse	either-order	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	two-steps	reuse-twice	杭州	preserve-order preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	two-steps	change-twice	杭州	preserve-order preserve-order reverse-ties	rejected	ok(Hangzhou)
+city-service	two-steps	either-order	杭州	preserve-order preserve-order preserve-order	rejected	ok(Hangzhou)
+city-service	reuse-twice	change-twice	杭州	preserve-order preserve-order preserve-order	ok(Hangzhou)	rejected
+city-service	reuse-twice	either-order	杭州	preserve-order reverse-ties preserve-order	rejected	ok(Hangzhou)
+city-service	change-twice	either-order	杭州	preserve-order preserve-order preserve-order	rejected	ok(Hangzhou)
+positive	free	reuse-name	1	keep-sign magnitude	ok(1)	rejected
+positive	free	change-name	1	keep-sign keep-sign	ok(1)	rejected
+positive	free	change-effect	1	keep-sign keep-sign	ok(1)	rejected
+positive	free	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+positive	free	change-context	1	keep-sign keep-sign	ok(1)	rejected
+positive	free	one-step	1	keep-sign keep-sign	ok(1)	rejected
+positive	free	either-name	1	keep-sign keep-sign magnitude	ok(1)	rejected
+positive	free	reuse-then-change	1	keep-sign magnitude magnitude	ok(1)	rejected
+positive	free	change-then-reuse	1	keep-sign keep-sign magnitude	ok(1)	rejected
+positive	free	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	free	reuse-twice	1	keep-sign magnitude keep-sign	ok(1)	rejected
+positive	free	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	free	either-order	1	keep-sign keep-sign magnitude magnitude	ok(1)	rejected
+positive	reuse-name	change-name	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-name	reuse-effect	1	keep-sign magnitude	rejected	ok(1)
+positive	reuse-name	change-effect	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-name	reuse-observation	1	keep-sign magnitude	rejected	ok(1)
+positive	reuse-name	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-name	reuse-context	1	keep-sign magnitude	rejected	ok(1)
+positive	reuse-name	change-context	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-name	one-step	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-name	either-name	1	keep-sign magnitude	rejected	ok(1)
+positive	reuse-name	reuse-then-change	1	keep-sign magnitude	rejected	ok(1)
+positive	reuse-name	change-then-reuse	1	keep-sign magnitude	rejected	ok(1)
+positive	reuse-name	two-steps	1	keep-sign magnitude	rejected	ok(1)
+positive	reuse-name	reuse-twice	1	keep-sign magnitude	rejected	ok(1)
+positive	reuse-name	change-twice	1	keep-sign magnitude	rejected	ok(1)
+positive	reuse-name	either-order	1	keep-sign magnitude	rejected	ok(1)
+positive	change-name	reuse-effect	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-name	change-effect	1	keep-sign magnitude	ok(1)	rejected
+positive	change-name	reuse-observation	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-name	change-observation	1	keep-sign magnitude	ok(1)	rejected
+positive	change-name	reuse-context	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-name	change-context	1	keep-sign magnitude	ok(1)	rejected
+positive	change-name	one-step	1	keep-sign magnitude	ok(1)	rejected
+positive	change-name	either-name	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-name	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-name	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-name	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-name	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-name	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-name	either-order	1	keep-sign keep-sign	rejected	ok(1)
+positive	reuse-effect	change-effect	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-effect	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-effect	change-context	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-effect	one-step	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-effect	either-name	1	keep-sign keep-sign magnitude	ok(1)	rejected
+positive	reuse-effect	reuse-then-change	1	keep-sign magnitude magnitude	ok(1)	rejected
+positive	reuse-effect	change-then-reuse	1	keep-sign keep-sign magnitude	ok(1)	rejected
+positive	reuse-effect	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	reuse-effect	reuse-twice	1	keep-sign magnitude keep-sign	ok(1)	rejected
+positive	reuse-effect	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	reuse-effect	either-order	1	keep-sign keep-sign magnitude magnitude	ok(1)	rejected
+positive	change-effect	reuse-observation	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-effect	reuse-context	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-effect	either-name	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-effect	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-effect	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-effect	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-effect	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-effect	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-effect	either-order	1	keep-sign keep-sign	rejected	ok(1)
+positive	reuse-observation	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-observation	change-context	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-observation	one-step	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-observation	either-name	1	keep-sign keep-sign magnitude	ok(1)	rejected
+positive	reuse-observation	reuse-then-change	1	keep-sign magnitude magnitude	ok(1)	rejected
+positive	reuse-observation	change-then-reuse	1	keep-sign keep-sign magnitude	ok(1)	rejected
+positive	reuse-observation	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	reuse-observation	reuse-twice	1	keep-sign magnitude keep-sign	ok(1)	rejected
+positive	reuse-observation	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	reuse-observation	either-order	1	keep-sign keep-sign magnitude magnitude	ok(1)	rejected
+positive	change-observation	reuse-context	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-observation	either-name	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-observation	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-observation	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-observation	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-observation	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-observation	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-observation	either-order	1	keep-sign keep-sign	rejected	ok(1)
+positive	reuse-context	change-context	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-context	one-step	1	keep-sign keep-sign	ok(1)	rejected
+positive	reuse-context	either-name	1	keep-sign keep-sign magnitude	ok(1)	rejected
+positive	reuse-context	reuse-then-change	1	keep-sign magnitude magnitude	ok(1)	rejected
+positive	reuse-context	change-then-reuse	1	keep-sign keep-sign magnitude	ok(1)	rejected
+positive	reuse-context	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	reuse-context	reuse-twice	1	keep-sign magnitude keep-sign	ok(1)	rejected
+positive	reuse-context	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	reuse-context	either-order	1	keep-sign keep-sign magnitude magnitude	ok(1)	rejected
+positive	change-context	either-name	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-context	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-context	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-context	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-context	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-context	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	change-context	either-order	1	keep-sign keep-sign	rejected	ok(1)
+positive	one-step	either-name	1	keep-sign keep-sign	rejected	ok(1)
+positive	one-step	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+positive	one-step	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+positive	one-step	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+positive	one-step	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	one-step	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+positive	one-step	either-order	1	keep-sign keep-sign	rejected	ok(1)
+positive	either-name	reuse-then-change	1	keep-sign keep-sign magnitude	rejected	ok(1)
+positive	either-name	change-then-reuse	1	keep-sign magnitude magnitude	rejected	ok(1)
+positive	either-name	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	either-name	reuse-twice	1	keep-sign keep-sign magnitude	rejected	ok(1)
+positive	either-name	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	either-name	either-order	1	keep-sign keep-sign magnitude	rejected	ok(1)
+positive	reuse-then-change	change-then-reuse	1	keep-sign keep-sign magnitude	ok(1)	rejected
+positive	reuse-then-change	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	reuse-then-change	reuse-twice	1	keep-sign magnitude keep-sign	ok(1)	rejected
+positive	reuse-then-change	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	reuse-then-change	either-order	1	keep-sign magnitude magnitude	rejected	ok(1)
+positive	change-then-reuse	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	change-then-reuse	reuse-twice	1	keep-sign keep-sign magnitude	rejected	ok(1)
+positive	change-then-reuse	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	change-then-reuse	either-order	1	keep-sign keep-sign magnitude	rejected	ok(1)
+positive	two-steps	reuse-twice	1	keep-sign keep-sign keep-sign	rejected	ok(1)
+positive	two-steps	change-twice	1	keep-sign keep-sign magnitude	rejected	ok(1)
+positive	two-steps	either-order	1	keep-sign keep-sign keep-sign	rejected	ok(1)
+positive	reuse-twice	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+positive	reuse-twice	either-order	1	keep-sign magnitude keep-sign	rejected	ok(1)
+positive	change-twice	either-order	1	keep-sign keep-sign keep-sign	rejected	ok(1)
+signed	free	reuse-name	1	keep-sign magnitude	ok(1)	rejected
+signed	free	change-name	1	keep-sign keep-sign	ok(1)	rejected
+signed	free	reuse-effect	1	keep-sign magnitude	ok(1)	rejected
+signed	free	change-effect	1	keep-sign keep-sign	ok(1)	rejected
+signed	free	reuse-observation	1	keep-sign negate	ok(-1)	rejected
+signed	free	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+signed	free	reuse-context	1	keep-sign magnitude	ok(1)	rejected
+signed	free	change-context	1	keep-sign keep-sign	ok(1)	rejected
+signed	free	one-step	1	keep-sign keep-sign	ok(1)	rejected
+signed	free	either-name	1	keep-sign keep-sign magnitude	ok(1)	rejected
+signed	free	reuse-then-change	1	keep-sign magnitude magnitude	ok(1)	rejected
+signed	free	change-then-reuse	1	keep-sign keep-sign magnitude	ok(1)	rejected
+signed	free	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+signed	free	reuse-twice	1	keep-sign magnitude keep-sign	ok(1)	rejected
+signed	free	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+signed	free	either-order	1	keep-sign keep-sign magnitude magnitude	ok(1)	rejected
+signed	reuse-name	change-name	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-name	change-effect	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-name	reuse-observation	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-name	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-name	change-context	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-name	one-step	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-name	either-name	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-name	reuse-then-change	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-name	change-then-reuse	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-name	two-steps	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-name	reuse-twice	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-name	change-twice	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-name	either-order	1	keep-sign magnitude	rejected	ok(1)
+signed	change-name	reuse-effect	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-name	reuse-observation	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-name	change-observation	1	keep-sign magnitude	ok(1)	rejected
+signed	change-name	reuse-context	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-name	one-step	1	keep-sign magnitude	ok(1)	rejected
+signed	change-name	either-name	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-name	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-name	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-name	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-name	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-name	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-name	either-order	1	keep-sign keep-sign	rejected	ok(1)
+signed	reuse-effect	change-effect	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-effect	reuse-observation	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-effect	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-effect	change-context	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-effect	one-step	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-effect	either-name	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-effect	reuse-then-change	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-effect	change-then-reuse	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-effect	two-steps	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-effect	reuse-twice	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-effect	change-twice	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-effect	either-order	1	keep-sign magnitude	rejected	ok(1)
+signed	change-effect	reuse-observation	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-effect	change-observation	1	keep-sign magnitude	ok(1)	rejected
+signed	change-effect	reuse-context	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-effect	one-step	1	keep-sign magnitude	ok(1)	rejected
+signed	change-effect	either-name	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-effect	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-effect	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-effect	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-effect	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-effect	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-effect	either-order	1	keep-sign keep-sign	rejected	ok(1)
+signed	reuse-observation	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-observation	reuse-context	1	keep-sign magnitude	ok(1)	rejected
+signed	reuse-observation	change-context	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-observation	one-step	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-observation	either-name	1	keep-sign negate	rejected	ok(-1)
+signed	reuse-observation	reuse-then-change	1	keep-sign negate	rejected	ok(-1)
+signed	reuse-observation	change-then-reuse	1	keep-sign negate	rejected	ok(-1)
+signed	reuse-observation	two-steps	1	keep-sign negate	rejected	ok(-1)
+signed	reuse-observation	reuse-twice	1	keep-sign negate	rejected	ok(-1)
+signed	reuse-observation	change-twice	1	keep-sign negate	rejected	ok(-1)
+signed	reuse-observation	either-order	1	keep-sign negate	rejected	ok(-1)
+signed	change-observation	reuse-context	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-observation	change-context	1	keep-sign magnitude	rejected	ok(1)
+signed	change-observation	one-step	1	keep-sign negate	ok(-1)	rejected
+signed	change-observation	either-name	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-observation	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-observation	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-observation	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-observation	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-observation	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-observation	either-order	1	keep-sign keep-sign	rejected	ok(1)
+signed	reuse-context	change-context	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-context	one-step	1	keep-sign keep-sign	ok(1)	rejected
+signed	reuse-context	either-name	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-context	reuse-then-change	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-context	change-then-reuse	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-context	two-steps	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-context	reuse-twice	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-context	change-twice	1	keep-sign magnitude	rejected	ok(1)
+signed	reuse-context	either-order	1	keep-sign magnitude	rejected	ok(1)
+signed	change-context	one-step	1	keep-sign magnitude	ok(1)	rejected
+signed	change-context	either-name	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-context	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-context	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-context	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-context	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-context	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	change-context	either-order	1	keep-sign keep-sign	rejected	ok(1)
+signed	one-step	either-name	1	keep-sign keep-sign	rejected	ok(1)
+signed	one-step	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+signed	one-step	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+signed	one-step	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+signed	one-step	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	one-step	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+signed	one-step	either-order	1	keep-sign keep-sign	rejected	ok(1)
+signed	either-name	reuse-then-change	1	keep-sign keep-sign magnitude	rejected	ok(1)
+signed	either-name	change-then-reuse	1	keep-sign magnitude magnitude	rejected	ok(1)
+signed	either-name	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+signed	either-name	reuse-twice	1	keep-sign keep-sign magnitude	rejected	ok(1)
+signed	either-name	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+signed	either-name	either-order	1	keep-sign keep-sign magnitude	rejected	ok(1)
+signed	reuse-then-change	change-then-reuse	1	keep-sign keep-sign magnitude	ok(1)	rejected
+signed	reuse-then-change	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+signed	reuse-then-change	reuse-twice	1	keep-sign magnitude keep-sign	ok(1)	rejected
+signed	reuse-then-change	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+signed	reuse-then-change	either-order	1	keep-sign magnitude magnitude	rejected	ok(1)
+signed	change-then-reuse	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+signed	change-then-reuse	reuse-twice	1	keep-sign keep-sign magnitude	rejected	ok(1)
+signed	change-then-reuse	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+signed	change-then-reuse	either-order	1	keep-sign keep-sign magnitude	rejected	ok(1)
+signed	two-steps	reuse-twice	1	keep-sign keep-sign keep-sign	rejected	ok(1)
+signed	two-steps	change-twice	1	keep-sign keep-sign magnitude	rejected	ok(1)
+signed	two-steps	either-order	1	keep-sign keep-sign keep-sign	rejected	ok(1)
+signed	reuse-twice	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+signed	reuse-twice	either-order	1	keep-sign magnitude keep-sign	rejected	ok(1)
+signed	change-twice	either-order	1	keep-sign keep-sign keep-sign	rejected	ok(1)
+indications	free	reuse-name	10	read-b repeat-b	ok(1)	rejected
+indications	free	change-name	10	read-b read-b	ok(1)	rejected
+indications	free	change-effect	10	read-b read-b	ok(1)	rejected
+indications	free	change-observation	10	read-b read-b	ok(1)	rejected
+indications	free	change-context	10	read-b read-b	ok(1)	rejected
+indications	free	one-step	10	read-b read-b	ok(1)	rejected
+indications	free	either-name	10	read-b read-b repeat-b	ok(1)	rejected
+indications	free	reuse-then-change	10	read-b repeat-b repeat-b	ok(1)	rejected
+indications	free	change-then-reuse	10	read-b read-b repeat-b	ok(1)	rejected
+indications	free	two-steps	10	read-b read-b read-b	ok(1)	rejected
+indications	free	reuse-twice	10	read-b repeat-b read-b	ok(1)	rejected
+indications	free	change-twice	10	read-b read-b read-b	ok(1)	rejected
+indications	free	either-order	10	read-b read-b repeat-b repeat-b	ok(1)	rejected
+indications	reuse-name	change-name	10	read-b read-b	ok(1)	rejected
+indications	reuse-name	reuse-effect	10	read-b repeat-b	rejected	ok(1)
+indications	reuse-name	change-effect	10	read-b read-b	ok(1)	rejected
+indications	reuse-name	reuse-observation	10	read-b repeat-b	rejected	ok(1)
+indications	reuse-name	change-observation	10	read-b read-b	ok(1)	rejected
+indications	reuse-name	reuse-context	10	read-b repeat-b	rejected	ok(1)
+indications	reuse-name	change-context	10	read-b read-b	ok(1)	rejected
+indications	reuse-name	one-step	10	read-b read-b	ok(1)	rejected
+indications	reuse-name	either-name	10	read-b repeat-b	rejected	ok(1)
+indications	reuse-name	reuse-then-change	10	read-b repeat-b	rejected	ok(1)
+indications	reuse-name	change-then-reuse	10	read-b repeat-b	rejected	ok(1)
+indications	reuse-name	two-steps	10	read-b repeat-b	rejected	ok(1)
+indications	reuse-name	reuse-twice	10	read-b repeat-b	rejected	ok(1)
+indications	reuse-name	change-twice	10	read-b repeat-b	rejected	ok(1)
+indications	reuse-name	either-order	10	read-b repeat-b	rejected	ok(1)
+indications	change-name	reuse-effect	10	read-b read-b	rejected	ok(1)
+indications	change-name	change-effect	10	read-b repeat-b	ok(1)	rejected
+indications	change-name	reuse-observation	10	read-b read-b	rejected	ok(1)
+indications	change-name	change-observation	10	read-b repeat-b	ok(1)	rejected
+indications	change-name	reuse-context	10	read-b read-b	rejected	ok(1)
+indications	change-name	change-context	10	read-b repeat-b	ok(1)	rejected
+indications	change-name	one-step	10	read-b repeat-b	ok(1)	rejected
+indications	change-name	either-name	10	read-b read-b	rejected	ok(1)
+indications	change-name	reuse-then-change	10	read-b read-b	rejected	ok(1)
+indications	change-name	change-then-reuse	10	read-b read-b	rejected	ok(1)
+indications	change-name	two-steps	10	read-b read-b	rejected	ok(1)
+indications	change-name	reuse-twice	10	read-b read-b	rejected	ok(1)
+indications	change-name	change-twice	10	read-b read-b	rejected	ok(1)
+indications	change-name	either-order	10	read-b read-b	rejected	ok(1)
+indications	reuse-effect	change-effect	10	read-b read-b	ok(1)	rejected
+indications	reuse-effect	change-observation	10	read-b read-b	ok(1)	rejected
+indications	reuse-effect	change-context	10	read-b read-b	ok(1)	rejected
+indications	reuse-effect	one-step	10	read-b read-b	ok(1)	rejected
+indications	reuse-effect	either-name	10	read-b read-b repeat-b	ok(1)	rejected
+indications	reuse-effect	reuse-then-change	10	read-b repeat-b repeat-b	ok(1)	rejected
+indications	reuse-effect	change-then-reuse	10	read-b read-b repeat-b	ok(1)	rejected
+indications	reuse-effect	two-steps	10	read-b read-b read-b	ok(1)	rejected
+indications	reuse-effect	reuse-twice	10	read-b repeat-b read-b	ok(1)	rejected
+indications	reuse-effect	change-twice	10	read-b read-b read-b	ok(1)	rejected
+indications	reuse-effect	either-order	10	read-b read-b repeat-b repeat-b	ok(1)	rejected
+indications	change-effect	reuse-observation	10	read-b read-b	rejected	ok(1)
+indications	change-effect	reuse-context	10	read-b read-b	rejected	ok(1)
+indications	change-effect	either-name	10	read-b read-b	rejected	ok(1)
+indications	change-effect	reuse-then-change	10	read-b read-b	rejected	ok(1)
+indications	change-effect	change-then-reuse	10	read-b read-b	rejected	ok(1)
+indications	change-effect	two-steps	10	read-b read-b	rejected	ok(1)
+indications	change-effect	reuse-twice	10	read-b read-b	rejected	ok(1)
+indications	change-effect	change-twice	10	read-b read-b	rejected	ok(1)
+indications	change-effect	either-order	10	read-b read-b	rejected	ok(1)
+indications	reuse-observation	change-observation	10	read-b read-b	ok(1)	rejected
+indications	reuse-observation	change-context	10	read-b read-b	ok(1)	rejected
+indications	reuse-observation	one-step	10	read-b read-b	ok(1)	rejected
+indications	reuse-observation	either-name	10	read-b read-b repeat-b	ok(1)	rejected
+indications	reuse-observation	reuse-then-change	10	read-b repeat-b repeat-b	ok(1)	rejected
+indications	reuse-observation	change-then-reuse	10	read-b read-b repeat-b	ok(1)	rejected
+indications	reuse-observation	two-steps	10	read-b read-b read-b	ok(1)	rejected
+indications	reuse-observation	reuse-twice	10	read-b repeat-b read-b	ok(1)	rejected
+indications	reuse-observation	change-twice	10	read-b read-b read-b	ok(1)	rejected
+indications	reuse-observation	either-order	10	read-b read-b repeat-b repeat-b	ok(1)	rejected
+indications	change-observation	reuse-context	10	read-b read-b	rejected	ok(1)
+indications	change-observation	either-name	10	read-b read-b	rejected	ok(1)
+indications	change-observation	reuse-then-change	10	read-b read-b	rejected	ok(1)
+indications	change-observation	change-then-reuse	10	read-b read-b	rejected	ok(1)
+indications	change-observation	two-steps	10	read-b read-b	rejected	ok(1)
+indications	change-observation	reuse-twice	10	read-b read-b	rejected	ok(1)
+indications	change-observation	change-twice	10	read-b read-b	rejected	ok(1)
+indications	change-observation	either-order	10	read-b read-b	rejected	ok(1)
+indications	reuse-context	change-context	10	read-b read-b	ok(1)	rejected
+indications	reuse-context	one-step	10	read-b read-b	ok(1)	rejected
+indications	reuse-context	either-name	10	read-b read-b repeat-b	ok(1)	rejected
+indications	reuse-context	reuse-then-change	10	read-b repeat-b repeat-b	ok(1)	rejected
+indications	reuse-context	change-then-reuse	10	read-b read-b repeat-b	ok(1)	rejected
+indications	reuse-context	two-steps	10	read-b read-b read-b	ok(1)	rejected
+indications	reuse-context	reuse-twice	10	read-b repeat-b read-b	ok(1)	rejected
+indications	reuse-context	change-twice	10	read-b read-b read-b	ok(1)	rejected
+indications	reuse-context	either-order	10	read-b read-b repeat-b repeat-b	ok(1)	rejected
+indications	change-context	either-name	10	read-b read-b	rejected	ok(1)
+indications	change-context	reuse-then-change	10	read-b read-b	rejected	ok(1)
+indications	change-context	change-then-reuse	10	read-b read-b	rejected	ok(1)
+indications	change-context	two-steps	10	read-b read-b	rejected	ok(1)
+indications	change-context	reuse-twice	10	read-b read-b	rejected	ok(1)
+indications	change-context	change-twice	10	read-b read-b	rejected	ok(1)
+indications	change-context	either-order	10	read-b read-b	rejected	ok(1)
+indications	one-step	either-name	10	read-b read-b	rejected	ok(1)
+indications	one-step	reuse-then-change	10	read-b read-b	rejected	ok(1)
+indications	one-step	change-then-reuse	10	read-b read-b	rejected	ok(1)
+indications	one-step	two-steps	10	read-b read-b	rejected	ok(1)
+indications	one-step	reuse-twice	10	read-b read-b	rejected	ok(1)
+indications	one-step	change-twice	10	read-b read-b	rejected	ok(1)
+indications	one-step	either-order	10	read-b read-b	rejected	ok(1)
+indications	either-name	reuse-then-change	10	read-b read-b repeat-b	rejected	ok(1)
+indications	either-name	change-then-reuse	10	read-b repeat-b repeat-b	rejected	ok(1)
+indications	either-name	two-steps	10	read-b read-b read-b	ok(1)	rejected
+indications	either-name	reuse-twice	10	read-b read-b repeat-b	rejected	ok(1)
+indications	either-name	change-twice	10	read-b read-b read-b	ok(1)	rejected
+indications	either-name	either-order	10	read-b read-b repeat-b	rejected	ok(1)
+indications	reuse-then-change	change-then-reuse	10	read-b read-b repeat-b	ok(1)	rejected
+indications	reuse-then-change	two-steps	10	read-b read-b read-b	ok(1)	rejected
+indications	reuse-then-change	reuse-twice	10	read-b repeat-b read-b	ok(1)	rejected
+indications	reuse-then-change	change-twice	10	read-b read-b read-b	ok(1)	rejected
+indications	reuse-then-change	either-order	10	read-b repeat-b repeat-b	rejected	ok(1)
+indications	change-then-reuse	two-steps	10	read-b read-b read-b	ok(1)	rejected
+indications	change-then-reuse	reuse-twice	10	read-b read-b repeat-b	rejected	ok(1)
+indications	change-then-reuse	change-twice	10	read-b read-b read-b	ok(1)	rejected
+indications	change-then-reuse	either-order	10	read-b read-b repeat-b	rejected	ok(1)
+indications	two-steps	reuse-twice	10	read-b read-b read-b	rejected	ok(1)
+indications	two-steps	change-twice	10	read-b read-b repeat-b	rejected	ok(1)
+indications	two-steps	either-order	10	read-b read-b read-b	rejected	ok(1)
+indications	reuse-twice	change-twice	10	read-b read-b read-b	ok(1)	rejected
+indications	reuse-twice	either-order	10	read-b repeat-b read-b	rejected	ok(1)
+indications	change-twice	either-order	10	read-b read-b read-b	rejected	ok(1)
+valuations	free	reuse-name	10	read-b repeat-b	ok(1)	rejected
+valuations	free	change-name	10	read-b read-b	ok(1)	rejected
+valuations	free	reuse-effect	10	read-b opposite-c	ok(1)	rejected
+valuations	free	change-effect	10	read-b read-b	ok(1)	rejected
+valuations	free	change-observation	10	read-b read-b	ok(1)	rejected
+valuations	free	reuse-context	10	read-b opposite-c	ok(1)	rejected
+valuations	free	change-context	10	read-b read-b	ok(1)	rejected
+valuations	free	one-step	10	read-b read-b	ok(1)	rejected
+valuations	free	either-name	10	read-b read-b repeat-b	ok(1)	rejected
+valuations	free	reuse-then-change	10	read-b repeat-b repeat-b	ok(1)	rejected
+valuations	free	change-then-reuse	10	read-b read-b repeat-b	ok(1)	rejected
+valuations	free	two-steps	10	read-b read-b read-b	ok(1)	rejected
+valuations	free	reuse-twice	10	read-b repeat-b read-b	ok(1)	rejected
+valuations	free	change-twice	10	read-b read-b read-b	ok(1)	rejected
+valuations	free	either-order	10	read-b read-b repeat-b repeat-b	ok(1)	rejected
+valuations	reuse-name	change-name	10	read-b read-b	ok(1)	rejected
+valuations	reuse-name	reuse-effect	10	read-b repeat-b	rejected	ok(1)
+valuations	reuse-name	change-effect	10	read-b read-b	ok(1)	rejected
+valuations	reuse-name	reuse-observation	10	read-b repeat-b	rejected	ok(1)
+valuations	reuse-name	change-observation	10	read-b read-b	ok(1)	rejected
+valuations	reuse-name	reuse-context	10	read-b repeat-b	rejected	ok(1)
+valuations	reuse-name	change-context	10	read-b read-b	ok(1)	rejected
+valuations	reuse-name	one-step	10	read-b read-b	ok(1)	rejected
+valuations	reuse-name	either-name	10	read-b repeat-b	rejected	ok(1)
+valuations	reuse-name	reuse-then-change	10	read-b repeat-b	rejected	ok(1)
+valuations	reuse-name	change-then-reuse	10	read-b repeat-b	rejected	ok(1)
+valuations	reuse-name	two-steps	10	read-b repeat-b	rejected	ok(1)
+valuations	reuse-name	reuse-twice	10	read-b repeat-b	rejected	ok(1)
+valuations	reuse-name	change-twice	10	read-b repeat-b	rejected	ok(1)
+valuations	reuse-name	either-order	10	read-b repeat-b	rejected	ok(1)
+valuations	change-name	reuse-effect	10	read-b read-b	rejected	ok(1)
+valuations	change-name	change-effect	10	read-b repeat-b	ok(1)	rejected
+valuations	change-name	reuse-observation	10	read-b read-b	rejected	ok(1)
+valuations	change-name	change-observation	10	read-b repeat-b	ok(1)	rejected
+valuations	change-name	reuse-context	10	read-b read-b	rejected	ok(1)
+valuations	change-name	change-context	10	read-b repeat-b	ok(1)	rejected
+valuations	change-name	one-step	10	read-b repeat-b	ok(1)	rejected
+valuations	change-name	either-name	10	read-b read-b	rejected	ok(1)
+valuations	change-name	reuse-then-change	10	read-b read-b	rejected	ok(1)
+valuations	change-name	change-then-reuse	10	read-b read-b	rejected	ok(1)
+valuations	change-name	two-steps	10	read-b read-b	rejected	ok(1)
+valuations	change-name	reuse-twice	10	read-b read-b	rejected	ok(1)
+valuations	change-name	change-twice	10	read-b read-b	rejected	ok(1)
+valuations	change-name	either-order	10	read-b read-b	rejected	ok(1)
+valuations	reuse-effect	change-effect	10	read-b read-b	ok(1)	rejected
+valuations	reuse-effect	reuse-observation	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-effect	change-observation	10	read-b read-b	ok(1)	rejected
+valuations	reuse-effect	change-context	10	read-b read-b	ok(1)	rejected
+valuations	reuse-effect	one-step	10	read-b read-b	ok(1)	rejected
+valuations	reuse-effect	either-name	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-effect	reuse-then-change	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-effect	change-then-reuse	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-effect	two-steps	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-effect	reuse-twice	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-effect	change-twice	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-effect	either-order	10	read-b opposite-c	rejected	ok(1)
+valuations	change-effect	reuse-observation	10	read-b read-b	rejected	ok(1)
+valuations	change-effect	change-observation	10	read-b opposite-c	ok(1)	rejected
+valuations	change-effect	reuse-context	10	read-b read-b	rejected	ok(1)
+valuations	change-effect	one-step	10	read-b opposite-c	ok(1)	rejected
+valuations	change-effect	either-name	10	read-b read-b	rejected	ok(1)
+valuations	change-effect	reuse-then-change	10	read-b read-b	rejected	ok(1)
+valuations	change-effect	change-then-reuse	10	read-b read-b	rejected	ok(1)
+valuations	change-effect	two-steps	10	read-b read-b	rejected	ok(1)
+valuations	change-effect	reuse-twice	10	read-b read-b	rejected	ok(1)
+valuations	change-effect	change-twice	10	read-b read-b	rejected	ok(1)
+valuations	change-effect	either-order	10	read-b read-b	rejected	ok(1)
+valuations	reuse-observation	change-observation	10	read-b read-b	ok(1)	rejected
+valuations	reuse-observation	reuse-context	10	read-b opposite-c	ok(1)	rejected
+valuations	reuse-observation	change-context	10	read-b read-b	ok(1)	rejected
+valuations	reuse-observation	one-step	10	read-b read-b	ok(1)	rejected
+valuations	reuse-observation	either-name	10	read-b read-b repeat-b	ok(1)	rejected
+valuations	reuse-observation	reuse-then-change	10	read-b repeat-b repeat-b	ok(1)	rejected
+valuations	reuse-observation	change-then-reuse	10	read-b read-b repeat-b	ok(1)	rejected
+valuations	reuse-observation	two-steps	10	read-b read-b read-b	ok(1)	rejected
+valuations	reuse-observation	reuse-twice	10	read-b repeat-b read-b	ok(1)	rejected
+valuations	reuse-observation	change-twice	10	read-b read-b read-b	ok(1)	rejected
+valuations	reuse-observation	either-order	10	read-b read-b repeat-b repeat-b	ok(1)	rejected
+valuations	change-observation	reuse-context	10	read-b read-b	rejected	ok(1)
+valuations	change-observation	change-context	10	read-b opposite-c	rejected	ok(1)
+valuations	change-observation	either-name	10	read-b read-b	rejected	ok(1)
+valuations	change-observation	reuse-then-change	10	read-b read-b	rejected	ok(1)
+valuations	change-observation	change-then-reuse	10	read-b read-b	rejected	ok(1)
+valuations	change-observation	two-steps	10	read-b read-b	rejected	ok(1)
+valuations	change-observation	reuse-twice	10	read-b read-b	rejected	ok(1)
+valuations	change-observation	change-twice	10	read-b read-b	rejected	ok(1)
+valuations	change-observation	either-order	10	read-b read-b	rejected	ok(1)
+valuations	reuse-context	change-context	10	read-b read-b	ok(1)	rejected
+valuations	reuse-context	one-step	10	read-b read-b	ok(1)	rejected
+valuations	reuse-context	either-name	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-context	reuse-then-change	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-context	change-then-reuse	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-context	two-steps	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-context	reuse-twice	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-context	change-twice	10	read-b opposite-c	rejected	ok(1)
+valuations	reuse-context	either-order	10	read-b opposite-c	rejected	ok(1)
+valuations	change-context	one-step	10	read-b opposite-c	ok(1)	rejected
+valuations	change-context	either-name	10	read-b read-b	rejected	ok(1)
+valuations	change-context	reuse-then-change	10	read-b read-b	rejected	ok(1)
+valuations	change-context	change-then-reuse	10	read-b read-b	rejected	ok(1)
+valuations	change-context	two-steps	10	read-b read-b	rejected	ok(1)
+valuations	change-context	reuse-twice	10	read-b read-b	rejected	ok(1)
+valuations	change-context	change-twice	10	read-b read-b	rejected	ok(1)
+valuations	change-context	either-order	10	read-b read-b	rejected	ok(1)
+valuations	one-step	either-name	10	read-b read-b	rejected	ok(1)
+valuations	one-step	reuse-then-change	10	read-b read-b	rejected	ok(1)
+valuations	one-step	change-then-reuse	10	read-b read-b	rejected	ok(1)
+valuations	one-step	two-steps	10	read-b read-b	rejected	ok(1)
+valuations	one-step	reuse-twice	10	read-b read-b	rejected	ok(1)
+valuations	one-step	change-twice	10	read-b read-b	rejected	ok(1)
+valuations	one-step	either-order	10	read-b read-b	rejected	ok(1)
+valuations	either-name	reuse-then-change	10	read-b read-b repeat-b	rejected	ok(1)
+valuations	either-name	change-then-reuse	10	read-b repeat-b repeat-b	rejected	ok(1)
+valuations	either-name	two-steps	10	read-b read-b read-b	ok(1)	rejected
+valuations	either-name	reuse-twice	10	read-b read-b repeat-b	rejected	ok(1)
+valuations	either-name	change-twice	10	read-b read-b read-b	ok(1)	rejected
+valuations	either-name	either-order	10	read-b read-b repeat-b	rejected	ok(1)
+valuations	reuse-then-change	change-then-reuse	10	read-b read-b repeat-b	ok(1)	rejected
+valuations	reuse-then-change	two-steps	10	read-b read-b read-b	ok(1)	rejected
+valuations	reuse-then-change	reuse-twice	10	read-b repeat-b read-b	ok(1)	rejected
+valuations	reuse-then-change	change-twice	10	read-b read-b read-b	ok(1)	rejected
+valuations	reuse-then-change	either-order	10	read-b repeat-b repeat-b	rejected	ok(1)
+valuations	change-then-reuse	two-steps	10	read-b read-b read-b	ok(1)	rejected
+valuations	change-then-reuse	reuse-twice	10	read-b read-b repeat-b	rejected	ok(1)
+valuations	change-then-reuse	change-twice	10	read-b read-b read-b	ok(1)	rejected
+valuations	change-then-reuse	either-order	10	read-b read-b repeat-b	rejected	ok(1)
+valuations	two-steps	reuse-twice	10	read-b read-b read-b	rejected	ok(1)
+valuations	two-steps	change-twice	10	read-b read-b repeat-b	rejected	ok(1)
+valuations	two-steps	either-order	10	read-b read-b read-b	rejected	ok(1)
+valuations	reuse-twice	change-twice	10	read-b read-b read-b	ok(1)	rejected
+valuations	reuse-twice	either-order	10	read-b repeat-b read-b	rejected	ok(1)
+valuations	change-twice	either-order	10	read-b read-b read-b	rejected	ok(1)
+sign-pair	free	reuse-name	1	keep-sign negate	ok(-1)	rejected
+sign-pair	free	change-name	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	free	reuse-effect	1	keep-sign negate	ok(-1)	rejected
+sign-pair	free	change-effect	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	free	reuse-observation	1	keep-sign negate	ok(-1)	rejected
+sign-pair	free	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	free	reuse-context	1	keep-sign negate	ok(-1)	rejected
+sign-pair	free	change-context	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	free	one-step	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	free	either-name	1	keep-sign keep-sign negate	ok(-1)	rejected
+sign-pair	free	reuse-then-change	1	keep-sign negate negate	ok(1)	rejected
+sign-pair	free	change-then-reuse	1	keep-sign keep-sign negate	ok(-1)	rejected
+sign-pair	free	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+sign-pair	free	reuse-twice	1	keep-sign negate keep-sign	ok(-1)	rejected
+sign-pair	free	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+sign-pair	free	either-order	1	keep-sign keep-sign negate negate	ok(1)	rejected
+sign-pair	reuse-name	change-name	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-name	change-effect	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-name	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-name	change-context	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-name	one-step	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-name	either-name	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-name	reuse-then-change	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-name	change-then-reuse	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-name	two-steps	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-name	reuse-twice	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-name	change-twice	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-name	either-order	1	keep-sign negate	rejected	ok(-1)
+sign-pair	change-name	reuse-effect	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-name	reuse-observation	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-name	reuse-context	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-name	one-step	1	keep-sign negate	ok(-1)	rejected
+sign-pair	change-name	either-name	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-name	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-name	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-name	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-name	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-name	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-name	either-order	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	reuse-effect	change-effect	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-effect	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-effect	change-context	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-effect	one-step	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-effect	either-name	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-effect	reuse-then-change	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-effect	change-then-reuse	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-effect	two-steps	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-effect	reuse-twice	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-effect	change-twice	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-effect	either-order	1	keep-sign negate	rejected	ok(-1)
+sign-pair	change-effect	reuse-observation	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-effect	reuse-context	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-effect	one-step	1	keep-sign negate	ok(-1)	rejected
+sign-pair	change-effect	either-name	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-effect	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-effect	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-effect	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-effect	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-effect	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-effect	either-order	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	reuse-observation	change-observation	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-observation	change-context	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-observation	one-step	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-observation	either-name	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-observation	reuse-then-change	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-observation	change-then-reuse	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-observation	two-steps	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-observation	reuse-twice	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-observation	change-twice	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-observation	either-order	1	keep-sign negate	rejected	ok(-1)
+sign-pair	change-observation	reuse-context	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-observation	one-step	1	keep-sign negate	ok(-1)	rejected
+sign-pair	change-observation	either-name	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-observation	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-observation	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-observation	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-observation	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-observation	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-observation	either-order	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	reuse-context	change-context	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-context	one-step	1	keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-context	either-name	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-context	reuse-then-change	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-context	change-then-reuse	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-context	two-steps	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-context	reuse-twice	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-context	change-twice	1	keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-context	either-order	1	keep-sign negate	rejected	ok(-1)
+sign-pair	change-context	one-step	1	keep-sign negate	ok(-1)	rejected
+sign-pair	change-context	either-name	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-context	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-context	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-context	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-context	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-context	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	change-context	either-order	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	one-step	either-name	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	one-step	reuse-then-change	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	one-step	change-then-reuse	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	one-step	two-steps	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	one-step	reuse-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	one-step	change-twice	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	one-step	either-order	1	keep-sign keep-sign	rejected	ok(1)
+sign-pair	either-name	reuse-then-change	1	keep-sign keep-sign negate	rejected	ok(-1)
+sign-pair	either-name	change-then-reuse	1	keep-sign negate negate	rejected	ok(1)
+sign-pair	either-name	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+sign-pair	either-name	reuse-twice	1	keep-sign keep-sign negate	rejected	ok(-1)
+sign-pair	either-name	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+sign-pair	either-name	either-order	1	keep-sign keep-sign negate	rejected	ok(-1)
+sign-pair	reuse-then-change	change-then-reuse	1	keep-sign keep-sign negate	ok(-1)	rejected
+sign-pair	reuse-then-change	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-then-change	reuse-twice	1	keep-sign negate keep-sign	ok(-1)	rejected
+sign-pair	reuse-then-change	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-then-change	either-order	1	keep-sign negate negate	rejected	ok(1)
+sign-pair	change-then-reuse	two-steps	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+sign-pair	change-then-reuse	reuse-twice	1	keep-sign keep-sign negate	rejected	ok(-1)
+sign-pair	change-then-reuse	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+sign-pair	change-then-reuse	either-order	1	keep-sign keep-sign negate	rejected	ok(-1)
+sign-pair	two-steps	reuse-twice	1	keep-sign keep-sign keep-sign	rejected	ok(1)
+sign-pair	two-steps	change-twice	1	keep-sign keep-sign negate	rejected	ok(-1)
+sign-pair	two-steps	either-order	1	keep-sign keep-sign keep-sign	rejected	ok(1)
+sign-pair	reuse-twice	change-twice	1	keep-sign keep-sign keep-sign	ok(1)	rejected
+sign-pair	reuse-twice	either-order	1	keep-sign negate keep-sign	rejected	ok(-1)
+sign-pair	change-twice	either-order	1	keep-sign keep-sign keep-sign	rejected	ok(1)

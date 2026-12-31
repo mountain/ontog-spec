@@ -53,3 +53,5 @@ python3 conformance/check.py
 [O2 · 从变化过程辨认同一实体](research/continuity/README.zh-CN.md)（非规范性研究）
 
 [O3 · 变换的同一性与上下文中的替换](research/transformation/README.zh-CN.md)（非规范性研究）
+
+[O4 · 协议的同一性与组合](research/protocol-identity/README.zh-CN.md)（非规范性研究）

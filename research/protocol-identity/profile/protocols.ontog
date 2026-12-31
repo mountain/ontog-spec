@@ -1,0 +1,322 @@
+# O4. An atomic protocol constrains consecutive calls. A compound
+# protocol talks about whole programs or consecutive parts of one.
+protocol.schema {
+    {relation:composition}｜{relation:identity}｜{relation:menus}｜{relation:probes}｜{relation:terms}｜{relation:laws}
+
+    composition.relation
+    identity.relation
+    menus.relation
+    probes.relation
+    terms.relation
+    laws.relation
+}
+
+# Reuse the law and identity vocabulary of O3.
+free.protocol {
+    {law:between}｜{identity:by}
+
+    free
+    name
+}
+
+reuse-name.protocol {
+    {law:between}｜{identity:by}
+
+    reuse
+    name
+}
+
+change-name.protocol {
+    {law:between}｜{identity:by}
+
+    change
+    name
+}
+
+reuse-effect.protocol {
+    {law:between}｜{identity:by}
+
+    reuse
+    effect
+}
+
+change-effect.protocol {
+    {law:between}｜{identity:by}
+
+    change
+    effect
+}
+
+reuse-observation.protocol {
+    {law:between}｜{identity:by}
+
+    reuse
+    observation
+}
+
+change-observation.protocol {
+    {law:between}｜{identity:by}
+
+    change
+    observation
+}
+
+reuse-context.protocol {
+    {law:between}｜{identity:by}
+
+    reuse
+    context
+}
+
+change-context.protocol {
+    {law:between}｜{identity:by}
+
+    change
+    context
+}
+
+# All and any test a complete word. A split tries a prefix on the
+# left and the remaining suffix on the right. Either part may be empty.
+composition.relation {
+    {composition:name}｜{word:over}｜{condition:require}
+
+    both
+    whole
+    all
+
+    either
+    whole
+    any
+
+    then
+    split
+    all
+}
+
+# Both a repeat and a change are required. No second call can satisfy both.
+one-step.protocol {
+    {protocol:left}｜{composition:by}｜{protocol:right}
+
+    reuse-name
+    both
+    change-name
+}
+
+either-name.protocol {
+    {protocol:left}｜{composition:by}｜{protocol:right}
+
+    reuse-name
+    either
+    change-name
+}
+
+reuse-then-change.protocol {
+    {protocol:left}｜{composition:by}｜{protocol:right}
+
+    reuse-name
+    then
+    change-name
+}
+
+change-then-reuse.protocol {
+    {protocol:left}｜{composition:by}｜{protocol:right}
+
+    change-name
+    then
+    reuse-name
+}
+
+two-steps.protocol {
+    {protocol:left}｜{composition:by}｜{protocol:right}
+
+    one-step
+    then
+    one-step
+}
+
+reuse-twice.protocol {
+    {protocol:left}｜{composition:by}｜{protocol:right}
+
+    reuse-name
+    then
+    reuse-name
+}
+
+change-twice.protocol {
+    {protocol:left}｜{composition:by}｜{protocol:right}
+
+    change-name
+    then
+    change-name
+}
+
+either-order.protocol {
+    {protocol:left}｜{composition:by}｜{protocol:right}
+
+    reuse-then-change
+    either
+    change-then-reuse
+}
+
+identity.relation {
+    {identity:name}｜{observation:compare}
+
+    name
+    declaration
+
+    substitution
+    substitutions
+
+    pairs
+    two-calls
+
+    trace
+    language
+}
+
+# Take a smaller menu from an existing scope, keeping inputs and reading.
+menus.relation {
+    {scope:name}｜{scope:from}｜{transformation:member}
+
+    sign-pair
+    signed
+    keep-sign
+
+    sign-pair
+    signed
+    negate
+}
+
+# Plug each of two protocols into the same left hole. Does the observed
+# relation now differ? The latter probes admit programs of unbounded length.
+probes.relation {
+    {composition:by}｜{protocol:right}｜{identity:compare}
+
+    both
+    reuse-name
+    substitution
+
+    either
+    reuse-effect
+    substitution
+
+    either
+    reuse-observation
+    substitution
+}
+
+# A law binds first, second and third to ordinary protocols.
+# Intermediate terms use exactly the same roles as compound declarations.
+terms.relation {
+    {protocol:name}｜{protocol:left}｜{composition:by}｜{protocol:right}
+
+    common
+    first
+    both
+    second
+
+    reversed-common
+    second
+    both
+    first
+
+    alternative
+    first
+    either
+    second
+
+    reversed-alternative
+    second
+    either
+    first
+
+    forward
+    first
+    then
+    second
+
+    backward
+    second
+    then
+    first
+
+    last-two
+    second
+    then
+    third
+
+    first-two-then-third
+    forward
+    then
+    third
+
+    first-then-last-two
+    first
+    then
+    last-two
+
+    first-then-third
+    first
+    then
+    third
+
+    common-ending
+    second
+    both
+    third
+
+    first-then-common
+    first
+    then
+    common-ending
+
+    common-with-first
+    forward
+    both
+    first-then-third
+
+    common-then-third
+    common
+    then
+    third
+
+    common-with-third
+    first-then-third
+    both
+    last-two
+}
+
+# A failed equation asks for the shortest counterexample.
+laws.relation {
+    {law:name}｜{protocol:left}｜{protocol:right}｜{identity:by}
+
+    both-commutes
+    common
+    reversed-common
+    trace
+
+    either-commutes
+    alternative
+    reversed-alternative
+    trace
+
+    then-commutes
+    forward
+    backward
+    trace
+
+    then-associates
+    first-two-then-third
+    first-then-last-two
+    trace
+
+    shared-prefix
+    first-then-common
+    common-with-first
+    trace
+
+    shared-suffix
+    common-then-third
+    common-with-third
+    trace
+}

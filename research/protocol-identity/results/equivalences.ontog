@@ -1,0 +1,11253 @@
+equivalences.relation {
+    {scope:within}｜{identity:by}｜{protocol:left}｜{protocol:right}
+
+    city-names
+    name
+    free
+    free
+
+    city-names
+    substitution
+    free
+    free
+
+    city-names
+    pairs
+    free
+    free
+
+    city-names
+    trace
+    free
+    free
+
+    city-names
+    substitution
+    free
+    reuse-observation
+
+    city-names
+    pairs
+    free
+    reuse-observation
+
+    city-names
+    trace
+    free
+    reuse-observation
+
+    city-names
+    substitution
+    free
+    change-observation
+
+    city-names
+    substitution
+    free
+    reuse-context
+
+    city-names
+    pairs
+    free
+    reuse-context
+
+    city-names
+    trace
+    free
+    reuse-context
+
+    city-names
+    substitution
+    free
+    change-context
+
+    city-names
+    substitution
+    free
+    one-step
+
+    city-names
+    pairs
+    free
+    either-name
+
+    city-names
+    pairs
+    free
+    reuse-then-change
+
+    city-names
+    pairs
+    free
+    change-then-reuse
+
+    city-names
+    substitution
+    free
+    two-steps
+
+    city-names
+    pairs
+    free
+    two-steps
+
+    city-names
+    pairs
+    free
+    reuse-twice
+
+    city-names
+    pairs
+    free
+    change-twice
+
+    city-names
+    pairs
+    free
+    either-order
+
+    city-names
+    name
+    reuse-name
+    reuse-name
+
+    city-names
+    substitution
+    reuse-name
+    reuse-name
+
+    city-names
+    pairs
+    reuse-name
+    reuse-name
+
+    city-names
+    trace
+    reuse-name
+    reuse-name
+
+    city-names
+    substitution
+    reuse-name
+    change-name
+
+    city-names
+    substitution
+    reuse-name
+    either-name
+
+    city-names
+    substitution
+    reuse-name
+    reuse-then-change
+
+    city-names
+    substitution
+    reuse-name
+    change-then-reuse
+
+    city-names
+    substitution
+    reuse-name
+    reuse-twice
+
+    city-names
+    substitution
+    reuse-name
+    change-twice
+
+    city-names
+    substitution
+    reuse-name
+    either-order
+
+    city-names
+    substitution
+    change-name
+    reuse-name
+
+    city-names
+    name
+    change-name
+    change-name
+
+    city-names
+    substitution
+    change-name
+    change-name
+
+    city-names
+    pairs
+    change-name
+    change-name
+
+    city-names
+    trace
+    change-name
+    change-name
+
+    city-names
+    substitution
+    change-name
+    either-name
+
+    city-names
+    substitution
+    change-name
+    reuse-then-change
+
+    city-names
+    substitution
+    change-name
+    change-then-reuse
+
+    city-names
+    substitution
+    change-name
+    reuse-twice
+
+    city-names
+    substitution
+    change-name
+    change-twice
+
+    city-names
+    substitution
+    change-name
+    either-order
+
+    city-names
+    name
+    reuse-effect
+    reuse-effect
+
+    city-names
+    substitution
+    reuse-effect
+    reuse-effect
+
+    city-names
+    pairs
+    reuse-effect
+    reuse-effect
+
+    city-names
+    trace
+    reuse-effect
+    reuse-effect
+
+    city-names
+    substitution
+    reuse-effect
+    change-effect
+
+    city-names
+    substitution
+    change-effect
+    reuse-effect
+
+    city-names
+    name
+    change-effect
+    change-effect
+
+    city-names
+    substitution
+    change-effect
+    change-effect
+
+    city-names
+    pairs
+    change-effect
+    change-effect
+
+    city-names
+    trace
+    change-effect
+    change-effect
+
+    city-names
+    substitution
+    reuse-observation
+    free
+
+    city-names
+    pairs
+    reuse-observation
+    free
+
+    city-names
+    trace
+    reuse-observation
+    free
+
+    city-names
+    name
+    reuse-observation
+    reuse-observation
+
+    city-names
+    substitution
+    reuse-observation
+    reuse-observation
+
+    city-names
+    pairs
+    reuse-observation
+    reuse-observation
+
+    city-names
+    trace
+    reuse-observation
+    reuse-observation
+
+    city-names
+    substitution
+    reuse-observation
+    change-observation
+
+    city-names
+    substitution
+    reuse-observation
+    reuse-context
+
+    city-names
+    pairs
+    reuse-observation
+    reuse-context
+
+    city-names
+    trace
+    reuse-observation
+    reuse-context
+
+    city-names
+    substitution
+    reuse-observation
+    change-context
+
+    city-names
+    substitution
+    reuse-observation
+    one-step
+
+    city-names
+    pairs
+    reuse-observation
+    either-name
+
+    city-names
+    pairs
+    reuse-observation
+    reuse-then-change
+
+    city-names
+    pairs
+    reuse-observation
+    change-then-reuse
+
+    city-names
+    substitution
+    reuse-observation
+    two-steps
+
+    city-names
+    pairs
+    reuse-observation
+    two-steps
+
+    city-names
+    pairs
+    reuse-observation
+    reuse-twice
+
+    city-names
+    pairs
+    reuse-observation
+    change-twice
+
+    city-names
+    pairs
+    reuse-observation
+    either-order
+
+    city-names
+    substitution
+    change-observation
+    free
+
+    city-names
+    substitution
+    change-observation
+    reuse-observation
+
+    city-names
+    name
+    change-observation
+    change-observation
+
+    city-names
+    substitution
+    change-observation
+    change-observation
+
+    city-names
+    pairs
+    change-observation
+    change-observation
+
+    city-names
+    trace
+    change-observation
+    change-observation
+
+    city-names
+    substitution
+    change-observation
+    reuse-context
+
+    city-names
+    substitution
+    change-observation
+    change-context
+
+    city-names
+    pairs
+    change-observation
+    change-context
+
+    city-names
+    trace
+    change-observation
+    change-context
+
+    city-names
+    substitution
+    change-observation
+    one-step
+
+    city-names
+    pairs
+    change-observation
+    one-step
+
+    city-names
+    trace
+    change-observation
+    one-step
+
+    city-names
+    substitution
+    change-observation
+    two-steps
+
+    city-names
+    substitution
+    reuse-context
+    free
+
+    city-names
+    pairs
+    reuse-context
+    free
+
+    city-names
+    trace
+    reuse-context
+    free
+
+    city-names
+    substitution
+    reuse-context
+    reuse-observation
+
+    city-names
+    pairs
+    reuse-context
+    reuse-observation
+
+    city-names
+    trace
+    reuse-context
+    reuse-observation
+
+    city-names
+    substitution
+    reuse-context
+    change-observation
+
+    city-names
+    name
+    reuse-context
+    reuse-context
+
+    city-names
+    substitution
+    reuse-context
+    reuse-context
+
+    city-names
+    pairs
+    reuse-context
+    reuse-context
+
+    city-names
+    trace
+    reuse-context
+    reuse-context
+
+    city-names
+    substitution
+    reuse-context
+    change-context
+
+    city-names
+    substitution
+    reuse-context
+    one-step
+
+    city-names
+    pairs
+    reuse-context
+    either-name
+
+    city-names
+    pairs
+    reuse-context
+    reuse-then-change
+
+    city-names
+    pairs
+    reuse-context
+    change-then-reuse
+
+    city-names
+    substitution
+    reuse-context
+    two-steps
+
+    city-names
+    pairs
+    reuse-context
+    two-steps
+
+    city-names
+    pairs
+    reuse-context
+    reuse-twice
+
+    city-names
+    pairs
+    reuse-context
+    change-twice
+
+    city-names
+    pairs
+    reuse-context
+    either-order
+
+    city-names
+    substitution
+    change-context
+    free
+
+    city-names
+    substitution
+    change-context
+    reuse-observation
+
+    city-names
+    substitution
+    change-context
+    change-observation
+
+    city-names
+    pairs
+    change-context
+    change-observation
+
+    city-names
+    trace
+    change-context
+    change-observation
+
+    city-names
+    substitution
+    change-context
+    reuse-context
+
+    city-names
+    name
+    change-context
+    change-context
+
+    city-names
+    substitution
+    change-context
+    change-context
+
+    city-names
+    pairs
+    change-context
+    change-context
+
+    city-names
+    trace
+    change-context
+    change-context
+
+    city-names
+    substitution
+    change-context
+    one-step
+
+    city-names
+    pairs
+    change-context
+    one-step
+
+    city-names
+    trace
+    change-context
+    one-step
+
+    city-names
+    substitution
+    change-context
+    two-steps
+
+    city-names
+    substitution
+    one-step
+    free
+
+    city-names
+    substitution
+    one-step
+    reuse-observation
+
+    city-names
+    substitution
+    one-step
+    change-observation
+
+    city-names
+    pairs
+    one-step
+    change-observation
+
+    city-names
+    trace
+    one-step
+    change-observation
+
+    city-names
+    substitution
+    one-step
+    reuse-context
+
+    city-names
+    substitution
+    one-step
+    change-context
+
+    city-names
+    pairs
+    one-step
+    change-context
+
+    city-names
+    trace
+    one-step
+    change-context
+
+    city-names
+    name
+    one-step
+    one-step
+
+    city-names
+    substitution
+    one-step
+    one-step
+
+    city-names
+    pairs
+    one-step
+    one-step
+
+    city-names
+    trace
+    one-step
+    one-step
+
+    city-names
+    substitution
+    one-step
+    two-steps
+
+    city-names
+    pairs
+    either-name
+    free
+
+    city-names
+    substitution
+    either-name
+    reuse-name
+
+    city-names
+    substitution
+    either-name
+    change-name
+
+    city-names
+    pairs
+    either-name
+    reuse-observation
+
+    city-names
+    pairs
+    either-name
+    reuse-context
+
+    city-names
+    name
+    either-name
+    either-name
+
+    city-names
+    substitution
+    either-name
+    either-name
+
+    city-names
+    pairs
+    either-name
+    either-name
+
+    city-names
+    trace
+    either-name
+    either-name
+
+    city-names
+    substitution
+    either-name
+    reuse-then-change
+
+    city-names
+    pairs
+    either-name
+    reuse-then-change
+
+    city-names
+    substitution
+    either-name
+    change-then-reuse
+
+    city-names
+    pairs
+    either-name
+    change-then-reuse
+
+    city-names
+    pairs
+    either-name
+    two-steps
+
+    city-names
+    substitution
+    either-name
+    reuse-twice
+
+    city-names
+    pairs
+    either-name
+    reuse-twice
+
+    city-names
+    substitution
+    either-name
+    change-twice
+
+    city-names
+    pairs
+    either-name
+    change-twice
+
+    city-names
+    substitution
+    either-name
+    either-order
+
+    city-names
+    pairs
+    either-name
+    either-order
+
+    city-names
+    pairs
+    reuse-then-change
+    free
+
+    city-names
+    substitution
+    reuse-then-change
+    reuse-name
+
+    city-names
+    substitution
+    reuse-then-change
+    change-name
+
+    city-names
+    pairs
+    reuse-then-change
+    reuse-observation
+
+    city-names
+    pairs
+    reuse-then-change
+    reuse-context
+
+    city-names
+    substitution
+    reuse-then-change
+    either-name
+
+    city-names
+    pairs
+    reuse-then-change
+    either-name
+
+    city-names
+    name
+    reuse-then-change
+    reuse-then-change
+
+    city-names
+    substitution
+    reuse-then-change
+    reuse-then-change
+
+    city-names
+    pairs
+    reuse-then-change
+    reuse-then-change
+
+    city-names
+    trace
+    reuse-then-change
+    reuse-then-change
+
+    city-names
+    substitution
+    reuse-then-change
+    change-then-reuse
+
+    city-names
+    pairs
+    reuse-then-change
+    change-then-reuse
+
+    city-names
+    pairs
+    reuse-then-change
+    two-steps
+
+    city-names
+    substitution
+    reuse-then-change
+    reuse-twice
+
+    city-names
+    pairs
+    reuse-then-change
+    reuse-twice
+
+    city-names
+    substitution
+    reuse-then-change
+    change-twice
+
+    city-names
+    pairs
+    reuse-then-change
+    change-twice
+
+    city-names
+    substitution
+    reuse-then-change
+    either-order
+
+    city-names
+    pairs
+    reuse-then-change
+    either-order
+
+    city-names
+    pairs
+    change-then-reuse
+    free
+
+    city-names
+    substitution
+    change-then-reuse
+    reuse-name
+
+    city-names
+    substitution
+    change-then-reuse
+    change-name
+
+    city-names
+    pairs
+    change-then-reuse
+    reuse-observation
+
+    city-names
+    pairs
+    change-then-reuse
+    reuse-context
+
+    city-names
+    substitution
+    change-then-reuse
+    either-name
+
+    city-names
+    pairs
+    change-then-reuse
+    either-name
+
+    city-names
+    substitution
+    change-then-reuse
+    reuse-then-change
+
+    city-names
+    pairs
+    change-then-reuse
+    reuse-then-change
+
+    city-names
+    name
+    change-then-reuse
+    change-then-reuse
+
+    city-names
+    substitution
+    change-then-reuse
+    change-then-reuse
+
+    city-names
+    pairs
+    change-then-reuse
+    change-then-reuse
+
+    city-names
+    trace
+    change-then-reuse
+    change-then-reuse
+
+    city-names
+    pairs
+    change-then-reuse
+    two-steps
+
+    city-names
+    substitution
+    change-then-reuse
+    reuse-twice
+
+    city-names
+    pairs
+    change-then-reuse
+    reuse-twice
+
+    city-names
+    substitution
+    change-then-reuse
+    change-twice
+
+    city-names
+    pairs
+    change-then-reuse
+    change-twice
+
+    city-names
+    substitution
+    change-then-reuse
+    either-order
+
+    city-names
+    pairs
+    change-then-reuse
+    either-order
+
+    city-names
+    substitution
+    two-steps
+    free
+
+    city-names
+    pairs
+    two-steps
+    free
+
+    city-names
+    substitution
+    two-steps
+    reuse-observation
+
+    city-names
+    pairs
+    two-steps
+    reuse-observation
+
+    city-names
+    substitution
+    two-steps
+    change-observation
+
+    city-names
+    substitution
+    two-steps
+    reuse-context
+
+    city-names
+    pairs
+    two-steps
+    reuse-context
+
+    city-names
+    substitution
+    two-steps
+    change-context
+
+    city-names
+    substitution
+    two-steps
+    one-step
+
+    city-names
+    pairs
+    two-steps
+    either-name
+
+    city-names
+    pairs
+    two-steps
+    reuse-then-change
+
+    city-names
+    pairs
+    two-steps
+    change-then-reuse
+
+    city-names
+    name
+    two-steps
+    two-steps
+
+    city-names
+    substitution
+    two-steps
+    two-steps
+
+    city-names
+    pairs
+    two-steps
+    two-steps
+
+    city-names
+    trace
+    two-steps
+    two-steps
+
+    city-names
+    pairs
+    two-steps
+    reuse-twice
+
+    city-names
+    pairs
+    two-steps
+    change-twice
+
+    city-names
+    pairs
+    two-steps
+    either-order
+
+    city-names
+    pairs
+    reuse-twice
+    free
+
+    city-names
+    substitution
+    reuse-twice
+    reuse-name
+
+    city-names
+    substitution
+    reuse-twice
+    change-name
+
+    city-names
+    pairs
+    reuse-twice
+    reuse-observation
+
+    city-names
+    pairs
+    reuse-twice
+    reuse-context
+
+    city-names
+    substitution
+    reuse-twice
+    either-name
+
+    city-names
+    pairs
+    reuse-twice
+    either-name
+
+    city-names
+    substitution
+    reuse-twice
+    reuse-then-change
+
+    city-names
+    pairs
+    reuse-twice
+    reuse-then-change
+
+    city-names
+    substitution
+    reuse-twice
+    change-then-reuse
+
+    city-names
+    pairs
+    reuse-twice
+    change-then-reuse
+
+    city-names
+    pairs
+    reuse-twice
+    two-steps
+
+    city-names
+    name
+    reuse-twice
+    reuse-twice
+
+    city-names
+    substitution
+    reuse-twice
+    reuse-twice
+
+    city-names
+    pairs
+    reuse-twice
+    reuse-twice
+
+    city-names
+    trace
+    reuse-twice
+    reuse-twice
+
+    city-names
+    substitution
+    reuse-twice
+    change-twice
+
+    city-names
+    pairs
+    reuse-twice
+    change-twice
+
+    city-names
+    substitution
+    reuse-twice
+    either-order
+
+    city-names
+    pairs
+    reuse-twice
+    either-order
+
+    city-names
+    pairs
+    change-twice
+    free
+
+    city-names
+    substitution
+    change-twice
+    reuse-name
+
+    city-names
+    substitution
+    change-twice
+    change-name
+
+    city-names
+    pairs
+    change-twice
+    reuse-observation
+
+    city-names
+    pairs
+    change-twice
+    reuse-context
+
+    city-names
+    substitution
+    change-twice
+    either-name
+
+    city-names
+    pairs
+    change-twice
+    either-name
+
+    city-names
+    substitution
+    change-twice
+    reuse-then-change
+
+    city-names
+    pairs
+    change-twice
+    reuse-then-change
+
+    city-names
+    substitution
+    change-twice
+    change-then-reuse
+
+    city-names
+    pairs
+    change-twice
+    change-then-reuse
+
+    city-names
+    pairs
+    change-twice
+    two-steps
+
+    city-names
+    substitution
+    change-twice
+    reuse-twice
+
+    city-names
+    pairs
+    change-twice
+    reuse-twice
+
+    city-names
+    name
+    change-twice
+    change-twice
+
+    city-names
+    substitution
+    change-twice
+    change-twice
+
+    city-names
+    pairs
+    change-twice
+    change-twice
+
+    city-names
+    trace
+    change-twice
+    change-twice
+
+    city-names
+    substitution
+    change-twice
+    either-order
+
+    city-names
+    pairs
+    change-twice
+    either-order
+
+    city-names
+    pairs
+    either-order
+    free
+
+    city-names
+    substitution
+    either-order
+    reuse-name
+
+    city-names
+    substitution
+    either-order
+    change-name
+
+    city-names
+    pairs
+    either-order
+    reuse-observation
+
+    city-names
+    pairs
+    either-order
+    reuse-context
+
+    city-names
+    substitution
+    either-order
+    either-name
+
+    city-names
+    pairs
+    either-order
+    either-name
+
+    city-names
+    substitution
+    either-order
+    reuse-then-change
+
+    city-names
+    pairs
+    either-order
+    reuse-then-change
+
+    city-names
+    substitution
+    either-order
+    change-then-reuse
+
+    city-names
+    pairs
+    either-order
+    change-then-reuse
+
+    city-names
+    pairs
+    either-order
+    two-steps
+
+    city-names
+    substitution
+    either-order
+    reuse-twice
+
+    city-names
+    pairs
+    either-order
+    reuse-twice
+
+    city-names
+    substitution
+    either-order
+    change-twice
+
+    city-names
+    pairs
+    either-order
+    change-twice
+
+    city-names
+    name
+    either-order
+    either-order
+
+    city-names
+    substitution
+    either-order
+    either-order
+
+    city-names
+    pairs
+    either-order
+    either-order
+
+    city-names
+    trace
+    either-order
+    either-order
+
+    city-service
+    name
+    free
+    free
+
+    city-service
+    substitution
+    free
+    free
+
+    city-service
+    pairs
+    free
+    free
+
+    city-service
+    trace
+    free
+    free
+
+    city-service
+    substitution
+    free
+    reuse-effect
+
+    city-service
+    substitution
+    free
+    change-effect
+
+    city-service
+    substitution
+    free
+    change-observation
+
+    city-service
+    substitution
+    free
+    reuse-context
+
+    city-service
+    substitution
+    free
+    change-context
+
+    city-service
+    pairs
+    free
+    either-name
+
+    city-service
+    pairs
+    free
+    reuse-then-change
+
+    city-service
+    pairs
+    free
+    change-then-reuse
+
+    city-service
+    substitution
+    free
+    two-steps
+
+    city-service
+    pairs
+    free
+    two-steps
+
+    city-service
+    pairs
+    free
+    reuse-twice
+
+    city-service
+    pairs
+    free
+    change-twice
+
+    city-service
+    pairs
+    free
+    either-order
+
+    city-service
+    name
+    reuse-name
+    reuse-name
+
+    city-service
+    substitution
+    reuse-name
+    reuse-name
+
+    city-service
+    pairs
+    reuse-name
+    reuse-name
+
+    city-service
+    trace
+    reuse-name
+    reuse-name
+
+    city-service
+    substitution
+    reuse-name
+    change-name
+
+    city-service
+    substitution
+    reuse-name
+    either-name
+
+    city-service
+    substitution
+    reuse-name
+    reuse-then-change
+
+    city-service
+    substitution
+    reuse-name
+    change-then-reuse
+
+    city-service
+    substitution
+    reuse-name
+    reuse-twice
+
+    city-service
+    substitution
+    reuse-name
+    change-twice
+
+    city-service
+    substitution
+    reuse-name
+    either-order
+
+    city-service
+    substitution
+    change-name
+    reuse-name
+
+    city-service
+    name
+    change-name
+    change-name
+
+    city-service
+    substitution
+    change-name
+    change-name
+
+    city-service
+    pairs
+    change-name
+    change-name
+
+    city-service
+    trace
+    change-name
+    change-name
+
+    city-service
+    substitution
+    change-name
+    either-name
+
+    city-service
+    substitution
+    change-name
+    reuse-then-change
+
+    city-service
+    substitution
+    change-name
+    change-then-reuse
+
+    city-service
+    substitution
+    change-name
+    reuse-twice
+
+    city-service
+    substitution
+    change-name
+    change-twice
+
+    city-service
+    substitution
+    change-name
+    either-order
+
+    city-service
+    substitution
+    reuse-effect
+    free
+
+    city-service
+    name
+    reuse-effect
+    reuse-effect
+
+    city-service
+    substitution
+    reuse-effect
+    reuse-effect
+
+    city-service
+    pairs
+    reuse-effect
+    reuse-effect
+
+    city-service
+    trace
+    reuse-effect
+    reuse-effect
+
+    city-service
+    substitution
+    reuse-effect
+    change-effect
+
+    city-service
+    substitution
+    reuse-effect
+    change-observation
+
+    city-service
+    substitution
+    reuse-effect
+    reuse-context
+
+    city-service
+    pairs
+    reuse-effect
+    reuse-context
+
+    city-service
+    trace
+    reuse-effect
+    reuse-context
+
+    city-service
+    substitution
+    reuse-effect
+    change-context
+
+    city-service
+    substitution
+    reuse-effect
+    two-steps
+
+    city-service
+    substitution
+    change-effect
+    free
+
+    city-service
+    substitution
+    change-effect
+    reuse-effect
+
+    city-service
+    name
+    change-effect
+    change-effect
+
+    city-service
+    substitution
+    change-effect
+    change-effect
+
+    city-service
+    pairs
+    change-effect
+    change-effect
+
+    city-service
+    trace
+    change-effect
+    change-effect
+
+    city-service
+    substitution
+    change-effect
+    change-observation
+
+    city-service
+    substitution
+    change-effect
+    reuse-context
+
+    city-service
+    substitution
+    change-effect
+    change-context
+
+    city-service
+    pairs
+    change-effect
+    change-context
+
+    city-service
+    trace
+    change-effect
+    change-context
+
+    city-service
+    substitution
+    change-effect
+    two-steps
+
+    city-service
+    name
+    reuse-observation
+    reuse-observation
+
+    city-service
+    substitution
+    reuse-observation
+    reuse-observation
+
+    city-service
+    pairs
+    reuse-observation
+    reuse-observation
+
+    city-service
+    trace
+    reuse-observation
+    reuse-observation
+
+    city-service
+    substitution
+    reuse-observation
+    one-step
+
+    city-service
+    substitution
+    change-observation
+    free
+
+    city-service
+    substitution
+    change-observation
+    reuse-effect
+
+    city-service
+    substitution
+    change-observation
+    change-effect
+
+    city-service
+    name
+    change-observation
+    change-observation
+
+    city-service
+    substitution
+    change-observation
+    change-observation
+
+    city-service
+    pairs
+    change-observation
+    change-observation
+
+    city-service
+    trace
+    change-observation
+    change-observation
+
+    city-service
+    substitution
+    change-observation
+    reuse-context
+
+    city-service
+    substitution
+    change-observation
+    change-context
+
+    city-service
+    substitution
+    change-observation
+    two-steps
+
+    city-service
+    substitution
+    reuse-context
+    free
+
+    city-service
+    substitution
+    reuse-context
+    reuse-effect
+
+    city-service
+    pairs
+    reuse-context
+    reuse-effect
+
+    city-service
+    trace
+    reuse-context
+    reuse-effect
+
+    city-service
+    substitution
+    reuse-context
+    change-effect
+
+    city-service
+    substitution
+    reuse-context
+    change-observation
+
+    city-service
+    name
+    reuse-context
+    reuse-context
+
+    city-service
+    substitution
+    reuse-context
+    reuse-context
+
+    city-service
+    pairs
+    reuse-context
+    reuse-context
+
+    city-service
+    trace
+    reuse-context
+    reuse-context
+
+    city-service
+    substitution
+    reuse-context
+    change-context
+
+    city-service
+    substitution
+    reuse-context
+    two-steps
+
+    city-service
+    substitution
+    change-context
+    free
+
+    city-service
+    substitution
+    change-context
+    reuse-effect
+
+    city-service
+    substitution
+    change-context
+    change-effect
+
+    city-service
+    pairs
+    change-context
+    change-effect
+
+    city-service
+    trace
+    change-context
+    change-effect
+
+    city-service
+    substitution
+    change-context
+    change-observation
+
+    city-service
+    substitution
+    change-context
+    reuse-context
+
+    city-service
+    name
+    change-context
+    change-context
+
+    city-service
+    substitution
+    change-context
+    change-context
+
+    city-service
+    pairs
+    change-context
+    change-context
+
+    city-service
+    trace
+    change-context
+    change-context
+
+    city-service
+    substitution
+    change-context
+    two-steps
+
+    city-service
+    substitution
+    one-step
+    reuse-observation
+
+    city-service
+    name
+    one-step
+    one-step
+
+    city-service
+    substitution
+    one-step
+    one-step
+
+    city-service
+    pairs
+    one-step
+    one-step
+
+    city-service
+    trace
+    one-step
+    one-step
+
+    city-service
+    pairs
+    either-name
+    free
+
+    city-service
+    substitution
+    either-name
+    reuse-name
+
+    city-service
+    substitution
+    either-name
+    change-name
+
+    city-service
+    name
+    either-name
+    either-name
+
+    city-service
+    substitution
+    either-name
+    either-name
+
+    city-service
+    pairs
+    either-name
+    either-name
+
+    city-service
+    trace
+    either-name
+    either-name
+
+    city-service
+    substitution
+    either-name
+    reuse-then-change
+
+    city-service
+    pairs
+    either-name
+    reuse-then-change
+
+    city-service
+    substitution
+    either-name
+    change-then-reuse
+
+    city-service
+    pairs
+    either-name
+    change-then-reuse
+
+    city-service
+    pairs
+    either-name
+    two-steps
+
+    city-service
+    substitution
+    either-name
+    reuse-twice
+
+    city-service
+    pairs
+    either-name
+    reuse-twice
+
+    city-service
+    substitution
+    either-name
+    change-twice
+
+    city-service
+    pairs
+    either-name
+    change-twice
+
+    city-service
+    substitution
+    either-name
+    either-order
+
+    city-service
+    pairs
+    either-name
+    either-order
+
+    city-service
+    pairs
+    reuse-then-change
+    free
+
+    city-service
+    substitution
+    reuse-then-change
+    reuse-name
+
+    city-service
+    substitution
+    reuse-then-change
+    change-name
+
+    city-service
+    substitution
+    reuse-then-change
+    either-name
+
+    city-service
+    pairs
+    reuse-then-change
+    either-name
+
+    city-service
+    name
+    reuse-then-change
+    reuse-then-change
+
+    city-service
+    substitution
+    reuse-then-change
+    reuse-then-change
+
+    city-service
+    pairs
+    reuse-then-change
+    reuse-then-change
+
+    city-service
+    trace
+    reuse-then-change
+    reuse-then-change
+
+    city-service
+    substitution
+    reuse-then-change
+    change-then-reuse
+
+    city-service
+    pairs
+    reuse-then-change
+    change-then-reuse
+
+    city-service
+    pairs
+    reuse-then-change
+    two-steps
+
+    city-service
+    substitution
+    reuse-then-change
+    reuse-twice
+
+    city-service
+    pairs
+    reuse-then-change
+    reuse-twice
+
+    city-service
+    substitution
+    reuse-then-change
+    change-twice
+
+    city-service
+    pairs
+    reuse-then-change
+    change-twice
+
+    city-service
+    substitution
+    reuse-then-change
+    either-order
+
+    city-service
+    pairs
+    reuse-then-change
+    either-order
+
+    city-service
+    pairs
+    change-then-reuse
+    free
+
+    city-service
+    substitution
+    change-then-reuse
+    reuse-name
+
+    city-service
+    substitution
+    change-then-reuse
+    change-name
+
+    city-service
+    substitution
+    change-then-reuse
+    either-name
+
+    city-service
+    pairs
+    change-then-reuse
+    either-name
+
+    city-service
+    substitution
+    change-then-reuse
+    reuse-then-change
+
+    city-service
+    pairs
+    change-then-reuse
+    reuse-then-change
+
+    city-service
+    name
+    change-then-reuse
+    change-then-reuse
+
+    city-service
+    substitution
+    change-then-reuse
+    change-then-reuse
+
+    city-service
+    pairs
+    change-then-reuse
+    change-then-reuse
+
+    city-service
+    trace
+    change-then-reuse
+    change-then-reuse
+
+    city-service
+    pairs
+    change-then-reuse
+    two-steps
+
+    city-service
+    substitution
+    change-then-reuse
+    reuse-twice
+
+    city-service
+    pairs
+    change-then-reuse
+    reuse-twice
+
+    city-service
+    substitution
+    change-then-reuse
+    change-twice
+
+    city-service
+    pairs
+    change-then-reuse
+    change-twice
+
+    city-service
+    substitution
+    change-then-reuse
+    either-order
+
+    city-service
+    pairs
+    change-then-reuse
+    either-order
+
+    city-service
+    substitution
+    two-steps
+    free
+
+    city-service
+    pairs
+    two-steps
+    free
+
+    city-service
+    substitution
+    two-steps
+    reuse-effect
+
+    city-service
+    substitution
+    two-steps
+    change-effect
+
+    city-service
+    substitution
+    two-steps
+    change-observation
+
+    city-service
+    substitution
+    two-steps
+    reuse-context
+
+    city-service
+    substitution
+    two-steps
+    change-context
+
+    city-service
+    pairs
+    two-steps
+    either-name
+
+    city-service
+    pairs
+    two-steps
+    reuse-then-change
+
+    city-service
+    pairs
+    two-steps
+    change-then-reuse
+
+    city-service
+    name
+    two-steps
+    two-steps
+
+    city-service
+    substitution
+    two-steps
+    two-steps
+
+    city-service
+    pairs
+    two-steps
+    two-steps
+
+    city-service
+    trace
+    two-steps
+    two-steps
+
+    city-service
+    pairs
+    two-steps
+    reuse-twice
+
+    city-service
+    pairs
+    two-steps
+    change-twice
+
+    city-service
+    pairs
+    two-steps
+    either-order
+
+    city-service
+    pairs
+    reuse-twice
+    free
+
+    city-service
+    substitution
+    reuse-twice
+    reuse-name
+
+    city-service
+    substitution
+    reuse-twice
+    change-name
+
+    city-service
+    substitution
+    reuse-twice
+    either-name
+
+    city-service
+    pairs
+    reuse-twice
+    either-name
+
+    city-service
+    substitution
+    reuse-twice
+    reuse-then-change
+
+    city-service
+    pairs
+    reuse-twice
+    reuse-then-change
+
+    city-service
+    substitution
+    reuse-twice
+    change-then-reuse
+
+    city-service
+    pairs
+    reuse-twice
+    change-then-reuse
+
+    city-service
+    pairs
+    reuse-twice
+    two-steps
+
+    city-service
+    name
+    reuse-twice
+    reuse-twice
+
+    city-service
+    substitution
+    reuse-twice
+    reuse-twice
+
+    city-service
+    pairs
+    reuse-twice
+    reuse-twice
+
+    city-service
+    trace
+    reuse-twice
+    reuse-twice
+
+    city-service
+    substitution
+    reuse-twice
+    change-twice
+
+    city-service
+    pairs
+    reuse-twice
+    change-twice
+
+    city-service
+    substitution
+    reuse-twice
+    either-order
+
+    city-service
+    pairs
+    reuse-twice
+    either-order
+
+    city-service
+    pairs
+    change-twice
+    free
+
+    city-service
+    substitution
+    change-twice
+    reuse-name
+
+    city-service
+    substitution
+    change-twice
+    change-name
+
+    city-service
+    substitution
+    change-twice
+    either-name
+
+    city-service
+    pairs
+    change-twice
+    either-name
+
+    city-service
+    substitution
+    change-twice
+    reuse-then-change
+
+    city-service
+    pairs
+    change-twice
+    reuse-then-change
+
+    city-service
+    substitution
+    change-twice
+    change-then-reuse
+
+    city-service
+    pairs
+    change-twice
+    change-then-reuse
+
+    city-service
+    pairs
+    change-twice
+    two-steps
+
+    city-service
+    substitution
+    change-twice
+    reuse-twice
+
+    city-service
+    pairs
+    change-twice
+    reuse-twice
+
+    city-service
+    name
+    change-twice
+    change-twice
+
+    city-service
+    substitution
+    change-twice
+    change-twice
+
+    city-service
+    pairs
+    change-twice
+    change-twice
+
+    city-service
+    trace
+    change-twice
+    change-twice
+
+    city-service
+    substitution
+    change-twice
+    either-order
+
+    city-service
+    pairs
+    change-twice
+    either-order
+
+    city-service
+    pairs
+    either-order
+    free
+
+    city-service
+    substitution
+    either-order
+    reuse-name
+
+    city-service
+    substitution
+    either-order
+    change-name
+
+    city-service
+    substitution
+    either-order
+    either-name
+
+    city-service
+    pairs
+    either-order
+    either-name
+
+    city-service
+    substitution
+    either-order
+    reuse-then-change
+
+    city-service
+    pairs
+    either-order
+    reuse-then-change
+
+    city-service
+    substitution
+    either-order
+    change-then-reuse
+
+    city-service
+    pairs
+    either-order
+    change-then-reuse
+
+    city-service
+    pairs
+    either-order
+    two-steps
+
+    city-service
+    substitution
+    either-order
+    reuse-twice
+
+    city-service
+    pairs
+    either-order
+    reuse-twice
+
+    city-service
+    substitution
+    either-order
+    change-twice
+
+    city-service
+    pairs
+    either-order
+    change-twice
+
+    city-service
+    name
+    either-order
+    either-order
+
+    city-service
+    substitution
+    either-order
+    either-order
+
+    city-service
+    pairs
+    either-order
+    either-order
+
+    city-service
+    trace
+    either-order
+    either-order
+
+    positive
+    name
+    free
+    free
+
+    positive
+    substitution
+    free
+    free
+
+    positive
+    pairs
+    free
+    free
+
+    positive
+    trace
+    free
+    free
+
+    positive
+    substitution
+    free
+    reuse-effect
+
+    positive
+    pairs
+    free
+    reuse-effect
+
+    positive
+    trace
+    free
+    reuse-effect
+
+    positive
+    substitution
+    free
+    change-effect
+
+    positive
+    substitution
+    free
+    reuse-observation
+
+    positive
+    pairs
+    free
+    reuse-observation
+
+    positive
+    trace
+    free
+    reuse-observation
+
+    positive
+    substitution
+    free
+    change-observation
+
+    positive
+    substitution
+    free
+    reuse-context
+
+    positive
+    pairs
+    free
+    reuse-context
+
+    positive
+    trace
+    free
+    reuse-context
+
+    positive
+    substitution
+    free
+    change-context
+
+    positive
+    substitution
+    free
+    one-step
+
+    positive
+    pairs
+    free
+    either-name
+
+    positive
+    pairs
+    free
+    reuse-then-change
+
+    positive
+    pairs
+    free
+    change-then-reuse
+
+    positive
+    substitution
+    free
+    two-steps
+
+    positive
+    pairs
+    free
+    two-steps
+
+    positive
+    pairs
+    free
+    reuse-twice
+
+    positive
+    pairs
+    free
+    change-twice
+
+    positive
+    pairs
+    free
+    either-order
+
+    positive
+    name
+    reuse-name
+    reuse-name
+
+    positive
+    substitution
+    reuse-name
+    reuse-name
+
+    positive
+    pairs
+    reuse-name
+    reuse-name
+
+    positive
+    trace
+    reuse-name
+    reuse-name
+
+    positive
+    substitution
+    reuse-name
+    change-name
+
+    positive
+    substitution
+    reuse-name
+    either-name
+
+    positive
+    substitution
+    reuse-name
+    reuse-then-change
+
+    positive
+    substitution
+    reuse-name
+    change-then-reuse
+
+    positive
+    substitution
+    reuse-name
+    reuse-twice
+
+    positive
+    substitution
+    reuse-name
+    change-twice
+
+    positive
+    substitution
+    reuse-name
+    either-order
+
+    positive
+    substitution
+    change-name
+    reuse-name
+
+    positive
+    name
+    change-name
+    change-name
+
+    positive
+    substitution
+    change-name
+    change-name
+
+    positive
+    pairs
+    change-name
+    change-name
+
+    positive
+    trace
+    change-name
+    change-name
+
+    positive
+    substitution
+    change-name
+    either-name
+
+    positive
+    substitution
+    change-name
+    reuse-then-change
+
+    positive
+    substitution
+    change-name
+    change-then-reuse
+
+    positive
+    substitution
+    change-name
+    reuse-twice
+
+    positive
+    substitution
+    change-name
+    change-twice
+
+    positive
+    substitution
+    change-name
+    either-order
+
+    positive
+    substitution
+    reuse-effect
+    free
+
+    positive
+    pairs
+    reuse-effect
+    free
+
+    positive
+    trace
+    reuse-effect
+    free
+
+    positive
+    name
+    reuse-effect
+    reuse-effect
+
+    positive
+    substitution
+    reuse-effect
+    reuse-effect
+
+    positive
+    pairs
+    reuse-effect
+    reuse-effect
+
+    positive
+    trace
+    reuse-effect
+    reuse-effect
+
+    positive
+    substitution
+    reuse-effect
+    change-effect
+
+    positive
+    substitution
+    reuse-effect
+    reuse-observation
+
+    positive
+    pairs
+    reuse-effect
+    reuse-observation
+
+    positive
+    trace
+    reuse-effect
+    reuse-observation
+
+    positive
+    substitution
+    reuse-effect
+    change-observation
+
+    positive
+    substitution
+    reuse-effect
+    reuse-context
+
+    positive
+    pairs
+    reuse-effect
+    reuse-context
+
+    positive
+    trace
+    reuse-effect
+    reuse-context
+
+    positive
+    substitution
+    reuse-effect
+    change-context
+
+    positive
+    substitution
+    reuse-effect
+    one-step
+
+    positive
+    pairs
+    reuse-effect
+    either-name
+
+    positive
+    pairs
+    reuse-effect
+    reuse-then-change
+
+    positive
+    pairs
+    reuse-effect
+    change-then-reuse
+
+    positive
+    substitution
+    reuse-effect
+    two-steps
+
+    positive
+    pairs
+    reuse-effect
+    two-steps
+
+    positive
+    pairs
+    reuse-effect
+    reuse-twice
+
+    positive
+    pairs
+    reuse-effect
+    change-twice
+
+    positive
+    pairs
+    reuse-effect
+    either-order
+
+    positive
+    substitution
+    change-effect
+    free
+
+    positive
+    substitution
+    change-effect
+    reuse-effect
+
+    positive
+    name
+    change-effect
+    change-effect
+
+    positive
+    substitution
+    change-effect
+    change-effect
+
+    positive
+    pairs
+    change-effect
+    change-effect
+
+    positive
+    trace
+    change-effect
+    change-effect
+
+    positive
+    substitution
+    change-effect
+    reuse-observation
+
+    positive
+    substitution
+    change-effect
+    change-observation
+
+    positive
+    pairs
+    change-effect
+    change-observation
+
+    positive
+    trace
+    change-effect
+    change-observation
+
+    positive
+    substitution
+    change-effect
+    reuse-context
+
+    positive
+    substitution
+    change-effect
+    change-context
+
+    positive
+    pairs
+    change-effect
+    change-context
+
+    positive
+    trace
+    change-effect
+    change-context
+
+    positive
+    substitution
+    change-effect
+    one-step
+
+    positive
+    pairs
+    change-effect
+    one-step
+
+    positive
+    trace
+    change-effect
+    one-step
+
+    positive
+    substitution
+    change-effect
+    two-steps
+
+    positive
+    substitution
+    reuse-observation
+    free
+
+    positive
+    pairs
+    reuse-observation
+    free
+
+    positive
+    trace
+    reuse-observation
+    free
+
+    positive
+    substitution
+    reuse-observation
+    reuse-effect
+
+    positive
+    pairs
+    reuse-observation
+    reuse-effect
+
+    positive
+    trace
+    reuse-observation
+    reuse-effect
+
+    positive
+    substitution
+    reuse-observation
+    change-effect
+
+    positive
+    name
+    reuse-observation
+    reuse-observation
+
+    positive
+    substitution
+    reuse-observation
+    reuse-observation
+
+    positive
+    pairs
+    reuse-observation
+    reuse-observation
+
+    positive
+    trace
+    reuse-observation
+    reuse-observation
+
+    positive
+    substitution
+    reuse-observation
+    change-observation
+
+    positive
+    substitution
+    reuse-observation
+    reuse-context
+
+    positive
+    pairs
+    reuse-observation
+    reuse-context
+
+    positive
+    trace
+    reuse-observation
+    reuse-context
+
+    positive
+    substitution
+    reuse-observation
+    change-context
+
+    positive
+    substitution
+    reuse-observation
+    one-step
+
+    positive
+    pairs
+    reuse-observation
+    either-name
+
+    positive
+    pairs
+    reuse-observation
+    reuse-then-change
+
+    positive
+    pairs
+    reuse-observation
+    change-then-reuse
+
+    positive
+    substitution
+    reuse-observation
+    two-steps
+
+    positive
+    pairs
+    reuse-observation
+    two-steps
+
+    positive
+    pairs
+    reuse-observation
+    reuse-twice
+
+    positive
+    pairs
+    reuse-observation
+    change-twice
+
+    positive
+    pairs
+    reuse-observation
+    either-order
+
+    positive
+    substitution
+    change-observation
+    free
+
+    positive
+    substitution
+    change-observation
+    reuse-effect
+
+    positive
+    substitution
+    change-observation
+    change-effect
+
+    positive
+    pairs
+    change-observation
+    change-effect
+
+    positive
+    trace
+    change-observation
+    change-effect
+
+    positive
+    substitution
+    change-observation
+    reuse-observation
+
+    positive
+    name
+    change-observation
+    change-observation
+
+    positive
+    substitution
+    change-observation
+    change-observation
+
+    positive
+    pairs
+    change-observation
+    change-observation
+
+    positive
+    trace
+    change-observation
+    change-observation
+
+    positive
+    substitution
+    change-observation
+    reuse-context
+
+    positive
+    substitution
+    change-observation
+    change-context
+
+    positive
+    pairs
+    change-observation
+    change-context
+
+    positive
+    trace
+    change-observation
+    change-context
+
+    positive
+    substitution
+    change-observation
+    one-step
+
+    positive
+    pairs
+    change-observation
+    one-step
+
+    positive
+    trace
+    change-observation
+    one-step
+
+    positive
+    substitution
+    change-observation
+    two-steps
+
+    positive
+    substitution
+    reuse-context
+    free
+
+    positive
+    pairs
+    reuse-context
+    free
+
+    positive
+    trace
+    reuse-context
+    free
+
+    positive
+    substitution
+    reuse-context
+    reuse-effect
+
+    positive
+    pairs
+    reuse-context
+    reuse-effect
+
+    positive
+    trace
+    reuse-context
+    reuse-effect
+
+    positive
+    substitution
+    reuse-context
+    change-effect
+
+    positive
+    substitution
+    reuse-context
+    reuse-observation
+
+    positive
+    pairs
+    reuse-context
+    reuse-observation
+
+    positive
+    trace
+    reuse-context
+    reuse-observation
+
+    positive
+    substitution
+    reuse-context
+    change-observation
+
+    positive
+    name
+    reuse-context
+    reuse-context
+
+    positive
+    substitution
+    reuse-context
+    reuse-context
+
+    positive
+    pairs
+    reuse-context
+    reuse-context
+
+    positive
+    trace
+    reuse-context
+    reuse-context
+
+    positive
+    substitution
+    reuse-context
+    change-context
+
+    positive
+    substitution
+    reuse-context
+    one-step
+
+    positive
+    pairs
+    reuse-context
+    either-name
+
+    positive
+    pairs
+    reuse-context
+    reuse-then-change
+
+    positive
+    pairs
+    reuse-context
+    change-then-reuse
+
+    positive
+    substitution
+    reuse-context
+    two-steps
+
+    positive
+    pairs
+    reuse-context
+    two-steps
+
+    positive
+    pairs
+    reuse-context
+    reuse-twice
+
+    positive
+    pairs
+    reuse-context
+    change-twice
+
+    positive
+    pairs
+    reuse-context
+    either-order
+
+    positive
+    substitution
+    change-context
+    free
+
+    positive
+    substitution
+    change-context
+    reuse-effect
+
+    positive
+    substitution
+    change-context
+    change-effect
+
+    positive
+    pairs
+    change-context
+    change-effect
+
+    positive
+    trace
+    change-context
+    change-effect
+
+    positive
+    substitution
+    change-context
+    reuse-observation
+
+    positive
+    substitution
+    change-context
+    change-observation
+
+    positive
+    pairs
+    change-context
+    change-observation
+
+    positive
+    trace
+    change-context
+    change-observation
+
+    positive
+    substitution
+    change-context
+    reuse-context
+
+    positive
+    name
+    change-context
+    change-context
+
+    positive
+    substitution
+    change-context
+    change-context
+
+    positive
+    pairs
+    change-context
+    change-context
+
+    positive
+    trace
+    change-context
+    change-context
+
+    positive
+    substitution
+    change-context
+    one-step
+
+    positive
+    pairs
+    change-context
+    one-step
+
+    positive
+    trace
+    change-context
+    one-step
+
+    positive
+    substitution
+    change-context
+    two-steps
+
+    positive
+    substitution
+    one-step
+    free
+
+    positive
+    substitution
+    one-step
+    reuse-effect
+
+    positive
+    substitution
+    one-step
+    change-effect
+
+    positive
+    pairs
+    one-step
+    change-effect
+
+    positive
+    trace
+    one-step
+    change-effect
+
+    positive
+    substitution
+    one-step
+    reuse-observation
+
+    positive
+    substitution
+    one-step
+    change-observation
+
+    positive
+    pairs
+    one-step
+    change-observation
+
+    positive
+    trace
+    one-step
+    change-observation
+
+    positive
+    substitution
+    one-step
+    reuse-context
+
+    positive
+    substitution
+    one-step
+    change-context
+
+    positive
+    pairs
+    one-step
+    change-context
+
+    positive
+    trace
+    one-step
+    change-context
+
+    positive
+    name
+    one-step
+    one-step
+
+    positive
+    substitution
+    one-step
+    one-step
+
+    positive
+    pairs
+    one-step
+    one-step
+
+    positive
+    trace
+    one-step
+    one-step
+
+    positive
+    substitution
+    one-step
+    two-steps
+
+    positive
+    pairs
+    either-name
+    free
+
+    positive
+    substitution
+    either-name
+    reuse-name
+
+    positive
+    substitution
+    either-name
+    change-name
+
+    positive
+    pairs
+    either-name
+    reuse-effect
+
+    positive
+    pairs
+    either-name
+    reuse-observation
+
+    positive
+    pairs
+    either-name
+    reuse-context
+
+    positive
+    name
+    either-name
+    either-name
+
+    positive
+    substitution
+    either-name
+    either-name
+
+    positive
+    pairs
+    either-name
+    either-name
+
+    positive
+    trace
+    either-name
+    either-name
+
+    positive
+    substitution
+    either-name
+    reuse-then-change
+
+    positive
+    pairs
+    either-name
+    reuse-then-change
+
+    positive
+    substitution
+    either-name
+    change-then-reuse
+
+    positive
+    pairs
+    either-name
+    change-then-reuse
+
+    positive
+    pairs
+    either-name
+    two-steps
+
+    positive
+    substitution
+    either-name
+    reuse-twice
+
+    positive
+    pairs
+    either-name
+    reuse-twice
+
+    positive
+    substitution
+    either-name
+    change-twice
+
+    positive
+    pairs
+    either-name
+    change-twice
+
+    positive
+    substitution
+    either-name
+    either-order
+
+    positive
+    pairs
+    either-name
+    either-order
+
+    positive
+    pairs
+    reuse-then-change
+    free
+
+    positive
+    substitution
+    reuse-then-change
+    reuse-name
+
+    positive
+    substitution
+    reuse-then-change
+    change-name
+
+    positive
+    pairs
+    reuse-then-change
+    reuse-effect
+
+    positive
+    pairs
+    reuse-then-change
+    reuse-observation
+
+    positive
+    pairs
+    reuse-then-change
+    reuse-context
+
+    positive
+    substitution
+    reuse-then-change
+    either-name
+
+    positive
+    pairs
+    reuse-then-change
+    either-name
+
+    positive
+    name
+    reuse-then-change
+    reuse-then-change
+
+    positive
+    substitution
+    reuse-then-change
+    reuse-then-change
+
+    positive
+    pairs
+    reuse-then-change
+    reuse-then-change
+
+    positive
+    trace
+    reuse-then-change
+    reuse-then-change
+
+    positive
+    substitution
+    reuse-then-change
+    change-then-reuse
+
+    positive
+    pairs
+    reuse-then-change
+    change-then-reuse
+
+    positive
+    pairs
+    reuse-then-change
+    two-steps
+
+    positive
+    substitution
+    reuse-then-change
+    reuse-twice
+
+    positive
+    pairs
+    reuse-then-change
+    reuse-twice
+
+    positive
+    substitution
+    reuse-then-change
+    change-twice
+
+    positive
+    pairs
+    reuse-then-change
+    change-twice
+
+    positive
+    substitution
+    reuse-then-change
+    either-order
+
+    positive
+    pairs
+    reuse-then-change
+    either-order
+
+    positive
+    pairs
+    change-then-reuse
+    free
+
+    positive
+    substitution
+    change-then-reuse
+    reuse-name
+
+    positive
+    substitution
+    change-then-reuse
+    change-name
+
+    positive
+    pairs
+    change-then-reuse
+    reuse-effect
+
+    positive
+    pairs
+    change-then-reuse
+    reuse-observation
+
+    positive
+    pairs
+    change-then-reuse
+    reuse-context
+
+    positive
+    substitution
+    change-then-reuse
+    either-name
+
+    positive
+    pairs
+    change-then-reuse
+    either-name
+
+    positive
+    substitution
+    change-then-reuse
+    reuse-then-change
+
+    positive
+    pairs
+    change-then-reuse
+    reuse-then-change
+
+    positive
+    name
+    change-then-reuse
+    change-then-reuse
+
+    positive
+    substitution
+    change-then-reuse
+    change-then-reuse
+
+    positive
+    pairs
+    change-then-reuse
+    change-then-reuse
+
+    positive
+    trace
+    change-then-reuse
+    change-then-reuse
+
+    positive
+    pairs
+    change-then-reuse
+    two-steps
+
+    positive
+    substitution
+    change-then-reuse
+    reuse-twice
+
+    positive
+    pairs
+    change-then-reuse
+    reuse-twice
+
+    positive
+    substitution
+    change-then-reuse
+    change-twice
+
+    positive
+    pairs
+    change-then-reuse
+    change-twice
+
+    positive
+    substitution
+    change-then-reuse
+    either-order
+
+    positive
+    pairs
+    change-then-reuse
+    either-order
+
+    positive
+    substitution
+    two-steps
+    free
+
+    positive
+    pairs
+    two-steps
+    free
+
+    positive
+    substitution
+    two-steps
+    reuse-effect
+
+    positive
+    pairs
+    two-steps
+    reuse-effect
+
+    positive
+    substitution
+    two-steps
+    change-effect
+
+    positive
+    substitution
+    two-steps
+    reuse-observation
+
+    positive
+    pairs
+    two-steps
+    reuse-observation
+
+    positive
+    substitution
+    two-steps
+    change-observation
+
+    positive
+    substitution
+    two-steps
+    reuse-context
+
+    positive
+    pairs
+    two-steps
+    reuse-context
+
+    positive
+    substitution
+    two-steps
+    change-context
+
+    positive
+    substitution
+    two-steps
+    one-step
+
+    positive
+    pairs
+    two-steps
+    either-name
+
+    positive
+    pairs
+    two-steps
+    reuse-then-change
+
+    positive
+    pairs
+    two-steps
+    change-then-reuse
+
+    positive
+    name
+    two-steps
+    two-steps
+
+    positive
+    substitution
+    two-steps
+    two-steps
+
+    positive
+    pairs
+    two-steps
+    two-steps
+
+    positive
+    trace
+    two-steps
+    two-steps
+
+    positive
+    pairs
+    two-steps
+    reuse-twice
+
+    positive
+    pairs
+    two-steps
+    change-twice
+
+    positive
+    pairs
+    two-steps
+    either-order
+
+    positive
+    pairs
+    reuse-twice
+    free
+
+    positive
+    substitution
+    reuse-twice
+    reuse-name
+
+    positive
+    substitution
+    reuse-twice
+    change-name
+
+    positive
+    pairs
+    reuse-twice
+    reuse-effect
+
+    positive
+    pairs
+    reuse-twice
+    reuse-observation
+
+    positive
+    pairs
+    reuse-twice
+    reuse-context
+
+    positive
+    substitution
+    reuse-twice
+    either-name
+
+    positive
+    pairs
+    reuse-twice
+    either-name
+
+    positive
+    substitution
+    reuse-twice
+    reuse-then-change
+
+    positive
+    pairs
+    reuse-twice
+    reuse-then-change
+
+    positive
+    substitution
+    reuse-twice
+    change-then-reuse
+
+    positive
+    pairs
+    reuse-twice
+    change-then-reuse
+
+    positive
+    pairs
+    reuse-twice
+    two-steps
+
+    positive
+    name
+    reuse-twice
+    reuse-twice
+
+    positive
+    substitution
+    reuse-twice
+    reuse-twice
+
+    positive
+    pairs
+    reuse-twice
+    reuse-twice
+
+    positive
+    trace
+    reuse-twice
+    reuse-twice
+
+    positive
+    substitution
+    reuse-twice
+    change-twice
+
+    positive
+    pairs
+    reuse-twice
+    change-twice
+
+    positive
+    substitution
+    reuse-twice
+    either-order
+
+    positive
+    pairs
+    reuse-twice
+    either-order
+
+    positive
+    pairs
+    change-twice
+    free
+
+    positive
+    substitution
+    change-twice
+    reuse-name
+
+    positive
+    substitution
+    change-twice
+    change-name
+
+    positive
+    pairs
+    change-twice
+    reuse-effect
+
+    positive
+    pairs
+    change-twice
+    reuse-observation
+
+    positive
+    pairs
+    change-twice
+    reuse-context
+
+    positive
+    substitution
+    change-twice
+    either-name
+
+    positive
+    pairs
+    change-twice
+    either-name
+
+    positive
+    substitution
+    change-twice
+    reuse-then-change
+
+    positive
+    pairs
+    change-twice
+    reuse-then-change
+
+    positive
+    substitution
+    change-twice
+    change-then-reuse
+
+    positive
+    pairs
+    change-twice
+    change-then-reuse
+
+    positive
+    pairs
+    change-twice
+    two-steps
+
+    positive
+    substitution
+    change-twice
+    reuse-twice
+
+    positive
+    pairs
+    change-twice
+    reuse-twice
+
+    positive
+    name
+    change-twice
+    change-twice
+
+    positive
+    substitution
+    change-twice
+    change-twice
+
+    positive
+    pairs
+    change-twice
+    change-twice
+
+    positive
+    trace
+    change-twice
+    change-twice
+
+    positive
+    substitution
+    change-twice
+    either-order
+
+    positive
+    pairs
+    change-twice
+    either-order
+
+    positive
+    pairs
+    either-order
+    free
+
+    positive
+    substitution
+    either-order
+    reuse-name
+
+    positive
+    substitution
+    either-order
+    change-name
+
+    positive
+    pairs
+    either-order
+    reuse-effect
+
+    positive
+    pairs
+    either-order
+    reuse-observation
+
+    positive
+    pairs
+    either-order
+    reuse-context
+
+    positive
+    substitution
+    either-order
+    either-name
+
+    positive
+    pairs
+    either-order
+    either-name
+
+    positive
+    substitution
+    either-order
+    reuse-then-change
+
+    positive
+    pairs
+    either-order
+    reuse-then-change
+
+    positive
+    substitution
+    either-order
+    change-then-reuse
+
+    positive
+    pairs
+    either-order
+    change-then-reuse
+
+    positive
+    pairs
+    either-order
+    two-steps
+
+    positive
+    substitution
+    either-order
+    reuse-twice
+
+    positive
+    pairs
+    either-order
+    reuse-twice
+
+    positive
+    substitution
+    either-order
+    change-twice
+
+    positive
+    pairs
+    either-order
+    change-twice
+
+    positive
+    name
+    either-order
+    either-order
+
+    positive
+    substitution
+    either-order
+    either-order
+
+    positive
+    pairs
+    either-order
+    either-order
+
+    positive
+    trace
+    either-order
+    either-order
+
+    signed
+    name
+    free
+    free
+
+    signed
+    substitution
+    free
+    free
+
+    signed
+    pairs
+    free
+    free
+
+    signed
+    trace
+    free
+    free
+
+    signed
+    substitution
+    free
+    reuse-name
+
+    signed
+    substitution
+    free
+    change-name
+
+    signed
+    substitution
+    free
+    reuse-effect
+
+    signed
+    substitution
+    free
+    change-effect
+
+    signed
+    substitution
+    free
+    change-observation
+
+    signed
+    substitution
+    free
+    reuse-context
+
+    signed
+    substitution
+    free
+    change-context
+
+    signed
+    substitution
+    free
+    either-name
+
+    signed
+    pairs
+    free
+    either-name
+
+    signed
+    substitution
+    free
+    reuse-then-change
+
+    signed
+    pairs
+    free
+    reuse-then-change
+
+    signed
+    substitution
+    free
+    change-then-reuse
+
+    signed
+    pairs
+    free
+    change-then-reuse
+
+    signed
+    substitution
+    free
+    two-steps
+
+    signed
+    pairs
+    free
+    two-steps
+
+    signed
+    substitution
+    free
+    reuse-twice
+
+    signed
+    pairs
+    free
+    reuse-twice
+
+    signed
+    substitution
+    free
+    change-twice
+
+    signed
+    pairs
+    free
+    change-twice
+
+    signed
+    substitution
+    free
+    either-order
+
+    signed
+    pairs
+    free
+    either-order
+
+    signed
+    substitution
+    reuse-name
+    free
+
+    signed
+    name
+    reuse-name
+    reuse-name
+
+    signed
+    substitution
+    reuse-name
+    reuse-name
+
+    signed
+    pairs
+    reuse-name
+    reuse-name
+
+    signed
+    trace
+    reuse-name
+    reuse-name
+
+    signed
+    substitution
+    reuse-name
+    change-name
+
+    signed
+    substitution
+    reuse-name
+    reuse-effect
+
+    signed
+    pairs
+    reuse-name
+    reuse-effect
+
+    signed
+    trace
+    reuse-name
+    reuse-effect
+
+    signed
+    substitution
+    reuse-name
+    change-effect
+
+    signed
+    substitution
+    reuse-name
+    change-observation
+
+    signed
+    substitution
+    reuse-name
+    reuse-context
+
+    signed
+    pairs
+    reuse-name
+    reuse-context
+
+    signed
+    trace
+    reuse-name
+    reuse-context
+
+    signed
+    substitution
+    reuse-name
+    change-context
+
+    signed
+    substitution
+    reuse-name
+    either-name
+
+    signed
+    substitution
+    reuse-name
+    reuse-then-change
+
+    signed
+    substitution
+    reuse-name
+    change-then-reuse
+
+    signed
+    substitution
+    reuse-name
+    two-steps
+
+    signed
+    substitution
+    reuse-name
+    reuse-twice
+
+    signed
+    substitution
+    reuse-name
+    change-twice
+
+    signed
+    substitution
+    reuse-name
+    either-order
+
+    signed
+    substitution
+    change-name
+    free
+
+    signed
+    substitution
+    change-name
+    reuse-name
+
+    signed
+    name
+    change-name
+    change-name
+
+    signed
+    substitution
+    change-name
+    change-name
+
+    signed
+    pairs
+    change-name
+    change-name
+
+    signed
+    trace
+    change-name
+    change-name
+
+    signed
+    substitution
+    change-name
+    reuse-effect
+
+    signed
+    substitution
+    change-name
+    change-effect
+
+    signed
+    pairs
+    change-name
+    change-effect
+
+    signed
+    trace
+    change-name
+    change-effect
+
+    signed
+    substitution
+    change-name
+    change-observation
+
+    signed
+    substitution
+    change-name
+    reuse-context
+
+    signed
+    substitution
+    change-name
+    change-context
+
+    signed
+    pairs
+    change-name
+    change-context
+
+    signed
+    trace
+    change-name
+    change-context
+
+    signed
+    substitution
+    change-name
+    either-name
+
+    signed
+    substitution
+    change-name
+    reuse-then-change
+
+    signed
+    substitution
+    change-name
+    change-then-reuse
+
+    signed
+    substitution
+    change-name
+    two-steps
+
+    signed
+    substitution
+    change-name
+    reuse-twice
+
+    signed
+    substitution
+    change-name
+    change-twice
+
+    signed
+    substitution
+    change-name
+    either-order
+
+    signed
+    substitution
+    reuse-effect
+    free
+
+    signed
+    substitution
+    reuse-effect
+    reuse-name
+
+    signed
+    pairs
+    reuse-effect
+    reuse-name
+
+    signed
+    trace
+    reuse-effect
+    reuse-name
+
+    signed
+    substitution
+    reuse-effect
+    change-name
+
+    signed
+    name
+    reuse-effect
+    reuse-effect
+
+    signed
+    substitution
+    reuse-effect
+    reuse-effect
+
+    signed
+    pairs
+    reuse-effect
+    reuse-effect
+
+    signed
+    trace
+    reuse-effect
+    reuse-effect
+
+    signed
+    substitution
+    reuse-effect
+    change-effect
+
+    signed
+    substitution
+    reuse-effect
+    change-observation
+
+    signed
+    substitution
+    reuse-effect
+    reuse-context
+
+    signed
+    pairs
+    reuse-effect
+    reuse-context
+
+    signed
+    trace
+    reuse-effect
+    reuse-context
+
+    signed
+    substitution
+    reuse-effect
+    change-context
+
+    signed
+    substitution
+    reuse-effect
+    either-name
+
+    signed
+    substitution
+    reuse-effect
+    reuse-then-change
+
+    signed
+    substitution
+    reuse-effect
+    change-then-reuse
+
+    signed
+    substitution
+    reuse-effect
+    two-steps
+
+    signed
+    substitution
+    reuse-effect
+    reuse-twice
+
+    signed
+    substitution
+    reuse-effect
+    change-twice
+
+    signed
+    substitution
+    reuse-effect
+    either-order
+
+    signed
+    substitution
+    change-effect
+    free
+
+    signed
+    substitution
+    change-effect
+    reuse-name
+
+    signed
+    substitution
+    change-effect
+    change-name
+
+    signed
+    pairs
+    change-effect
+    change-name
+
+    signed
+    trace
+    change-effect
+    change-name
+
+    signed
+    substitution
+    change-effect
+    reuse-effect
+
+    signed
+    name
+    change-effect
+    change-effect
+
+    signed
+    substitution
+    change-effect
+    change-effect
+
+    signed
+    pairs
+    change-effect
+    change-effect
+
+    signed
+    trace
+    change-effect
+    change-effect
+
+    signed
+    substitution
+    change-effect
+    change-observation
+
+    signed
+    substitution
+    change-effect
+    reuse-context
+
+    signed
+    substitution
+    change-effect
+    change-context
+
+    signed
+    pairs
+    change-effect
+    change-context
+
+    signed
+    trace
+    change-effect
+    change-context
+
+    signed
+    substitution
+    change-effect
+    either-name
+
+    signed
+    substitution
+    change-effect
+    reuse-then-change
+
+    signed
+    substitution
+    change-effect
+    change-then-reuse
+
+    signed
+    substitution
+    change-effect
+    two-steps
+
+    signed
+    substitution
+    change-effect
+    reuse-twice
+
+    signed
+    substitution
+    change-effect
+    change-twice
+
+    signed
+    substitution
+    change-effect
+    either-order
+
+    signed
+    name
+    reuse-observation
+    reuse-observation
+
+    signed
+    substitution
+    reuse-observation
+    reuse-observation
+
+    signed
+    pairs
+    reuse-observation
+    reuse-observation
+
+    signed
+    trace
+    reuse-observation
+    reuse-observation
+
+    signed
+    substitution
+    reuse-observation
+    one-step
+
+    signed
+    substitution
+    change-observation
+    free
+
+    signed
+    substitution
+    change-observation
+    reuse-name
+
+    signed
+    substitution
+    change-observation
+    change-name
+
+    signed
+    substitution
+    change-observation
+    reuse-effect
+
+    signed
+    substitution
+    change-observation
+    change-effect
+
+    signed
+    name
+    change-observation
+    change-observation
+
+    signed
+    substitution
+    change-observation
+    change-observation
+
+    signed
+    pairs
+    change-observation
+    change-observation
+
+    signed
+    trace
+    change-observation
+    change-observation
+
+    signed
+    substitution
+    change-observation
+    reuse-context
+
+    signed
+    substitution
+    change-observation
+    change-context
+
+    signed
+    substitution
+    change-observation
+    either-name
+
+    signed
+    substitution
+    change-observation
+    reuse-then-change
+
+    signed
+    substitution
+    change-observation
+    change-then-reuse
+
+    signed
+    substitution
+    change-observation
+    two-steps
+
+    signed
+    substitution
+    change-observation
+    reuse-twice
+
+    signed
+    substitution
+    change-observation
+    change-twice
+
+    signed
+    substitution
+    change-observation
+    either-order
+
+    signed
+    substitution
+    reuse-context
+    free
+
+    signed
+    substitution
+    reuse-context
+    reuse-name
+
+    signed
+    pairs
+    reuse-context
+    reuse-name
+
+    signed
+    trace
+    reuse-context
+    reuse-name
+
+    signed
+    substitution
+    reuse-context
+    change-name
+
+    signed
+    substitution
+    reuse-context
+    reuse-effect
+
+    signed
+    pairs
+    reuse-context
+    reuse-effect
+
+    signed
+    trace
+    reuse-context
+    reuse-effect
+
+    signed
+    substitution
+    reuse-context
+    change-effect
+
+    signed
+    substitution
+    reuse-context
+    change-observation
+
+    signed
+    name
+    reuse-context
+    reuse-context
+
+    signed
+    substitution
+    reuse-context
+    reuse-context
+
+    signed
+    pairs
+    reuse-context
+    reuse-context
+
+    signed
+    trace
+    reuse-context
+    reuse-context
+
+    signed
+    substitution
+    reuse-context
+    change-context
+
+    signed
+    substitution
+    reuse-context
+    either-name
+
+    signed
+    substitution
+    reuse-context
+    reuse-then-change
+
+    signed
+    substitution
+    reuse-context
+    change-then-reuse
+
+    signed
+    substitution
+    reuse-context
+    two-steps
+
+    signed
+    substitution
+    reuse-context
+    reuse-twice
+
+    signed
+    substitution
+    reuse-context
+    change-twice
+
+    signed
+    substitution
+    reuse-context
+    either-order
+
+    signed
+    substitution
+    change-context
+    free
+
+    signed
+    substitution
+    change-context
+    reuse-name
+
+    signed
+    substitution
+    change-context
+    change-name
+
+    signed
+    pairs
+    change-context
+    change-name
+
+    signed
+    trace
+    change-context
+    change-name
+
+    signed
+    substitution
+    change-context
+    reuse-effect
+
+    signed
+    substitution
+    change-context
+    change-effect
+
+    signed
+    pairs
+    change-context
+    change-effect
+
+    signed
+    trace
+    change-context
+    change-effect
+
+    signed
+    substitution
+    change-context
+    change-observation
+
+    signed
+    substitution
+    change-context
+    reuse-context
+
+    signed
+    name
+    change-context
+    change-context
+
+    signed
+    substitution
+    change-context
+    change-context
+
+    signed
+    pairs
+    change-context
+    change-context
+
+    signed
+    trace
+    change-context
+    change-context
+
+    signed
+    substitution
+    change-context
+    either-name
+
+    signed
+    substitution
+    change-context
+    reuse-then-change
+
+    signed
+    substitution
+    change-context
+    change-then-reuse
+
+    signed
+    substitution
+    change-context
+    two-steps
+
+    signed
+    substitution
+    change-context
+    reuse-twice
+
+    signed
+    substitution
+    change-context
+    change-twice
+
+    signed
+    substitution
+    change-context
+    either-order
+
+    signed
+    substitution
+    one-step
+    reuse-observation
+
+    signed
+    name
+    one-step
+    one-step
+
+    signed
+    substitution
+    one-step
+    one-step
+
+    signed
+    pairs
+    one-step
+    one-step
+
+    signed
+    trace
+    one-step
+    one-step
+
+    signed
+    substitution
+    either-name
+    free
+
+    signed
+    pairs
+    either-name
+    free
+
+    signed
+    substitution
+    either-name
+    reuse-name
+
+    signed
+    substitution
+    either-name
+    change-name
+
+    signed
+    substitution
+    either-name
+    reuse-effect
+
+    signed
+    substitution
+    either-name
+    change-effect
+
+    signed
+    substitution
+    either-name
+    change-observation
+
+    signed
+    substitution
+    either-name
+    reuse-context
+
+    signed
+    substitution
+    either-name
+    change-context
+
+    signed
+    name
+    either-name
+    either-name
+
+    signed
+    substitution
+    either-name
+    either-name
+
+    signed
+    pairs
+    either-name
+    either-name
+
+    signed
+    trace
+    either-name
+    either-name
+
+    signed
+    substitution
+    either-name
+    reuse-then-change
+
+    signed
+    pairs
+    either-name
+    reuse-then-change
+
+    signed
+    substitution
+    either-name
+    change-then-reuse
+
+    signed
+    pairs
+    either-name
+    change-then-reuse
+
+    signed
+    substitution
+    either-name
+    two-steps
+
+    signed
+    pairs
+    either-name
+    two-steps
+
+    signed
+    substitution
+    either-name
+    reuse-twice
+
+    signed
+    pairs
+    either-name
+    reuse-twice
+
+    signed
+    substitution
+    either-name
+    change-twice
+
+    signed
+    pairs
+    either-name
+    change-twice
+
+    signed
+    substitution
+    either-name
+    either-order
+
+    signed
+    pairs
+    either-name
+    either-order
+
+    signed
+    substitution
+    reuse-then-change
+    free
+
+    signed
+    pairs
+    reuse-then-change
+    free
+
+    signed
+    substitution
+    reuse-then-change
+    reuse-name
+
+    signed
+    substitution
+    reuse-then-change
+    change-name
+
+    signed
+    substitution
+    reuse-then-change
+    reuse-effect
+
+    signed
+    substitution
+    reuse-then-change
+    change-effect
+
+    signed
+    substitution
+    reuse-then-change
+    change-observation
+
+    signed
+    substitution
+    reuse-then-change
+    reuse-context
+
+    signed
+    substitution
+    reuse-then-change
+    change-context
+
+    signed
+    substitution
+    reuse-then-change
+    either-name
+
+    signed
+    pairs
+    reuse-then-change
+    either-name
+
+    signed
+    name
+    reuse-then-change
+    reuse-then-change
+
+    signed
+    substitution
+    reuse-then-change
+    reuse-then-change
+
+    signed
+    pairs
+    reuse-then-change
+    reuse-then-change
+
+    signed
+    trace
+    reuse-then-change
+    reuse-then-change
+
+    signed
+    substitution
+    reuse-then-change
+    change-then-reuse
+
+    signed
+    pairs
+    reuse-then-change
+    change-then-reuse
+
+    signed
+    substitution
+    reuse-then-change
+    two-steps
+
+    signed
+    pairs
+    reuse-then-change
+    two-steps
+
+    signed
+    substitution
+    reuse-then-change
+    reuse-twice
+
+    signed
+    pairs
+    reuse-then-change
+    reuse-twice
+
+    signed
+    substitution
+    reuse-then-change
+    change-twice
+
+    signed
+    pairs
+    reuse-then-change
+    change-twice
+
+    signed
+    substitution
+    reuse-then-change
+    either-order
+
+    signed
+    pairs
+    reuse-then-change
+    either-order
+
+    signed
+    substitution
+    change-then-reuse
+    free
+
+    signed
+    pairs
+    change-then-reuse
+    free
+
+    signed
+    substitution
+    change-then-reuse
+    reuse-name
+
+    signed
+    substitution
+    change-then-reuse
+    change-name
+
+    signed
+    substitution
+    change-then-reuse
+    reuse-effect
+
+    signed
+    substitution
+    change-then-reuse
+    change-effect
+
+    signed
+    substitution
+    change-then-reuse
+    change-observation
+
+    signed
+    substitution
+    change-then-reuse
+    reuse-context
+
+    signed
+    substitution
+    change-then-reuse
+    change-context
+
+    signed
+    substitution
+    change-then-reuse
+    either-name
+
+    signed
+    pairs
+    change-then-reuse
+    either-name
+
+    signed
+    substitution
+    change-then-reuse
+    reuse-then-change
+
+    signed
+    pairs
+    change-then-reuse
+    reuse-then-change
+
+    signed
+    name
+    change-then-reuse
+    change-then-reuse
+
+    signed
+    substitution
+    change-then-reuse
+    change-then-reuse
+
+    signed
+    pairs
+    change-then-reuse
+    change-then-reuse
+
+    signed
+    trace
+    change-then-reuse
+    change-then-reuse
+
+    signed
+    substitution
+    change-then-reuse
+    two-steps
+
+    signed
+    pairs
+    change-then-reuse
+    two-steps
+
+    signed
+    substitution
+    change-then-reuse
+    reuse-twice
+
+    signed
+    pairs
+    change-then-reuse
+    reuse-twice
+
+    signed
+    substitution
+    change-then-reuse
+    change-twice
+
+    signed
+    pairs
+    change-then-reuse
+    change-twice
+
+    signed
+    substitution
+    change-then-reuse
+    either-order
+
+    signed
+    pairs
+    change-then-reuse
+    either-order
+
+    signed
+    substitution
+    two-steps
+    free
+
+    signed
+    pairs
+    two-steps
+    free
+
+    signed
+    substitution
+    two-steps
+    reuse-name
+
+    signed
+    substitution
+    two-steps
+    change-name
+
+    signed
+    substitution
+    two-steps
+    reuse-effect
+
+    signed
+    substitution
+    two-steps
+    change-effect
+
+    signed
+    substitution
+    two-steps
+    change-observation
+
+    signed
+    substitution
+    two-steps
+    reuse-context
+
+    signed
+    substitution
+    two-steps
+    change-context
+
+    signed
+    substitution
+    two-steps
+    either-name
+
+    signed
+    pairs
+    two-steps
+    either-name
+
+    signed
+    substitution
+    two-steps
+    reuse-then-change
+
+    signed
+    pairs
+    two-steps
+    reuse-then-change
+
+    signed
+    substitution
+    two-steps
+    change-then-reuse
+
+    signed
+    pairs
+    two-steps
+    change-then-reuse
+
+    signed
+    name
+    two-steps
+    two-steps
+
+    signed
+    substitution
+    two-steps
+    two-steps
+
+    signed
+    pairs
+    two-steps
+    two-steps
+
+    signed
+    trace
+    two-steps
+    two-steps
+
+    signed
+    substitution
+    two-steps
+    reuse-twice
+
+    signed
+    pairs
+    two-steps
+    reuse-twice
+
+    signed
+    substitution
+    two-steps
+    change-twice
+
+    signed
+    pairs
+    two-steps
+    change-twice
+
+    signed
+    substitution
+    two-steps
+    either-order
+
+    signed
+    pairs
+    two-steps
+    either-order
+
+    signed
+    substitution
+    reuse-twice
+    free
+
+    signed
+    pairs
+    reuse-twice
+    free
+
+    signed
+    substitution
+    reuse-twice
+    reuse-name
+
+    signed
+    substitution
+    reuse-twice
+    change-name
+
+    signed
+    substitution
+    reuse-twice
+    reuse-effect
+
+    signed
+    substitution
+    reuse-twice
+    change-effect
+
+    signed
+    substitution
+    reuse-twice
+    change-observation
+
+    signed
+    substitution
+    reuse-twice
+    reuse-context
+
+    signed
+    substitution
+    reuse-twice
+    change-context
+
+    signed
+    substitution
+    reuse-twice
+    either-name
+
+    signed
+    pairs
+    reuse-twice
+    either-name
+
+    signed
+    substitution
+    reuse-twice
+    reuse-then-change
+
+    signed
+    pairs
+    reuse-twice
+    reuse-then-change
+
+    signed
+    substitution
+    reuse-twice
+    change-then-reuse
+
+    signed
+    pairs
+    reuse-twice
+    change-then-reuse
+
+    signed
+    substitution
+    reuse-twice
+    two-steps
+
+    signed
+    pairs
+    reuse-twice
+    two-steps
+
+    signed
+    name
+    reuse-twice
+    reuse-twice
+
+    signed
+    substitution
+    reuse-twice
+    reuse-twice
+
+    signed
+    pairs
+    reuse-twice
+    reuse-twice
+
+    signed
+    trace
+    reuse-twice
+    reuse-twice
+
+    signed
+    substitution
+    reuse-twice
+    change-twice
+
+    signed
+    pairs
+    reuse-twice
+    change-twice
+
+    signed
+    substitution
+    reuse-twice
+    either-order
+
+    signed
+    pairs
+    reuse-twice
+    either-order
+
+    signed
+    substitution
+    change-twice
+    free
+
+    signed
+    pairs
+    change-twice
+    free
+
+    signed
+    substitution
+    change-twice
+    reuse-name
+
+    signed
+    substitution
+    change-twice
+    change-name
+
+    signed
+    substitution
+    change-twice
+    reuse-effect
+
+    signed
+    substitution
+    change-twice
+    change-effect
+
+    signed
+    substitution
+    change-twice
+    change-observation
+
+    signed
+    substitution
+    change-twice
+    reuse-context
+
+    signed
+    substitution
+    change-twice
+    change-context
+
+    signed
+    substitution
+    change-twice
+    either-name
+
+    signed
+    pairs
+    change-twice
+    either-name
+
+    signed
+    substitution
+    change-twice
+    reuse-then-change
+
+    signed
+    pairs
+    change-twice
+    reuse-then-change
+
+    signed
+    substitution
+    change-twice
+    change-then-reuse
+
+    signed
+    pairs
+    change-twice
+    change-then-reuse
+
+    signed
+    substitution
+    change-twice
+    two-steps
+
+    signed
+    pairs
+    change-twice
+    two-steps
+
+    signed
+    substitution
+    change-twice
+    reuse-twice
+
+    signed
+    pairs
+    change-twice
+    reuse-twice
+
+    signed
+    name
+    change-twice
+    change-twice
+
+    signed
+    substitution
+    change-twice
+    change-twice
+
+    signed
+    pairs
+    change-twice
+    change-twice
+
+    signed
+    trace
+    change-twice
+    change-twice
+
+    signed
+    substitution
+    change-twice
+    either-order
+
+    signed
+    pairs
+    change-twice
+    either-order
+
+    signed
+    substitution
+    either-order
+    free
+
+    signed
+    pairs
+    either-order
+    free
+
+    signed
+    substitution
+    either-order
+    reuse-name
+
+    signed
+    substitution
+    either-order
+    change-name
+
+    signed
+    substitution
+    either-order
+    reuse-effect
+
+    signed
+    substitution
+    either-order
+    change-effect
+
+    signed
+    substitution
+    either-order
+    change-observation
+
+    signed
+    substitution
+    either-order
+    reuse-context
+
+    signed
+    substitution
+    either-order
+    change-context
+
+    signed
+    substitution
+    either-order
+    either-name
+
+    signed
+    pairs
+    either-order
+    either-name
+
+    signed
+    substitution
+    either-order
+    reuse-then-change
+
+    signed
+    pairs
+    either-order
+    reuse-then-change
+
+    signed
+    substitution
+    either-order
+    change-then-reuse
+
+    signed
+    pairs
+    either-order
+    change-then-reuse
+
+    signed
+    substitution
+    either-order
+    two-steps
+
+    signed
+    pairs
+    either-order
+    two-steps
+
+    signed
+    substitution
+    either-order
+    reuse-twice
+
+    signed
+    pairs
+    either-order
+    reuse-twice
+
+    signed
+    substitution
+    either-order
+    change-twice
+
+    signed
+    pairs
+    either-order
+    change-twice
+
+    signed
+    name
+    either-order
+    either-order
+
+    signed
+    substitution
+    either-order
+    either-order
+
+    signed
+    pairs
+    either-order
+    either-order
+
+    signed
+    trace
+    either-order
+    either-order
+
+    indications
+    name
+    free
+    free
+
+    indications
+    substitution
+    free
+    free
+
+    indications
+    pairs
+    free
+    free
+
+    indications
+    trace
+    free
+    free
+
+    indications
+    substitution
+    free
+    reuse-effect
+
+    indications
+    pairs
+    free
+    reuse-effect
+
+    indications
+    trace
+    free
+    reuse-effect
+
+    indications
+    substitution
+    free
+    change-effect
+
+    indications
+    substitution
+    free
+    reuse-observation
+
+    indications
+    pairs
+    free
+    reuse-observation
+
+    indications
+    trace
+    free
+    reuse-observation
+
+    indications
+    substitution
+    free
+    change-observation
+
+    indications
+    substitution
+    free
+    reuse-context
+
+    indications
+    pairs
+    free
+    reuse-context
+
+    indications
+    trace
+    free
+    reuse-context
+
+    indications
+    substitution
+    free
+    change-context
+
+    indications
+    substitution
+    free
+    one-step
+
+    indications
+    pairs
+    free
+    either-name
+
+    indications
+    pairs
+    free
+    reuse-then-change
+
+    indications
+    pairs
+    free
+    change-then-reuse
+
+    indications
+    substitution
+    free
+    two-steps
+
+    indications
+    pairs
+    free
+    two-steps
+
+    indications
+    pairs
+    free
+    reuse-twice
+
+    indications
+    pairs
+    free
+    change-twice
+
+    indications
+    pairs
+    free
+    either-order
+
+    indications
+    name
+    reuse-name
+    reuse-name
+
+    indications
+    substitution
+    reuse-name
+    reuse-name
+
+    indications
+    pairs
+    reuse-name
+    reuse-name
+
+    indications
+    trace
+    reuse-name
+    reuse-name
+
+    indications
+    substitution
+    reuse-name
+    change-name
+
+    indications
+    substitution
+    reuse-name
+    either-name
+
+    indications
+    substitution
+    reuse-name
+    reuse-then-change
+
+    indications
+    substitution
+    reuse-name
+    change-then-reuse
+
+    indications
+    substitution
+    reuse-name
+    reuse-twice
+
+    indications
+    substitution
+    reuse-name
+    change-twice
+
+    indications
+    substitution
+    reuse-name
+    either-order
+
+    indications
+    substitution
+    change-name
+    reuse-name
+
+    indications
+    name
+    change-name
+    change-name
+
+    indications
+    substitution
+    change-name
+    change-name
+
+    indications
+    pairs
+    change-name
+    change-name
+
+    indications
+    trace
+    change-name
+    change-name
+
+    indications
+    substitution
+    change-name
+    either-name
+
+    indications
+    substitution
+    change-name
+    reuse-then-change
+
+    indications
+    substitution
+    change-name
+    change-then-reuse
+
+    indications
+    substitution
+    change-name
+    reuse-twice
+
+    indications
+    substitution
+    change-name
+    change-twice
+
+    indications
+    substitution
+    change-name
+    either-order
+
+    indications
+    substitution
+    reuse-effect
+    free
+
+    indications
+    pairs
+    reuse-effect
+    free
+
+    indications
+    trace
+    reuse-effect
+    free
+
+    indications
+    name
+    reuse-effect
+    reuse-effect
+
+    indications
+    substitution
+    reuse-effect
+    reuse-effect
+
+    indications
+    pairs
+    reuse-effect
+    reuse-effect
+
+    indications
+    trace
+    reuse-effect
+    reuse-effect
+
+    indications
+    substitution
+    reuse-effect
+    change-effect
+
+    indications
+    substitution
+    reuse-effect
+    reuse-observation
+
+    indications
+    pairs
+    reuse-effect
+    reuse-observation
+
+    indications
+    trace
+    reuse-effect
+    reuse-observation
+
+    indications
+    substitution
+    reuse-effect
+    change-observation
+
+    indications
+    substitution
+    reuse-effect
+    reuse-context
+
+    indications
+    pairs
+    reuse-effect
+    reuse-context
+
+    indications
+    trace
+    reuse-effect
+    reuse-context
+
+    indications
+    substitution
+    reuse-effect
+    change-context
+
+    indications
+    substitution
+    reuse-effect
+    one-step
+
+    indications
+    pairs
+    reuse-effect
+    either-name
+
+    indications
+    pairs
+    reuse-effect
+    reuse-then-change
+
+    indications
+    pairs
+    reuse-effect
+    change-then-reuse
+
+    indications
+    substitution
+    reuse-effect
+    two-steps
+
+    indications
+    pairs
+    reuse-effect
+    two-steps
+
+    indications
+    pairs
+    reuse-effect
+    reuse-twice
+
+    indications
+    pairs
+    reuse-effect
+    change-twice
+
+    indications
+    pairs
+    reuse-effect
+    either-order
+
+    indications
+    substitution
+    change-effect
+    free
+
+    indications
+    substitution
+    change-effect
+    reuse-effect
+
+    indications
+    name
+    change-effect
+    change-effect
+
+    indications
+    substitution
+    change-effect
+    change-effect
+
+    indications
+    pairs
+    change-effect
+    change-effect
+
+    indications
+    trace
+    change-effect
+    change-effect
+
+    indications
+    substitution
+    change-effect
+    reuse-observation
+
+    indications
+    substitution
+    change-effect
+    change-observation
+
+    indications
+    pairs
+    change-effect
+    change-observation
+
+    indications
+    trace
+    change-effect
+    change-observation
+
+    indications
+    substitution
+    change-effect
+    reuse-context
+
+    indications
+    substitution
+    change-effect
+    change-context
+
+    indications
+    pairs
+    change-effect
+    change-context
+
+    indications
+    trace
+    change-effect
+    change-context
+
+    indications
+    substitution
+    change-effect
+    one-step
+
+    indications
+    pairs
+    change-effect
+    one-step
+
+    indications
+    trace
+    change-effect
+    one-step
+
+    indications
+    substitution
+    change-effect
+    two-steps
+
+    indications
+    substitution
+    reuse-observation
+    free
+
+    indications
+    pairs
+    reuse-observation
+    free
+
+    indications
+    trace
+    reuse-observation
+    free
+
+    indications
+    substitution
+    reuse-observation
+    reuse-effect
+
+    indications
+    pairs
+    reuse-observation
+    reuse-effect
+
+    indications
+    trace
+    reuse-observation
+    reuse-effect
+
+    indications
+    substitution
+    reuse-observation
+    change-effect
+
+    indications
+    name
+    reuse-observation
+    reuse-observation
+
+    indications
+    substitution
+    reuse-observation
+    reuse-observation
+
+    indications
+    pairs
+    reuse-observation
+    reuse-observation
+
+    indications
+    trace
+    reuse-observation
+    reuse-observation
+
+    indications
+    substitution
+    reuse-observation
+    change-observation
+
+    indications
+    substitution
+    reuse-observation
+    reuse-context
+
+    indications
+    pairs
+    reuse-observation
+    reuse-context
+
+    indications
+    trace
+    reuse-observation
+    reuse-context
+
+    indications
+    substitution
+    reuse-observation
+    change-context
+
+    indications
+    substitution
+    reuse-observation
+    one-step
+
+    indications
+    pairs
+    reuse-observation
+    either-name
+
+    indications
+    pairs
+    reuse-observation
+    reuse-then-change
+
+    indications
+    pairs
+    reuse-observation
+    change-then-reuse
+
+    indications
+    substitution
+    reuse-observation
+    two-steps
+
+    indications
+    pairs
+    reuse-observation
+    two-steps
+
+    indications
+    pairs
+    reuse-observation
+    reuse-twice
+
+    indications
+    pairs
+    reuse-observation
+    change-twice
+
+    indications
+    pairs
+    reuse-observation
+    either-order
+
+    indications
+    substitution
+    change-observation
+    free
+
+    indications
+    substitution
+    change-observation
+    reuse-effect
+
+    indications
+    substitution
+    change-observation
+    change-effect
+
+    indications
+    pairs
+    change-observation
+    change-effect
+
+    indications
+    trace
+    change-observation
+    change-effect
+
+    indications
+    substitution
+    change-observation
+    reuse-observation
+
+    indications
+    name
+    change-observation
+    change-observation
+
+    indications
+    substitution
+    change-observation
+    change-observation
+
+    indications
+    pairs
+    change-observation
+    change-observation
+
+    indications
+    trace
+    change-observation
+    change-observation
+
+    indications
+    substitution
+    change-observation
+    reuse-context
+
+    indications
+    substitution
+    change-observation
+    change-context
+
+    indications
+    pairs
+    change-observation
+    change-context
+
+    indications
+    trace
+    change-observation
+    change-context
+
+    indications
+    substitution
+    change-observation
+    one-step
+
+    indications
+    pairs
+    change-observation
+    one-step
+
+    indications
+    trace
+    change-observation
+    one-step
+
+    indications
+    substitution
+    change-observation
+    two-steps
+
+    indications
+    substitution
+    reuse-context
+    free
+
+    indications
+    pairs
+    reuse-context
+    free
+
+    indications
+    trace
+    reuse-context
+    free
+
+    indications
+    substitution
+    reuse-context
+    reuse-effect
+
+    indications
+    pairs
+    reuse-context
+    reuse-effect
+
+    indications
+    trace
+    reuse-context
+    reuse-effect
+
+    indications
+    substitution
+    reuse-context
+    change-effect
+
+    indications
+    substitution
+    reuse-context
+    reuse-observation
+
+    indications
+    pairs
+    reuse-context
+    reuse-observation
+
+    indications
+    trace
+    reuse-context
+    reuse-observation
+
+    indications
+    substitution
+    reuse-context
+    change-observation
+
+    indications
+    name
+    reuse-context
+    reuse-context
+
+    indications
+    substitution
+    reuse-context
+    reuse-context
+
+    indications
+    pairs
+    reuse-context
+    reuse-context
+
+    indications
+    trace
+    reuse-context
+    reuse-context
+
+    indications
+    substitution
+    reuse-context
+    change-context
+
+    indications
+    substitution
+    reuse-context
+    one-step
+
+    indications
+    pairs
+    reuse-context
+    either-name
+
+    indications
+    pairs
+    reuse-context
+    reuse-then-change
+
+    indications
+    pairs
+    reuse-context
+    change-then-reuse
+
+    indications
+    substitution
+    reuse-context
+    two-steps
+
+    indications
+    pairs
+    reuse-context
+    two-steps
+
+    indications
+    pairs
+    reuse-context
+    reuse-twice
+
+    indications
+    pairs
+    reuse-context
+    change-twice
+
+    indications
+    pairs
+    reuse-context
+    either-order
+
+    indications
+    substitution
+    change-context
+    free
+
+    indications
+    substitution
+    change-context
+    reuse-effect
+
+    indications
+    substitution
+    change-context
+    change-effect
+
+    indications
+    pairs
+    change-context
+    change-effect
+
+    indications
+    trace
+    change-context
+    change-effect
+
+    indications
+    substitution
+    change-context
+    reuse-observation
+
+    indications
+    substitution
+    change-context
+    change-observation
+
+    indications
+    pairs
+    change-context
+    change-observation
+
+    indications
+    trace
+    change-context
+    change-observation
+
+    indications
+    substitution
+    change-context
+    reuse-context
+
+    indications
+    name
+    change-context
+    change-context
+
+    indications
+    substitution
+    change-context
+    change-context
+
+    indications
+    pairs
+    change-context
+    change-context
+
+    indications
+    trace
+    change-context
+    change-context
+
+    indications
+    substitution
+    change-context
+    one-step
+
+    indications
+    pairs
+    change-context
+    one-step
+
+    indications
+    trace
+    change-context
+    one-step
+
+    indications
+    substitution
+    change-context
+    two-steps
+
+    indications
+    substitution
+    one-step
+    free
+
+    indications
+    substitution
+    one-step
+    reuse-effect
+
+    indications
+    substitution
+    one-step
+    change-effect
+
+    indications
+    pairs
+    one-step
+    change-effect
+
+    indications
+    trace
+    one-step
+    change-effect
+
+    indications
+    substitution
+    one-step
+    reuse-observation
+
+    indications
+    substitution
+    one-step
+    change-observation
+
+    indications
+    pairs
+    one-step
+    change-observation
+
+    indications
+    trace
+    one-step
+    change-observation
+
+    indications
+    substitution
+    one-step
+    reuse-context
+
+    indications
+    substitution
+    one-step
+    change-context
+
+    indications
+    pairs
+    one-step
+    change-context
+
+    indications
+    trace
+    one-step
+    change-context
+
+    indications
+    name
+    one-step
+    one-step
+
+    indications
+    substitution
+    one-step
+    one-step
+
+    indications
+    pairs
+    one-step
+    one-step
+
+    indications
+    trace
+    one-step
+    one-step
+
+    indications
+    substitution
+    one-step
+    two-steps
+
+    indications
+    pairs
+    either-name
+    free
+
+    indications
+    substitution
+    either-name
+    reuse-name
+
+    indications
+    substitution
+    either-name
+    change-name
+
+    indications
+    pairs
+    either-name
+    reuse-effect
+
+    indications
+    pairs
+    either-name
+    reuse-observation
+
+    indications
+    pairs
+    either-name
+    reuse-context
+
+    indications
+    name
+    either-name
+    either-name
+
+    indications
+    substitution
+    either-name
+    either-name
+
+    indications
+    pairs
+    either-name
+    either-name
+
+    indications
+    trace
+    either-name
+    either-name
+
+    indications
+    substitution
+    either-name
+    reuse-then-change
+
+    indications
+    pairs
+    either-name
+    reuse-then-change
+
+    indications
+    substitution
+    either-name
+    change-then-reuse
+
+    indications
+    pairs
+    either-name
+    change-then-reuse
+
+    indications
+    pairs
+    either-name
+    two-steps
+
+    indications
+    substitution
+    either-name
+    reuse-twice
+
+    indications
+    pairs
+    either-name
+    reuse-twice
+
+    indications
+    substitution
+    either-name
+    change-twice
+
+    indications
+    pairs
+    either-name
+    change-twice
+
+    indications
+    substitution
+    either-name
+    either-order
+
+    indications
+    pairs
+    either-name
+    either-order
+
+    indications
+    pairs
+    reuse-then-change
+    free
+
+    indications
+    substitution
+    reuse-then-change
+    reuse-name
+
+    indications
+    substitution
+    reuse-then-change
+    change-name
+
+    indications
+    pairs
+    reuse-then-change
+    reuse-effect
+
+    indications
+    pairs
+    reuse-then-change
+    reuse-observation
+
+    indications
+    pairs
+    reuse-then-change
+    reuse-context
+
+    indications
+    substitution
+    reuse-then-change
+    either-name
+
+    indications
+    pairs
+    reuse-then-change
+    either-name
+
+    indications
+    name
+    reuse-then-change
+    reuse-then-change
+
+    indications
+    substitution
+    reuse-then-change
+    reuse-then-change
+
+    indications
+    pairs
+    reuse-then-change
+    reuse-then-change
+
+    indications
+    trace
+    reuse-then-change
+    reuse-then-change
+
+    indications
+    substitution
+    reuse-then-change
+    change-then-reuse
+
+    indications
+    pairs
+    reuse-then-change
+    change-then-reuse
+
+    indications
+    pairs
+    reuse-then-change
+    two-steps
+
+    indications
+    substitution
+    reuse-then-change
+    reuse-twice
+
+    indications
+    pairs
+    reuse-then-change
+    reuse-twice
+
+    indications
+    substitution
+    reuse-then-change
+    change-twice
+
+    indications
+    pairs
+    reuse-then-change
+    change-twice
+
+    indications
+    substitution
+    reuse-then-change
+    either-order
+
+    indications
+    pairs
+    reuse-then-change
+    either-order
+
+    indications
+    pairs
+    change-then-reuse
+    free
+
+    indications
+    substitution
+    change-then-reuse
+    reuse-name
+
+    indications
+    substitution
+    change-then-reuse
+    change-name
+
+    indications
+    pairs
+    change-then-reuse
+    reuse-effect
+
+    indications
+    pairs
+    change-then-reuse
+    reuse-observation
+
+    indications
+    pairs
+    change-then-reuse
+    reuse-context
+
+    indications
+    substitution
+    change-then-reuse
+    either-name
+
+    indications
+    pairs
+    change-then-reuse
+    either-name
+
+    indications
+    substitution
+    change-then-reuse
+    reuse-then-change
+
+    indications
+    pairs
+    change-then-reuse
+    reuse-then-change
+
+    indications
+    name
+    change-then-reuse
+    change-then-reuse
+
+    indications
+    substitution
+    change-then-reuse
+    change-then-reuse
+
+    indications
+    pairs
+    change-then-reuse
+    change-then-reuse
+
+    indications
+    trace
+    change-then-reuse
+    change-then-reuse
+
+    indications
+    pairs
+    change-then-reuse
+    two-steps
+
+    indications
+    substitution
+    change-then-reuse
+    reuse-twice
+
+    indications
+    pairs
+    change-then-reuse
+    reuse-twice
+
+    indications
+    substitution
+    change-then-reuse
+    change-twice
+
+    indications
+    pairs
+    change-then-reuse
+    change-twice
+
+    indications
+    substitution
+    change-then-reuse
+    either-order
+
+    indications
+    pairs
+    change-then-reuse
+    either-order
+
+    indications
+    substitution
+    two-steps
+    free
+
+    indications
+    pairs
+    two-steps
+    free
+
+    indications
+    substitution
+    two-steps
+    reuse-effect
+
+    indications
+    pairs
+    two-steps
+    reuse-effect
+
+    indications
+    substitution
+    two-steps
+    change-effect
+
+    indications
+    substitution
+    two-steps
+    reuse-observation
+
+    indications
+    pairs
+    two-steps
+    reuse-observation
+
+    indications
+    substitution
+    two-steps
+    change-observation
+
+    indications
+    substitution
+    two-steps
+    reuse-context
+
+    indications
+    pairs
+    two-steps
+    reuse-context
+
+    indications
+    substitution
+    two-steps
+    change-context
+
+    indications
+    substitution
+    two-steps
+    one-step
+
+    indications
+    pairs
+    two-steps
+    either-name
+
+    indications
+    pairs
+    two-steps
+    reuse-then-change
+
+    indications
+    pairs
+    two-steps
+    change-then-reuse
+
+    indications
+    name
+    two-steps
+    two-steps
+
+    indications
+    substitution
+    two-steps
+    two-steps
+
+    indications
+    pairs
+    two-steps
+    two-steps
+
+    indications
+    trace
+    two-steps
+    two-steps
+
+    indications
+    pairs
+    two-steps
+    reuse-twice
+
+    indications
+    pairs
+    two-steps
+    change-twice
+
+    indications
+    pairs
+    two-steps
+    either-order
+
+    indications
+    pairs
+    reuse-twice
+    free
+
+    indications
+    substitution
+    reuse-twice
+    reuse-name
+
+    indications
+    substitution
+    reuse-twice
+    change-name
+
+    indications
+    pairs
+    reuse-twice
+    reuse-effect
+
+    indications
+    pairs
+    reuse-twice
+    reuse-observation
+
+    indications
+    pairs
+    reuse-twice
+    reuse-context
+
+    indications
+    substitution
+    reuse-twice
+    either-name
+
+    indications
+    pairs
+    reuse-twice
+    either-name
+
+    indications
+    substitution
+    reuse-twice
+    reuse-then-change
+
+    indications
+    pairs
+    reuse-twice
+    reuse-then-change
+
+    indications
+    substitution
+    reuse-twice
+    change-then-reuse
+
+    indications
+    pairs
+    reuse-twice
+    change-then-reuse
+
+    indications
+    pairs
+    reuse-twice
+    two-steps
+
+    indications
+    name
+    reuse-twice
+    reuse-twice
+
+    indications
+    substitution
+    reuse-twice
+    reuse-twice
+
+    indications
+    pairs
+    reuse-twice
+    reuse-twice
+
+    indications
+    trace
+    reuse-twice
+    reuse-twice
+
+    indications
+    substitution
+    reuse-twice
+    change-twice
+
+    indications
+    pairs
+    reuse-twice
+    change-twice
+
+    indications
+    substitution
+    reuse-twice
+    either-order
+
+    indications
+    pairs
+    reuse-twice
+    either-order
+
+    indications
+    pairs
+    change-twice
+    free
+
+    indications
+    substitution
+    change-twice
+    reuse-name
+
+    indications
+    substitution
+    change-twice
+    change-name
+
+    indications
+    pairs
+    change-twice
+    reuse-effect
+
+    indications
+    pairs
+    change-twice
+    reuse-observation
+
+    indications
+    pairs
+    change-twice
+    reuse-context
+
+    indications
+    substitution
+    change-twice
+    either-name
+
+    indications
+    pairs
+    change-twice
+    either-name
+
+    indications
+    substitution
+    change-twice
+    reuse-then-change
+
+    indications
+    pairs
+    change-twice
+    reuse-then-change
+
+    indications
+    substitution
+    change-twice
+    change-then-reuse
+
+    indications
+    pairs
+    change-twice
+    change-then-reuse
+
+    indications
+    pairs
+    change-twice
+    two-steps
+
+    indications
+    substitution
+    change-twice
+    reuse-twice
+
+    indications
+    pairs
+    change-twice
+    reuse-twice
+
+    indications
+    name
+    change-twice
+    change-twice
+
+    indications
+    substitution
+    change-twice
+    change-twice
+
+    indications
+    pairs
+    change-twice
+    change-twice
+
+    indications
+    trace
+    change-twice
+    change-twice
+
+    indications
+    substitution
+    change-twice
+    either-order
+
+    indications
+    pairs
+    change-twice
+    either-order
+
+    indications
+    pairs
+    either-order
+    free
+
+    indications
+    substitution
+    either-order
+    reuse-name
+
+    indications
+    substitution
+    either-order
+    change-name
+
+    indications
+    pairs
+    either-order
+    reuse-effect
+
+    indications
+    pairs
+    either-order
+    reuse-observation
+
+    indications
+    pairs
+    either-order
+    reuse-context
+
+    indications
+    substitution
+    either-order
+    either-name
+
+    indications
+    pairs
+    either-order
+    either-name
+
+    indications
+    substitution
+    either-order
+    reuse-then-change
+
+    indications
+    pairs
+    either-order
+    reuse-then-change
+
+    indications
+    substitution
+    either-order
+    change-then-reuse
+
+    indications
+    pairs
+    either-order
+    change-then-reuse
+
+    indications
+    pairs
+    either-order
+    two-steps
+
+    indications
+    substitution
+    either-order
+    reuse-twice
+
+    indications
+    pairs
+    either-order
+    reuse-twice
+
+    indications
+    substitution
+    either-order
+    change-twice
+
+    indications
+    pairs
+    either-order
+    change-twice
+
+    indications
+    name
+    either-order
+    either-order
+
+    indications
+    substitution
+    either-order
+    either-order
+
+    indications
+    pairs
+    either-order
+    either-order
+
+    indications
+    trace
+    either-order
+    either-order
+
+    valuations
+    name
+    free
+    free
+
+    valuations
+    substitution
+    free
+    free
+
+    valuations
+    pairs
+    free
+    free
+
+    valuations
+    trace
+    free
+    free
+
+    valuations
+    substitution
+    free
+    reuse-effect
+
+    valuations
+    substitution
+    free
+    change-effect
+
+    valuations
+    substitution
+    free
+    reuse-observation
+
+    valuations
+    pairs
+    free
+    reuse-observation
+
+    valuations
+    trace
+    free
+    reuse-observation
+
+    valuations
+    substitution
+    free
+    reuse-context
+
+    valuations
+    substitution
+    free
+    change-context
+
+    valuations
+    pairs
+    free
+    either-name
+
+    valuations
+    pairs
+    free
+    reuse-then-change
+
+    valuations
+    pairs
+    free
+    change-then-reuse
+
+    valuations
+    substitution
+    free
+    two-steps
+
+    valuations
+    pairs
+    free
+    two-steps
+
+    valuations
+    pairs
+    free
+    reuse-twice
+
+    valuations
+    pairs
+    free
+    change-twice
+
+    valuations
+    pairs
+    free
+    either-order
+
+    valuations
+    name
+    reuse-name
+    reuse-name
+
+    valuations
+    substitution
+    reuse-name
+    reuse-name
+
+    valuations
+    pairs
+    reuse-name
+    reuse-name
+
+    valuations
+    trace
+    reuse-name
+    reuse-name
+
+    valuations
+    substitution
+    reuse-name
+    change-name
+
+    valuations
+    substitution
+    reuse-name
+    either-name
+
+    valuations
+    substitution
+    reuse-name
+    reuse-then-change
+
+    valuations
+    substitution
+    reuse-name
+    change-then-reuse
+
+    valuations
+    substitution
+    reuse-name
+    reuse-twice
+
+    valuations
+    substitution
+    reuse-name
+    change-twice
+
+    valuations
+    substitution
+    reuse-name
+    either-order
+
+    valuations
+    substitution
+    change-name
+    reuse-name
+
+    valuations
+    name
+    change-name
+    change-name
+
+    valuations
+    substitution
+    change-name
+    change-name
+
+    valuations
+    pairs
+    change-name
+    change-name
+
+    valuations
+    trace
+    change-name
+    change-name
+
+    valuations
+    substitution
+    change-name
+    either-name
+
+    valuations
+    substitution
+    change-name
+    reuse-then-change
+
+    valuations
+    substitution
+    change-name
+    change-then-reuse
+
+    valuations
+    substitution
+    change-name
+    reuse-twice
+
+    valuations
+    substitution
+    change-name
+    change-twice
+
+    valuations
+    substitution
+    change-name
+    either-order
+
+    valuations
+    substitution
+    reuse-effect
+    free
+
+    valuations
+    name
+    reuse-effect
+    reuse-effect
+
+    valuations
+    substitution
+    reuse-effect
+    reuse-effect
+
+    valuations
+    pairs
+    reuse-effect
+    reuse-effect
+
+    valuations
+    trace
+    reuse-effect
+    reuse-effect
+
+    valuations
+    substitution
+    reuse-effect
+    change-effect
+
+    valuations
+    substitution
+    reuse-effect
+    reuse-observation
+
+    valuations
+    substitution
+    reuse-effect
+    reuse-context
+
+    valuations
+    pairs
+    reuse-effect
+    reuse-context
+
+    valuations
+    trace
+    reuse-effect
+    reuse-context
+
+    valuations
+    substitution
+    reuse-effect
+    change-context
+
+    valuations
+    substitution
+    reuse-effect
+    two-steps
+
+    valuations
+    substitution
+    change-effect
+    free
+
+    valuations
+    substitution
+    change-effect
+    reuse-effect
+
+    valuations
+    name
+    change-effect
+    change-effect
+
+    valuations
+    substitution
+    change-effect
+    change-effect
+
+    valuations
+    pairs
+    change-effect
+    change-effect
+
+    valuations
+    trace
+    change-effect
+    change-effect
+
+    valuations
+    substitution
+    change-effect
+    reuse-observation
+
+    valuations
+    substitution
+    change-effect
+    reuse-context
+
+    valuations
+    substitution
+    change-effect
+    change-context
+
+    valuations
+    pairs
+    change-effect
+    change-context
+
+    valuations
+    trace
+    change-effect
+    change-context
+
+    valuations
+    substitution
+    change-effect
+    two-steps
+
+    valuations
+    substitution
+    reuse-observation
+    free
+
+    valuations
+    pairs
+    reuse-observation
+    free
+
+    valuations
+    trace
+    reuse-observation
+    free
+
+    valuations
+    substitution
+    reuse-observation
+    reuse-effect
+
+    valuations
+    substitution
+    reuse-observation
+    change-effect
+
+    valuations
+    name
+    reuse-observation
+    reuse-observation
+
+    valuations
+    substitution
+    reuse-observation
+    reuse-observation
+
+    valuations
+    pairs
+    reuse-observation
+    reuse-observation
+
+    valuations
+    trace
+    reuse-observation
+    reuse-observation
+
+    valuations
+    substitution
+    reuse-observation
+    reuse-context
+
+    valuations
+    substitution
+    reuse-observation
+    change-context
+
+    valuations
+    pairs
+    reuse-observation
+    either-name
+
+    valuations
+    pairs
+    reuse-observation
+    reuse-then-change
+
+    valuations
+    pairs
+    reuse-observation
+    change-then-reuse
+
+    valuations
+    substitution
+    reuse-observation
+    two-steps
+
+    valuations
+    pairs
+    reuse-observation
+    two-steps
+
+    valuations
+    pairs
+    reuse-observation
+    reuse-twice
+
+    valuations
+    pairs
+    reuse-observation
+    change-twice
+
+    valuations
+    pairs
+    reuse-observation
+    either-order
+
+    valuations
+    name
+    change-observation
+    change-observation
+
+    valuations
+    substitution
+    change-observation
+    change-observation
+
+    valuations
+    pairs
+    change-observation
+    change-observation
+
+    valuations
+    trace
+    change-observation
+    change-observation
+
+    valuations
+    substitution
+    change-observation
+    one-step
+
+    valuations
+    pairs
+    change-observation
+    one-step
+
+    valuations
+    trace
+    change-observation
+    one-step
+
+    valuations
+    substitution
+    reuse-context
+    free
+
+    valuations
+    substitution
+    reuse-context
+    reuse-effect
+
+    valuations
+    pairs
+    reuse-context
+    reuse-effect
+
+    valuations
+    trace
+    reuse-context
+    reuse-effect
+
+    valuations
+    substitution
+    reuse-context
+    change-effect
+
+    valuations
+    substitution
+    reuse-context
+    reuse-observation
+
+    valuations
+    name
+    reuse-context
+    reuse-context
+
+    valuations
+    substitution
+    reuse-context
+    reuse-context
+
+    valuations
+    pairs
+    reuse-context
+    reuse-context
+
+    valuations
+    trace
+    reuse-context
+    reuse-context
+
+    valuations
+    substitution
+    reuse-context
+    change-context
+
+    valuations
+    substitution
+    reuse-context
+    two-steps
+
+    valuations
+    substitution
+    change-context
+    free
+
+    valuations
+    substitution
+    change-context
+    reuse-effect
+
+    valuations
+    substitution
+    change-context
+    change-effect
+
+    valuations
+    pairs
+    change-context
+    change-effect
+
+    valuations
+    trace
+    change-context
+    change-effect
+
+    valuations
+    substitution
+    change-context
+    reuse-observation
+
+    valuations
+    substitution
+    change-context
+    reuse-context
+
+    valuations
+    name
+    change-context
+    change-context
+
+    valuations
+    substitution
+    change-context
+    change-context
+
+    valuations
+    pairs
+    change-context
+    change-context
+
+    valuations
+    trace
+    change-context
+    change-context
+
+    valuations
+    substitution
+    change-context
+    two-steps
+
+    valuations
+    substitution
+    one-step
+    change-observation
+
+    valuations
+    pairs
+    one-step
+    change-observation
+
+    valuations
+    trace
+    one-step
+    change-observation
+
+    valuations
+    name
+    one-step
+    one-step
+
+    valuations
+    substitution
+    one-step
+    one-step
+
+    valuations
+    pairs
+    one-step
+    one-step
+
+    valuations
+    trace
+    one-step
+    one-step
+
+    valuations
+    pairs
+    either-name
+    free
+
+    valuations
+    substitution
+    either-name
+    reuse-name
+
+    valuations
+    substitution
+    either-name
+    change-name
+
+    valuations
+    pairs
+    either-name
+    reuse-observation
+
+    valuations
+    name
+    either-name
+    either-name
+
+    valuations
+    substitution
+    either-name
+    either-name
+
+    valuations
+    pairs
+    either-name
+    either-name
+
+    valuations
+    trace
+    either-name
+    either-name
+
+    valuations
+    substitution
+    either-name
+    reuse-then-change
+
+    valuations
+    pairs
+    either-name
+    reuse-then-change
+
+    valuations
+    substitution
+    either-name
+    change-then-reuse
+
+    valuations
+    pairs
+    either-name
+    change-then-reuse
+
+    valuations
+    pairs
+    either-name
+    two-steps
+
+    valuations
+    substitution
+    either-name
+    reuse-twice
+
+    valuations
+    pairs
+    either-name
+    reuse-twice
+
+    valuations
+    substitution
+    either-name
+    change-twice
+
+    valuations
+    pairs
+    either-name
+    change-twice
+
+    valuations
+    substitution
+    either-name
+    either-order
+
+    valuations
+    pairs
+    either-name
+    either-order
+
+    valuations
+    pairs
+    reuse-then-change
+    free
+
+    valuations
+    substitution
+    reuse-then-change
+    reuse-name
+
+    valuations
+    substitution
+    reuse-then-change
+    change-name
+
+    valuations
+    pairs
+    reuse-then-change
+    reuse-observation
+
+    valuations
+    substitution
+    reuse-then-change
+    either-name
+
+    valuations
+    pairs
+    reuse-then-change
+    either-name
+
+    valuations
+    name
+    reuse-then-change
+    reuse-then-change
+
+    valuations
+    substitution
+    reuse-then-change
+    reuse-then-change
+
+    valuations
+    pairs
+    reuse-then-change
+    reuse-then-change
+
+    valuations
+    trace
+    reuse-then-change
+    reuse-then-change
+
+    valuations
+    substitution
+    reuse-then-change
+    change-then-reuse
+
+    valuations
+    pairs
+    reuse-then-change
+    change-then-reuse
+
+    valuations
+    pairs
+    reuse-then-change
+    two-steps
+
+    valuations
+    substitution
+    reuse-then-change
+    reuse-twice
+
+    valuations
+    pairs
+    reuse-then-change
+    reuse-twice
+
+    valuations
+    substitution
+    reuse-then-change
+    change-twice
+
+    valuations
+    pairs
+    reuse-then-change
+    change-twice
+
+    valuations
+    substitution
+    reuse-then-change
+    either-order
+
+    valuations
+    pairs
+    reuse-then-change
+    either-order
+
+    valuations
+    pairs
+    change-then-reuse
+    free
+
+    valuations
+    substitution
+    change-then-reuse
+    reuse-name
+
+    valuations
+    substitution
+    change-then-reuse
+    change-name
+
+    valuations
+    pairs
+    change-then-reuse
+    reuse-observation
+
+    valuations
+    substitution
+    change-then-reuse
+    either-name
+
+    valuations
+    pairs
+    change-then-reuse
+    either-name
+
+    valuations
+    substitution
+    change-then-reuse
+    reuse-then-change
+
+    valuations
+    pairs
+    change-then-reuse
+    reuse-then-change
+
+    valuations
+    name
+    change-then-reuse
+    change-then-reuse
+
+    valuations
+    substitution
+    change-then-reuse
+    change-then-reuse
+
+    valuations
+    pairs
+    change-then-reuse
+    change-then-reuse
+
+    valuations
+    trace
+    change-then-reuse
+    change-then-reuse
+
+    valuations
+    pairs
+    change-then-reuse
+    two-steps
+
+    valuations
+    substitution
+    change-then-reuse
+    reuse-twice
+
+    valuations
+    pairs
+    change-then-reuse
+    reuse-twice
+
+    valuations
+    substitution
+    change-then-reuse
+    change-twice
+
+    valuations
+    pairs
+    change-then-reuse
+    change-twice
+
+    valuations
+    substitution
+    change-then-reuse
+    either-order
+
+    valuations
+    pairs
+    change-then-reuse
+    either-order
+
+    valuations
+    substitution
+    two-steps
+    free
+
+    valuations
+    pairs
+    two-steps
+    free
+
+    valuations
+    substitution
+    two-steps
+    reuse-effect
+
+    valuations
+    substitution
+    two-steps
+    change-effect
+
+    valuations
+    substitution
+    two-steps
+    reuse-observation
+
+    valuations
+    pairs
+    two-steps
+    reuse-observation
+
+    valuations
+    substitution
+    two-steps
+    reuse-context
+
+    valuations
+    substitution
+    two-steps
+    change-context
+
+    valuations
+    pairs
+    two-steps
+    either-name
+
+    valuations
+    pairs
+    two-steps
+    reuse-then-change
+
+    valuations
+    pairs
+    two-steps
+    change-then-reuse
+
+    valuations
+    name
+    two-steps
+    two-steps
+
+    valuations
+    substitution
+    two-steps
+    two-steps
+
+    valuations
+    pairs
+    two-steps
+    two-steps
+
+    valuations
+    trace
+    two-steps
+    two-steps
+
+    valuations
+    pairs
+    two-steps
+    reuse-twice
+
+    valuations
+    pairs
+    two-steps
+    change-twice
+
+    valuations
+    pairs
+    two-steps
+    either-order
+
+    valuations
+    pairs
+    reuse-twice
+    free
+
+    valuations
+    substitution
+    reuse-twice
+    reuse-name
+
+    valuations
+    substitution
+    reuse-twice
+    change-name
+
+    valuations
+    pairs
+    reuse-twice
+    reuse-observation
+
+    valuations
+    substitution
+    reuse-twice
+    either-name
+
+    valuations
+    pairs
+    reuse-twice
+    either-name
+
+    valuations
+    substitution
+    reuse-twice
+    reuse-then-change
+
+    valuations
+    pairs
+    reuse-twice
+    reuse-then-change
+
+    valuations
+    substitution
+    reuse-twice
+    change-then-reuse
+
+    valuations
+    pairs
+    reuse-twice
+    change-then-reuse
+
+    valuations
+    pairs
+    reuse-twice
+    two-steps
+
+    valuations
+    name
+    reuse-twice
+    reuse-twice
+
+    valuations
+    substitution
+    reuse-twice
+    reuse-twice
+
+    valuations
+    pairs
+    reuse-twice
+    reuse-twice
+
+    valuations
+    trace
+    reuse-twice
+    reuse-twice
+
+    valuations
+    substitution
+    reuse-twice
+    change-twice
+
+    valuations
+    pairs
+    reuse-twice
+    change-twice
+
+    valuations
+    substitution
+    reuse-twice
+    either-order
+
+    valuations
+    pairs
+    reuse-twice
+    either-order
+
+    valuations
+    pairs
+    change-twice
+    free
+
+    valuations
+    substitution
+    change-twice
+    reuse-name
+
+    valuations
+    substitution
+    change-twice
+    change-name
+
+    valuations
+    pairs
+    change-twice
+    reuse-observation
+
+    valuations
+    substitution
+    change-twice
+    either-name
+
+    valuations
+    pairs
+    change-twice
+    either-name
+
+    valuations
+    substitution
+    change-twice
+    reuse-then-change
+
+    valuations
+    pairs
+    change-twice
+    reuse-then-change
+
+    valuations
+    substitution
+    change-twice
+    change-then-reuse
+
+    valuations
+    pairs
+    change-twice
+    change-then-reuse
+
+    valuations
+    pairs
+    change-twice
+    two-steps
+
+    valuations
+    substitution
+    change-twice
+    reuse-twice
+
+    valuations
+    pairs
+    change-twice
+    reuse-twice
+
+    valuations
+    name
+    change-twice
+    change-twice
+
+    valuations
+    substitution
+    change-twice
+    change-twice
+
+    valuations
+    pairs
+    change-twice
+    change-twice
+
+    valuations
+    trace
+    change-twice
+    change-twice
+
+    valuations
+    substitution
+    change-twice
+    either-order
+
+    valuations
+    pairs
+    change-twice
+    either-order
+
+    valuations
+    pairs
+    either-order
+    free
+
+    valuations
+    substitution
+    either-order
+    reuse-name
+
+    valuations
+    substitution
+    either-order
+    change-name
+
+    valuations
+    pairs
+    either-order
+    reuse-observation
+
+    valuations
+    substitution
+    either-order
+    either-name
+
+    valuations
+    pairs
+    either-order
+    either-name
+
+    valuations
+    substitution
+    either-order
+    reuse-then-change
+
+    valuations
+    pairs
+    either-order
+    reuse-then-change
+
+    valuations
+    substitution
+    either-order
+    change-then-reuse
+
+    valuations
+    pairs
+    either-order
+    change-then-reuse
+
+    valuations
+    pairs
+    either-order
+    two-steps
+
+    valuations
+    substitution
+    either-order
+    reuse-twice
+
+    valuations
+    pairs
+    either-order
+    reuse-twice
+
+    valuations
+    substitution
+    either-order
+    change-twice
+
+    valuations
+    pairs
+    either-order
+    change-twice
+
+    valuations
+    name
+    either-order
+    either-order
+
+    valuations
+    substitution
+    either-order
+    either-order
+
+    valuations
+    pairs
+    either-order
+    either-order
+
+    valuations
+    trace
+    either-order
+    either-order
+
+    sign-pair
+    name
+    free
+    free
+
+    sign-pair
+    substitution
+    free
+    free
+
+    sign-pair
+    pairs
+    free
+    free
+
+    sign-pair
+    trace
+    free
+    free
+
+    sign-pair
+    substitution
+    free
+    reuse-name
+
+    sign-pair
+    substitution
+    free
+    change-name
+
+    sign-pair
+    substitution
+    free
+    reuse-effect
+
+    sign-pair
+    substitution
+    free
+    change-effect
+
+    sign-pair
+    substitution
+    free
+    reuse-observation
+
+    sign-pair
+    substitution
+    free
+    change-observation
+
+    sign-pair
+    substitution
+    free
+    reuse-context
+
+    sign-pair
+    substitution
+    free
+    change-context
+
+    sign-pair
+    substitution
+    free
+    one-step
+
+    sign-pair
+    substitution
+    free
+    either-name
+
+    sign-pair
+    pairs
+    free
+    either-name
+
+    sign-pair
+    substitution
+    free
+    reuse-then-change
+
+    sign-pair
+    pairs
+    free
+    reuse-then-change
+
+    sign-pair
+    substitution
+    free
+    change-then-reuse
+
+    sign-pair
+    pairs
+    free
+    change-then-reuse
+
+    sign-pair
+    substitution
+    free
+    two-steps
+
+    sign-pair
+    pairs
+    free
+    two-steps
+
+    sign-pair
+    substitution
+    free
+    reuse-twice
+
+    sign-pair
+    pairs
+    free
+    reuse-twice
+
+    sign-pair
+    substitution
+    free
+    change-twice
+
+    sign-pair
+    pairs
+    free
+    change-twice
+
+    sign-pair
+    substitution
+    free
+    either-order
+
+    sign-pair
+    pairs
+    free
+    either-order
+
+    sign-pair
+    substitution
+    reuse-name
+    free
+
+    sign-pair
+    name
+    reuse-name
+    reuse-name
+
+    sign-pair
+    substitution
+    reuse-name
+    reuse-name
+
+    sign-pair
+    pairs
+    reuse-name
+    reuse-name
+
+    sign-pair
+    trace
+    reuse-name
+    reuse-name
+
+    sign-pair
+    substitution
+    reuse-name
+    change-name
+
+    sign-pair
+    substitution
+    reuse-name
+    reuse-effect
+
+    sign-pair
+    pairs
+    reuse-name
+    reuse-effect
+
+    sign-pair
+    trace
+    reuse-name
+    reuse-effect
+
+    sign-pair
+    substitution
+    reuse-name
+    change-effect
+
+    sign-pair
+    substitution
+    reuse-name
+    reuse-observation
+
+    sign-pair
+    pairs
+    reuse-name
+    reuse-observation
+
+    sign-pair
+    trace
+    reuse-name
+    reuse-observation
+
+    sign-pair
+    substitution
+    reuse-name
+    change-observation
+
+    sign-pair
+    substitution
+    reuse-name
+    reuse-context
+
+    sign-pair
+    pairs
+    reuse-name
+    reuse-context
+
+    sign-pair
+    trace
+    reuse-name
+    reuse-context
+
+    sign-pair
+    substitution
+    reuse-name
+    change-context
+
+    sign-pair
+    substitution
+    reuse-name
+    one-step
+
+    sign-pair
+    substitution
+    reuse-name
+    either-name
+
+    sign-pair
+    substitution
+    reuse-name
+    reuse-then-change
+
+    sign-pair
+    substitution
+    reuse-name
+    change-then-reuse
+
+    sign-pair
+    substitution
+    reuse-name
+    two-steps
+
+    sign-pair
+    substitution
+    reuse-name
+    reuse-twice
+
+    sign-pair
+    substitution
+    reuse-name
+    change-twice
+
+    sign-pair
+    substitution
+    reuse-name
+    either-order
+
+    sign-pair
+    substitution
+    change-name
+    free
+
+    sign-pair
+    substitution
+    change-name
+    reuse-name
+
+    sign-pair
+    name
+    change-name
+    change-name
+
+    sign-pair
+    substitution
+    change-name
+    change-name
+
+    sign-pair
+    pairs
+    change-name
+    change-name
+
+    sign-pair
+    trace
+    change-name
+    change-name
+
+    sign-pair
+    substitution
+    change-name
+    reuse-effect
+
+    sign-pair
+    substitution
+    change-name
+    change-effect
+
+    sign-pair
+    pairs
+    change-name
+    change-effect
+
+    sign-pair
+    trace
+    change-name
+    change-effect
+
+    sign-pair
+    substitution
+    change-name
+    reuse-observation
+
+    sign-pair
+    substitution
+    change-name
+    change-observation
+
+    sign-pair
+    pairs
+    change-name
+    change-observation
+
+    sign-pair
+    trace
+    change-name
+    change-observation
+
+    sign-pair
+    substitution
+    change-name
+    reuse-context
+
+    sign-pair
+    substitution
+    change-name
+    change-context
+
+    sign-pair
+    pairs
+    change-name
+    change-context
+
+    sign-pair
+    trace
+    change-name
+    change-context
+
+    sign-pair
+    substitution
+    change-name
+    one-step
+
+    sign-pair
+    substitution
+    change-name
+    either-name
+
+    sign-pair
+    substitution
+    change-name
+    reuse-then-change
+
+    sign-pair
+    substitution
+    change-name
+    change-then-reuse
+
+    sign-pair
+    substitution
+    change-name
+    two-steps
+
+    sign-pair
+    substitution
+    change-name
+    reuse-twice
+
+    sign-pair
+    substitution
+    change-name
+    change-twice
+
+    sign-pair
+    substitution
+    change-name
+    either-order
+
+    sign-pair
+    substitution
+    reuse-effect
+    free
+
+    sign-pair
+    substitution
+    reuse-effect
+    reuse-name
+
+    sign-pair
+    pairs
+    reuse-effect
+    reuse-name
+
+    sign-pair
+    trace
+    reuse-effect
+    reuse-name
+
+    sign-pair
+    substitution
+    reuse-effect
+    change-name
+
+    sign-pair
+    name
+    reuse-effect
+    reuse-effect
+
+    sign-pair
+    substitution
+    reuse-effect
+    reuse-effect
+
+    sign-pair
+    pairs
+    reuse-effect
+    reuse-effect
+
+    sign-pair
+    trace
+    reuse-effect
+    reuse-effect
+
+    sign-pair
+    substitution
+    reuse-effect
+    change-effect
+
+    sign-pair
+    substitution
+    reuse-effect
+    reuse-observation
+
+    sign-pair
+    pairs
+    reuse-effect
+    reuse-observation
+
+    sign-pair
+    trace
+    reuse-effect
+    reuse-observation
+
+    sign-pair
+    substitution
+    reuse-effect
+    change-observation
+
+    sign-pair
+    substitution
+    reuse-effect
+    reuse-context
+
+    sign-pair
+    pairs
+    reuse-effect
+    reuse-context
+
+    sign-pair
+    trace
+    reuse-effect
+    reuse-context
+
+    sign-pair
+    substitution
+    reuse-effect
+    change-context
+
+    sign-pair
+    substitution
+    reuse-effect
+    one-step
+
+    sign-pair
+    substitution
+    reuse-effect
+    either-name
+
+    sign-pair
+    substitution
+    reuse-effect
+    reuse-then-change
+
+    sign-pair
+    substitution
+    reuse-effect
+    change-then-reuse
+
+    sign-pair
+    substitution
+    reuse-effect
+    two-steps
+
+    sign-pair
+    substitution
+    reuse-effect
+    reuse-twice
+
+    sign-pair
+    substitution
+    reuse-effect
+    change-twice
+
+    sign-pair
+    substitution
+    reuse-effect
+    either-order
+
+    sign-pair
+    substitution
+    change-effect
+    free
+
+    sign-pair
+    substitution
+    change-effect
+    reuse-name
+
+    sign-pair
+    substitution
+    change-effect
+    change-name
+
+    sign-pair
+    pairs
+    change-effect
+    change-name
+
+    sign-pair
+    trace
+    change-effect
+    change-name
+
+    sign-pair
+    substitution
+    change-effect
+    reuse-effect
+
+    sign-pair
+    name
+    change-effect
+    change-effect
+
+    sign-pair
+    substitution
+    change-effect
+    change-effect
+
+    sign-pair
+    pairs
+    change-effect
+    change-effect
+
+    sign-pair
+    trace
+    change-effect
+    change-effect
+
+    sign-pair
+    substitution
+    change-effect
+    reuse-observation
+
+    sign-pair
+    substitution
+    change-effect
+    change-observation
+
+    sign-pair
+    pairs
+    change-effect
+    change-observation
+
+    sign-pair
+    trace
+    change-effect
+    change-observation
+
+    sign-pair
+    substitution
+    change-effect
+    reuse-context
+
+    sign-pair
+    substitution
+    change-effect
+    change-context
+
+    sign-pair
+    pairs
+    change-effect
+    change-context
+
+    sign-pair
+    trace
+    change-effect
+    change-context
+
+    sign-pair
+    substitution
+    change-effect
+    one-step
+
+    sign-pair
+    substitution
+    change-effect
+    either-name
+
+    sign-pair
+    substitution
+    change-effect
+    reuse-then-change
+
+    sign-pair
+    substitution
+    change-effect
+    change-then-reuse
+
+    sign-pair
+    substitution
+    change-effect
+    two-steps
+
+    sign-pair
+    substitution
+    change-effect
+    reuse-twice
+
+    sign-pair
+    substitution
+    change-effect
+    change-twice
+
+    sign-pair
+    substitution
+    change-effect
+    either-order
+
+    sign-pair
+    substitution
+    reuse-observation
+    free
+
+    sign-pair
+    substitution
+    reuse-observation
+    reuse-name
+
+    sign-pair
+    pairs
+    reuse-observation
+    reuse-name
+
+    sign-pair
+    trace
+    reuse-observation
+    reuse-name
+
+    sign-pair
+    substitution
+    reuse-observation
+    change-name
+
+    sign-pair
+    substitution
+    reuse-observation
+    reuse-effect
+
+    sign-pair
+    pairs
+    reuse-observation
+    reuse-effect
+
+    sign-pair
+    trace
+    reuse-observation
+    reuse-effect
+
+    sign-pair
+    substitution
+    reuse-observation
+    change-effect
+
+    sign-pair
+    name
+    reuse-observation
+    reuse-observation
+
+    sign-pair
+    substitution
+    reuse-observation
+    reuse-observation
+
+    sign-pair
+    pairs
+    reuse-observation
+    reuse-observation
+
+    sign-pair
+    trace
+    reuse-observation
+    reuse-observation
+
+    sign-pair
+    substitution
+    reuse-observation
+    change-observation
+
+    sign-pair
+    substitution
+    reuse-observation
+    reuse-context
+
+    sign-pair
+    pairs
+    reuse-observation
+    reuse-context
+
+    sign-pair
+    trace
+    reuse-observation
+    reuse-context
+
+    sign-pair
+    substitution
+    reuse-observation
+    change-context
+
+    sign-pair
+    substitution
+    reuse-observation
+    one-step
+
+    sign-pair
+    substitution
+    reuse-observation
+    either-name
+
+    sign-pair
+    substitution
+    reuse-observation
+    reuse-then-change
+
+    sign-pair
+    substitution
+    reuse-observation
+    change-then-reuse
+
+    sign-pair
+    substitution
+    reuse-observation
+    two-steps
+
+    sign-pair
+    substitution
+    reuse-observation
+    reuse-twice
+
+    sign-pair
+    substitution
+    reuse-observation
+    change-twice
+
+    sign-pair
+    substitution
+    reuse-observation
+    either-order
+
+    sign-pair
+    substitution
+    change-observation
+    free
+
+    sign-pair
+    substitution
+    change-observation
+    reuse-name
+
+    sign-pair
+    substitution
+    change-observation
+    change-name
+
+    sign-pair
+    pairs
+    change-observation
+    change-name
+
+    sign-pair
+    trace
+    change-observation
+    change-name
+
+    sign-pair
+    substitution
+    change-observation
+    reuse-effect
+
+    sign-pair
+    substitution
+    change-observation
+    change-effect
+
+    sign-pair
+    pairs
+    change-observation
+    change-effect
+
+    sign-pair
+    trace
+    change-observation
+    change-effect
+
+    sign-pair
+    substitution
+    change-observation
+    reuse-observation
+
+    sign-pair
+    name
+    change-observation
+    change-observation
+
+    sign-pair
+    substitution
+    change-observation
+    change-observation
+
+    sign-pair
+    pairs
+    change-observation
+    change-observation
+
+    sign-pair
+    trace
+    change-observation
+    change-observation
+
+    sign-pair
+    substitution
+    change-observation
+    reuse-context
+
+    sign-pair
+    substitution
+    change-observation
+    change-context
+
+    sign-pair
+    pairs
+    change-observation
+    change-context
+
+    sign-pair
+    trace
+    change-observation
+    change-context
+
+    sign-pair
+    substitution
+    change-observation
+    one-step
+
+    sign-pair
+    substitution
+    change-observation
+    either-name
+
+    sign-pair
+    substitution
+    change-observation
+    reuse-then-change
+
+    sign-pair
+    substitution
+    change-observation
+    change-then-reuse
+
+    sign-pair
+    substitution
+    change-observation
+    two-steps
+
+    sign-pair
+    substitution
+    change-observation
+    reuse-twice
+
+    sign-pair
+    substitution
+    change-observation
+    change-twice
+
+    sign-pair
+    substitution
+    change-observation
+    either-order
+
+    sign-pair
+    substitution
+    reuse-context
+    free
+
+    sign-pair
+    substitution
+    reuse-context
+    reuse-name
+
+    sign-pair
+    pairs
+    reuse-context
+    reuse-name
+
+    sign-pair
+    trace
+    reuse-context
+    reuse-name
+
+    sign-pair
+    substitution
+    reuse-context
+    change-name
+
+    sign-pair
+    substitution
+    reuse-context
+    reuse-effect
+
+    sign-pair
+    pairs
+    reuse-context
+    reuse-effect
+
+    sign-pair
+    trace
+    reuse-context
+    reuse-effect
+
+    sign-pair
+    substitution
+    reuse-context
+    change-effect
+
+    sign-pair
+    substitution
+    reuse-context
+    reuse-observation
+
+    sign-pair
+    pairs
+    reuse-context
+    reuse-observation
+
+    sign-pair
+    trace
+    reuse-context
+    reuse-observation
+
+    sign-pair
+    substitution
+    reuse-context
+    change-observation
+
+    sign-pair
+    name
+    reuse-context
+    reuse-context
+
+    sign-pair
+    substitution
+    reuse-context
+    reuse-context
+
+    sign-pair
+    pairs
+    reuse-context
+    reuse-context
+
+    sign-pair
+    trace
+    reuse-context
+    reuse-context
+
+    sign-pair
+    substitution
+    reuse-context
+    change-context
+
+    sign-pair
+    substitution
+    reuse-context
+    one-step
+
+    sign-pair
+    substitution
+    reuse-context
+    either-name
+
+    sign-pair
+    substitution
+    reuse-context
+    reuse-then-change
+
+    sign-pair
+    substitution
+    reuse-context
+    change-then-reuse
+
+    sign-pair
+    substitution
+    reuse-context
+    two-steps
+
+    sign-pair
+    substitution
+    reuse-context
+    reuse-twice
+
+    sign-pair
+    substitution
+    reuse-context
+    change-twice
+
+    sign-pair
+    substitution
+    reuse-context
+    either-order
+
+    sign-pair
+    substitution
+    change-context
+    free
+
+    sign-pair
+    substitution
+    change-context
+    reuse-name
+
+    sign-pair
+    substitution
+    change-context
+    change-name
+
+    sign-pair
+    pairs
+    change-context
+    change-name
+
+    sign-pair
+    trace
+    change-context
+    change-name
+
+    sign-pair
+    substitution
+    change-context
+    reuse-effect
+
+    sign-pair
+    substitution
+    change-context
+    change-effect
+
+    sign-pair
+    pairs
+    change-context
+    change-effect
+
+    sign-pair
+    trace
+    change-context
+    change-effect
+
+    sign-pair
+    substitution
+    change-context
+    reuse-observation
+
+    sign-pair
+    substitution
+    change-context
+    change-observation
+
+    sign-pair
+    pairs
+    change-context
+    change-observation
+
+    sign-pair
+    trace
+    change-context
+    change-observation
+
+    sign-pair
+    substitution
+    change-context
+    reuse-context
+
+    sign-pair
+    name
+    change-context
+    change-context
+
+    sign-pair
+    substitution
+    change-context
+    change-context
+
+    sign-pair
+    pairs
+    change-context
+    change-context
+
+    sign-pair
+    trace
+    change-context
+    change-context
+
+    sign-pair
+    substitution
+    change-context
+    one-step
+
+    sign-pair
+    substitution
+    change-context
+    either-name
+
+    sign-pair
+    substitution
+    change-context
+    reuse-then-change
+
+    sign-pair
+    substitution
+    change-context
+    change-then-reuse
+
+    sign-pair
+    substitution
+    change-context
+    two-steps
+
+    sign-pair
+    substitution
+    change-context
+    reuse-twice
+
+    sign-pair
+    substitution
+    change-context
+    change-twice
+
+    sign-pair
+    substitution
+    change-context
+    either-order
+
+    sign-pair
+    substitution
+    one-step
+    free
+
+    sign-pair
+    substitution
+    one-step
+    reuse-name
+
+    sign-pair
+    substitution
+    one-step
+    change-name
+
+    sign-pair
+    substitution
+    one-step
+    reuse-effect
+
+    sign-pair
+    substitution
+    one-step
+    change-effect
+
+    sign-pair
+    substitution
+    one-step
+    reuse-observation
+
+    sign-pair
+    substitution
+    one-step
+    change-observation
+
+    sign-pair
+    substitution
+    one-step
+    reuse-context
+
+    sign-pair
+    substitution
+    one-step
+    change-context
+
+    sign-pair
+    name
+    one-step
+    one-step
+
+    sign-pair
+    substitution
+    one-step
+    one-step
+
+    sign-pair
+    pairs
+    one-step
+    one-step
+
+    sign-pair
+    trace
+    one-step
+    one-step
+
+    sign-pair
+    substitution
+    one-step
+    either-name
+
+    sign-pair
+    substitution
+    one-step
+    reuse-then-change
+
+    sign-pair
+    substitution
+    one-step
+    change-then-reuse
+
+    sign-pair
+    substitution
+    one-step
+    two-steps
+
+    sign-pair
+    substitution
+    one-step
+    reuse-twice
+
+    sign-pair
+    substitution
+    one-step
+    change-twice
+
+    sign-pair
+    substitution
+    one-step
+    either-order
+
+    sign-pair
+    substitution
+    either-name
+    free
+
+    sign-pair
+    pairs
+    either-name
+    free
+
+    sign-pair
+    substitution
+    either-name
+    reuse-name
+
+    sign-pair
+    substitution
+    either-name
+    change-name
+
+    sign-pair
+    substitution
+    either-name
+    reuse-effect
+
+    sign-pair
+    substitution
+    either-name
+    change-effect
+
+    sign-pair
+    substitution
+    either-name
+    reuse-observation
+
+    sign-pair
+    substitution
+    either-name
+    change-observation
+
+    sign-pair
+    substitution
+    either-name
+    reuse-context
+
+    sign-pair
+    substitution
+    either-name
+    change-context
+
+    sign-pair
+    substitution
+    either-name
+    one-step
+
+    sign-pair
+    name
+    either-name
+    either-name
+
+    sign-pair
+    substitution
+    either-name
+    either-name
+
+    sign-pair
+    pairs
+    either-name
+    either-name
+
+    sign-pair
+    trace
+    either-name
+    either-name
+
+    sign-pair
+    substitution
+    either-name
+    reuse-then-change
+
+    sign-pair
+    pairs
+    either-name
+    reuse-then-change
+
+    sign-pair
+    substitution
+    either-name
+    change-then-reuse
+
+    sign-pair
+    pairs
+    either-name
+    change-then-reuse
+
+    sign-pair
+    substitution
+    either-name
+    two-steps
+
+    sign-pair
+    pairs
+    either-name
+    two-steps
+
+    sign-pair
+    substitution
+    either-name
+    reuse-twice
+
+    sign-pair
+    pairs
+    either-name
+    reuse-twice
+
+    sign-pair
+    substitution
+    either-name
+    change-twice
+
+    sign-pair
+    pairs
+    either-name
+    change-twice
+
+    sign-pair
+    substitution
+    either-name
+    either-order
+
+    sign-pair
+    pairs
+    either-name
+    either-order
+
+    sign-pair
+    substitution
+    reuse-then-change
+    free
+
+    sign-pair
+    pairs
+    reuse-then-change
+    free
+
+    sign-pair
+    substitution
+    reuse-then-change
+    reuse-name
+
+    sign-pair
+    substitution
+    reuse-then-change
+    change-name
+
+    sign-pair
+    substitution
+    reuse-then-change
+    reuse-effect
+
+    sign-pair
+    substitution
+    reuse-then-change
+    change-effect
+
+    sign-pair
+    substitution
+    reuse-then-change
+    reuse-observation
+
+    sign-pair
+    substitution
+    reuse-then-change
+    change-observation
+
+    sign-pair
+    substitution
+    reuse-then-change
+    reuse-context
+
+    sign-pair
+    substitution
+    reuse-then-change
+    change-context
+
+    sign-pair
+    substitution
+    reuse-then-change
+    one-step
+
+    sign-pair
+    substitution
+    reuse-then-change
+    either-name
+
+    sign-pair
+    pairs
+    reuse-then-change
+    either-name
+
+    sign-pair
+    name
+    reuse-then-change
+    reuse-then-change
+
+    sign-pair
+    substitution
+    reuse-then-change
+    reuse-then-change
+
+    sign-pair
+    pairs
+    reuse-then-change
+    reuse-then-change
+
+    sign-pair
+    trace
+    reuse-then-change
+    reuse-then-change
+
+    sign-pair
+    substitution
+    reuse-then-change
+    change-then-reuse
+
+    sign-pair
+    pairs
+    reuse-then-change
+    change-then-reuse
+
+    sign-pair
+    substitution
+    reuse-then-change
+    two-steps
+
+    sign-pair
+    pairs
+    reuse-then-change
+    two-steps
+
+    sign-pair
+    substitution
+    reuse-then-change
+    reuse-twice
+
+    sign-pair
+    pairs
+    reuse-then-change
+    reuse-twice
+
+    sign-pair
+    substitution
+    reuse-then-change
+    change-twice
+
+    sign-pair
+    pairs
+    reuse-then-change
+    change-twice
+
+    sign-pair
+    substitution
+    reuse-then-change
+    either-order
+
+    sign-pair
+    pairs
+    reuse-then-change
+    either-order
+
+    sign-pair
+    substitution
+    change-then-reuse
+    free
+
+    sign-pair
+    pairs
+    change-then-reuse
+    free
+
+    sign-pair
+    substitution
+    change-then-reuse
+    reuse-name
+
+    sign-pair
+    substitution
+    change-then-reuse
+    change-name
+
+    sign-pair
+    substitution
+    change-then-reuse
+    reuse-effect
+
+    sign-pair
+    substitution
+    change-then-reuse
+    change-effect
+
+    sign-pair
+    substitution
+    change-then-reuse
+    reuse-observation
+
+    sign-pair
+    substitution
+    change-then-reuse
+    change-observation
+
+    sign-pair
+    substitution
+    change-then-reuse
+    reuse-context
+
+    sign-pair
+    substitution
+    change-then-reuse
+    change-context
+
+    sign-pair
+    substitution
+    change-then-reuse
+    one-step
+
+    sign-pair
+    substitution
+    change-then-reuse
+    either-name
+
+    sign-pair
+    pairs
+    change-then-reuse
+    either-name
+
+    sign-pair
+    substitution
+    change-then-reuse
+    reuse-then-change
+
+    sign-pair
+    pairs
+    change-then-reuse
+    reuse-then-change
+
+    sign-pair
+    name
+    change-then-reuse
+    change-then-reuse
+
+    sign-pair
+    substitution
+    change-then-reuse
+    change-then-reuse
+
+    sign-pair
+    pairs
+    change-then-reuse
+    change-then-reuse
+
+    sign-pair
+    trace
+    change-then-reuse
+    change-then-reuse
+
+    sign-pair
+    substitution
+    change-then-reuse
+    two-steps
+
+    sign-pair
+    pairs
+    change-then-reuse
+    two-steps
+
+    sign-pair
+    substitution
+    change-then-reuse
+    reuse-twice
+
+    sign-pair
+    pairs
+    change-then-reuse
+    reuse-twice
+
+    sign-pair
+    substitution
+    change-then-reuse
+    change-twice
+
+    sign-pair
+    pairs
+    change-then-reuse
+    change-twice
+
+    sign-pair
+    substitution
+    change-then-reuse
+    either-order
+
+    sign-pair
+    pairs
+    change-then-reuse
+    either-order
+
+    sign-pair
+    substitution
+    two-steps
+    free
+
+    sign-pair
+    pairs
+    two-steps
+    free
+
+    sign-pair
+    substitution
+    two-steps
+    reuse-name
+
+    sign-pair
+    substitution
+    two-steps
+    change-name
+
+    sign-pair
+    substitution
+    two-steps
+    reuse-effect
+
+    sign-pair
+    substitution
+    two-steps
+    change-effect
+
+    sign-pair
+    substitution
+    two-steps
+    reuse-observation
+
+    sign-pair
+    substitution
+    two-steps
+    change-observation
+
+    sign-pair
+    substitution
+    two-steps
+    reuse-context
+
+    sign-pair
+    substitution
+    two-steps
+    change-context
+
+    sign-pair
+    substitution
+    two-steps
+    one-step
+
+    sign-pair
+    substitution
+    two-steps
+    either-name
+
+    sign-pair
+    pairs
+    two-steps
+    either-name
+
+    sign-pair
+    substitution
+    two-steps
+    reuse-then-change
+
+    sign-pair
+    pairs
+    two-steps
+    reuse-then-change
+
+    sign-pair
+    substitution
+    two-steps
+    change-then-reuse
+
+    sign-pair
+    pairs
+    two-steps
+    change-then-reuse
+
+    sign-pair
+    name
+    two-steps
+    two-steps
+
+    sign-pair
+    substitution
+    two-steps
+    two-steps
+
+    sign-pair
+    pairs
+    two-steps
+    two-steps
+
+    sign-pair
+    trace
+    two-steps
+    two-steps
+
+    sign-pair
+    substitution
+    two-steps
+    reuse-twice
+
+    sign-pair
+    pairs
+    two-steps
+    reuse-twice
+
+    sign-pair
+    substitution
+    two-steps
+    change-twice
+
+    sign-pair
+    pairs
+    two-steps
+    change-twice
+
+    sign-pair
+    substitution
+    two-steps
+    either-order
+
+    sign-pair
+    pairs
+    two-steps
+    either-order
+
+    sign-pair
+    substitution
+    reuse-twice
+    free
+
+    sign-pair
+    pairs
+    reuse-twice
+    free
+
+    sign-pair
+    substitution
+    reuse-twice
+    reuse-name
+
+    sign-pair
+    substitution
+    reuse-twice
+    change-name
+
+    sign-pair
+    substitution
+    reuse-twice
+    reuse-effect
+
+    sign-pair
+    substitution
+    reuse-twice
+    change-effect
+
+    sign-pair
+    substitution
+    reuse-twice
+    reuse-observation
+
+    sign-pair
+    substitution
+    reuse-twice
+    change-observation
+
+    sign-pair
+    substitution
+    reuse-twice
+    reuse-context
+
+    sign-pair
+    substitution
+    reuse-twice
+    change-context
+
+    sign-pair
+    substitution
+    reuse-twice
+    one-step
+
+    sign-pair
+    substitution
+    reuse-twice
+    either-name
+
+    sign-pair
+    pairs
+    reuse-twice
+    either-name
+
+    sign-pair
+    substitution
+    reuse-twice
+    reuse-then-change
+
+    sign-pair
+    pairs
+    reuse-twice
+    reuse-then-change
+
+    sign-pair
+    substitution
+    reuse-twice
+    change-then-reuse
+
+    sign-pair
+    pairs
+    reuse-twice
+    change-then-reuse
+
+    sign-pair
+    substitution
+    reuse-twice
+    two-steps
+
+    sign-pair
+    pairs
+    reuse-twice
+    two-steps
+
+    sign-pair
+    name
+    reuse-twice
+    reuse-twice
+
+    sign-pair
+    substitution
+    reuse-twice
+    reuse-twice
+
+    sign-pair
+    pairs
+    reuse-twice
+    reuse-twice
+
+    sign-pair
+    trace
+    reuse-twice
+    reuse-twice
+
+    sign-pair
+    substitution
+    reuse-twice
+    change-twice
+
+    sign-pair
+    pairs
+    reuse-twice
+    change-twice
+
+    sign-pair
+    substitution
+    reuse-twice
+    either-order
+
+    sign-pair
+    pairs
+    reuse-twice
+    either-order
+
+    sign-pair
+    substitution
+    change-twice
+    free
+
+    sign-pair
+    pairs
+    change-twice
+    free
+
+    sign-pair
+    substitution
+    change-twice
+    reuse-name
+
+    sign-pair
+    substitution
+    change-twice
+    change-name
+
+    sign-pair
+    substitution
+    change-twice
+    reuse-effect
+
+    sign-pair
+    substitution
+    change-twice
+    change-effect
+
+    sign-pair
+    substitution
+    change-twice
+    reuse-observation
+
+    sign-pair
+    substitution
+    change-twice
+    change-observation
+
+    sign-pair
+    substitution
+    change-twice
+    reuse-context
+
+    sign-pair
+    substitution
+    change-twice
+    change-context
+
+    sign-pair
+    substitution
+    change-twice
+    one-step
+
+    sign-pair
+    substitution
+    change-twice
+    either-name
+
+    sign-pair
+    pairs
+    change-twice
+    either-name
+
+    sign-pair
+    substitution
+    change-twice
+    reuse-then-change
+
+    sign-pair
+    pairs
+    change-twice
+    reuse-then-change
+
+    sign-pair
+    substitution
+    change-twice
+    change-then-reuse
+
+    sign-pair
+    pairs
+    change-twice
+    change-then-reuse
+
+    sign-pair
+    substitution
+    change-twice
+    two-steps
+
+    sign-pair
+    pairs
+    change-twice
+    two-steps
+
+    sign-pair
+    substitution
+    change-twice
+    reuse-twice
+
+    sign-pair
+    pairs
+    change-twice
+    reuse-twice
+
+    sign-pair
+    name
+    change-twice
+    change-twice
+
+    sign-pair
+    substitution
+    change-twice
+    change-twice
+
+    sign-pair
+    pairs
+    change-twice
+    change-twice
+
+    sign-pair
+    trace
+    change-twice
+    change-twice
+
+    sign-pair
+    substitution
+    change-twice
+    either-order
+
+    sign-pair
+    pairs
+    change-twice
+    either-order
+
+    sign-pair
+    substitution
+    either-order
+    free
+
+    sign-pair
+    pairs
+    either-order
+    free
+
+    sign-pair
+    substitution
+    either-order
+    reuse-name
+
+    sign-pair
+    substitution
+    either-order
+    change-name
+
+    sign-pair
+    substitution
+    either-order
+    reuse-effect
+
+    sign-pair
+    substitution
+    either-order
+    change-effect
+
+    sign-pair
+    substitution
+    either-order
+    reuse-observation
+
+    sign-pair
+    substitution
+    either-order
+    change-observation
+
+    sign-pair
+    substitution
+    either-order
+    reuse-context
+
+    sign-pair
+    substitution
+    either-order
+    change-context
+
+    sign-pair
+    substitution
+    either-order
+    one-step
+
+    sign-pair
+    substitution
+    either-order
+    either-name
+
+    sign-pair
+    pairs
+    either-order
+    either-name
+
+    sign-pair
+    substitution
+    either-order
+    reuse-then-change
+
+    sign-pair
+    pairs
+    either-order
+    reuse-then-change
+
+    sign-pair
+    substitution
+    either-order
+    change-then-reuse
+
+    sign-pair
+    pairs
+    either-order
+    change-then-reuse
+
+    sign-pair
+    substitution
+    either-order
+    two-steps
+
+    sign-pair
+    pairs
+    either-order
+    two-steps
+
+    sign-pair
+    substitution
+    either-order
+    reuse-twice
+
+    sign-pair
+    pairs
+    either-order
+    reuse-twice
+
+    sign-pair
+    substitution
+    either-order
+    change-twice
+
+    sign-pair
+    pairs
+    either-order
+    change-twice
+
+    sign-pair
+    name
+    either-order
+    either-order
+
+    sign-pair
+    substitution
+    either-order
+    either-order
+
+    sign-pair
+    pairs
+    either-order
+    either-order
+
+    sign-pair
+    trace
+    either-order
+    either-order
+}

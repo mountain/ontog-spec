@@ -1,17 +1,13 @@
 //! O3. A finite transformation is a typed declaration. Identity tests are
 //! inputs to a protocol. Substitutability is an independent output.
-mod context;
-mod domain;
-mod program;
 use context::Machine;
 use domain::Space;
+use ontog_transformation::{context, domain, program, PROFILE};
 use program::{Compare, Program};
-use std::{
-    collections::{BTreeMap as Map, BTreeSet as Set},
-    fmt::Write,
-};
+use std::{collections::BTreeMap as Map, fmt::Write};
+#[cfg(test)]
+use std::collections::BTreeSet as Set;
 type Result<T> = std::result::Result<T, String>;
-const PROFILE: &str = include_str!("../profile/transformations.ontog");
 
 fn actions(space: &Space, word: &[usize]) -> String {
     if word.is_empty() {

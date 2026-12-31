@@ -1,0 +1,43 @@
+scope	law	bindings	failures	assignment	steps
+city-names	both-commutes	289	0	-	-
+city-names	either-commutes	289	0	-	-
+city-names	then-commutes	289	166	first=change-name second=reuse-name	preserve-order preserve-order reverse-ties
+city-names	then-associates	4913	0	-	-
+city-names	shared-prefix	4913	0	-	-
+city-names	shared-suffix	4913	0	-	-
+city-service	both-commutes	289	0	-	-
+city-service	either-commutes	289	0	-	-
+city-service	then-commutes	289	230	first=change-name second=reuse-name	preserve-order preserve-order reverse-ties
+city-service	then-associates	4913	0	-	-
+city-service	shared-prefix	4913	0	-	-
+city-service	shared-suffix	4913	0	-	-
+positive	both-commutes	289	0	-	-
+positive	either-commutes	289	0	-	-
+positive	then-commutes	289	132	first=change-name second=reuse-name	keep-sign keep-sign magnitude
+positive	then-associates	4913	0	-	-
+positive	shared-prefix	4913	0	-	-
+positive	shared-suffix	4913	0	-	-
+signed	both-commutes	289	0	-	-
+signed	either-commutes	289	0	-	-
+signed	then-commutes	289	214	first=change-name second=reuse-name	keep-sign keep-sign magnitude
+signed	then-associates	4913	0	-	-
+signed	shared-prefix	4913	0	-	-
+signed	shared-suffix	4913	0	-	-
+indications	both-commutes	289	0	-	-
+indications	either-commutes	289	0	-	-
+indications	then-commutes	289	132	first=change-name second=reuse-name	read-b read-b repeat-b
+indications	then-associates	4913	0	-	-
+indications	shared-prefix	4913	0	-	-
+indications	shared-suffix	4913	0	-	-
+valuations	both-commutes	289	0	-	-
+valuations	either-commutes	289	0	-	-
+valuations	then-commutes	289	196	first=change-name second=reuse-name	read-b read-b repeat-b
+valuations	then-associates	4913	0	-	-
+valuations	shared-prefix	4913	0	-	-
+valuations	shared-suffix	4913	0	-	-
+sign-pair	both-commutes	289	0	-	-
+sign-pair	either-commutes	289	0	-	-
+sign-pair	then-commutes	289	198	first=change-name second=reuse-name	keep-sign keep-sign negate
+sign-pair	then-associates	4913	0	-	-
+sign-pair	shared-prefix	4913	0	-	-
+sign-pair	shared-suffix	4913	0	-	-

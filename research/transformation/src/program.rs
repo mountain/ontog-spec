@@ -126,6 +126,11 @@ fn parse_bodies(text: &str) -> Result<(Map<String, Body>, tables::Tables)> {
 
 impl Program {
     pub fn read(text: &str) -> Result<Self> {
+        Self::with_rules(text, None)
+    }
+
+    /// An embedding may supply the protocol rows directly from typed declarations.
+    pub fn with_rules(text: &str, rules_from: Option<Vec<[&str; 3]>>) -> Result<Self> {
         let (bodies, t) = parse_bodies(text)?;
         let root = t.rows(
             "transformation.schema",
@@ -170,7 +175,11 @@ impl Program {
         }
         let mut protocols = vec![];
         let mut names = Set::new();
-        for [name, law, by] in t.rows(pr, ["name", "law", "by"])? {
+        let rules = match rules_from {
+            Some(rows) => rows,
+            None => t.rows(pr, ["name", "law", "by"])?,
+        };
+        for [name, law, by] in rules {
             if !names.insert(name) {
                 return Err("duplicate protocol".into());
             }

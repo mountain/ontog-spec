@@ -9,7 +9,7 @@ use super::{
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 struct Point {
     value: usize,
-    previous: Option<usize>,
+    control: usize,
 }
 
 pub struct Machine {
@@ -82,6 +82,18 @@ pub fn replay(space: &Space, edges: &Adjacency, x: usize, word: &[usize]) -> Opt
 }
 impl Machine {
     pub fn build(space: &Space, allowed: &Adjacency) -> Self {
+        Self::controlled(space, space.names.len(), |prev, op| {
+            (prev == space.names.len() || allowed[prev][op]).then_some(op)
+        })
+    }
+
+    /// Pair the data with a deterministic finite controller. None means
+    /// permanent rejection. This generalizes remembering the last call.
+    pub fn controlled(
+        space: &Space,
+        start: usize,
+        step: impl Fn(usize, usize) -> Option<usize>,
+    ) -> Self {
         let n = space.names.len();
         // Multi-source breadth first search gives a shortest prefix for
         // every configuration, before any behavioural quotient is taken.
@@ -92,7 +104,7 @@ impl Machine {
         for &x in &space.inputs {
             let start = Some(Point {
                 value: x,
-                previous: None,
+                control: start,
             });
             ids.insert(start, states.len());
             states.push(start);
@@ -103,14 +115,10 @@ impl Machine {
             let mut row = vec![];
             for op in 0..n {
                 let dest = states[i].and_then(|s| {
-                    if s.previous.is_some_and(|prev| !allowed[prev][op]) {
-                        None
-                    } else {
-                        Some(Point {
-                            value: space.maps[op][s.value],
-                            previous: Some(op),
-                        })
-                    }
+                    step(s.control, op).map(|control| Point {
+                        value: space.maps[op][s.value],
+                        control,
+                    })
                 });
                 row.push(*ids.entry(dest).or_insert_with(|| {
                     let (x, mut path) = prefixes[i].clone();

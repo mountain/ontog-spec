@@ -28,6 +28,13 @@ Follow [the import](conformance/corpus/reports/imports.schemeta) from `province`
 | [Initial profile](profile/) | Six readable relation files used to interpret the examples |
 | [Conformance](conformance/README.md) | 48 positive and negative cases, their source trees and an adapter contract |
 
+## Design notes under discussion
+
+These notes explore questions outside WD1. They introduce no conformance requirements.
+
+1. [0001 · Execution](docs/0001-execution.md) asks how selection, evaluation and effects interact when the same template generates or parses a representation.
+2. [0002 · Identity across forms](docs/0002-identity-across-forms.md) asks when a program can recognize one object across memory, files and streams.
+
 ## Check the examples
 
 ~~~sh

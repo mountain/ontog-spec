@@ -1,0 +1,17 @@
+[package]
+name = "ontog-runtime"
+version = "0.0.2-alpha.1"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "Execute a preselected OntoG representation plan using R0"
+
+[[bin]]
+name = "ontog-run"
+path = "src/main.rs"
+test = false
+
+[dependencies]
+ontog-r0 = { path = "../../r0" }
+
+[workspace]

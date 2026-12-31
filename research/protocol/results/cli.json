@@ -1,0 +1,237 @@
+{
+  "method": "Standalone dispatch, fresh process with resident file cache. Includes fork,\nexec, file access, dispatch, guards, operation, stdout, exit and wait4. First\nexcluded, median of repeated times and largest process peak RSS in KiB.\n",
+  "cpu": 1,
+  "binary_sha256": "9e69507d816525acc15ee7b84358958a06aff0ecfe881aed6425cce13583040d",
+  "benchmarks": {
+    "as-set": {
+      "first_process": {
+        "wall_ns": 1577675,
+        "peak_kib": 1288
+      },
+      "trials": [
+        {
+          "wall_ns": 2006234,
+          "peak_kib": 1224
+        },
+        {
+          "wall_ns": 2196402,
+          "peak_kib": 1224
+        },
+        {
+          "wall_ns": 3795249,
+          "peak_kib": 1228
+        },
+        {
+          "wall_ns": 2186507,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1721815,
+          "peak_kib": 1224
+        },
+        {
+          "wall_ns": 1124885,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1521455,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1204456,
+          "peak_kib": 1180
+        },
+        {
+          "wall_ns": 1796242,
+          "peak_kib": 1288
+        }
+      ],
+      "wall_ns": 1796242,
+      "peak_kib": 1288
+    },
+    "balanced-draw": {
+      "first_process": {
+        "wall_ns": 2854294,
+        "peak_kib": 1224
+      },
+      "trials": [
+        {
+          "wall_ns": 1506911,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 2062961,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1898588,
+          "peak_kib": 1224
+        },
+        {
+          "wall_ns": 2230667,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1105224,
+          "peak_kib": 1224
+        },
+        {
+          "wall_ns": 1761860,
+          "peak_kib": 1224
+        },
+        {
+          "wall_ns": 1599347,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1572084,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 2528395,
+          "peak_kib": 1288
+        }
+      ],
+      "wall_ns": 1761860,
+      "peak_kib": 1288
+    },
+    "distinct-replay": {
+      "first_process": {
+        "wall_ns": 1491628,
+        "peak_kib": 1288
+      },
+      "trials": [
+        {
+          "wall_ns": 1164559,
+          "peak_kib": 1156
+        },
+        {
+          "wall_ns": 1496544,
+          "peak_kib": 1224
+        },
+        {
+          "wall_ns": 1104730,
+          "peak_kib": 1224
+        },
+        {
+          "wall_ns": 1587413,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1143023,
+          "peak_kib": 1228
+        },
+        {
+          "wall_ns": 1518519,
+          "peak_kib": 1160
+        },
+        {
+          "wall_ns": 2089358,
+          "peak_kib": 1224
+        },
+        {
+          "wall_ns": 1749934,
+          "peak_kib": 1160
+        },
+        {
+          "wall_ns": 1352087,
+          "peak_kib": 1288
+        }
+      ],
+      "wall_ns": 1496544,
+      "peak_kib": 1288
+    },
+    "weather-editor": {
+      "first_process": {
+        "wall_ns": 1848765,
+        "peak_kib": 1268
+      },
+      "trials": [
+        {
+          "wall_ns": 2080806,
+          "peak_kib": 1380
+        },
+        {
+          "wall_ns": 3483816,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 5812009,
+          "peak_kib": 1268
+        },
+        {
+          "wall_ns": 1764731,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1849782,
+          "peak_kib": 1292
+        },
+        {
+          "wall_ns": 1621067,
+          "peak_kib": 1284
+        },
+        {
+          "wall_ns": 1400314,
+          "peak_kib": 1284
+        },
+        {
+          "wall_ns": 1935284,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 2066589,
+          "peak_kib": 1288
+        }
+      ],
+      "wall_ns": 1935284,
+      "peak_kib": 1380
+    },
+    "normalize-weather": {
+      "first_process": {
+        "wall_ns": 3150489,
+        "peak_kib": 1264
+      },
+      "trials": [
+        {
+          "wall_ns": 2660964,
+          "peak_kib": 1252
+        },
+        {
+          "wall_ns": 1875554,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1791811,
+          "peak_kib": 1280
+        },
+        {
+          "wall_ns": 1715932,
+          "peak_kib": 1284
+        },
+        {
+          "wall_ns": 2577124,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1687134,
+          "peak_kib": 1288
+        },
+        {
+          "wall_ns": 1392771,
+          "peak_kib": 1356
+        },
+        {
+          "wall_ns": 2497056,
+          "peak_kib": 1284
+        },
+        {
+          "wall_ns": 2218923,
+          "peak_kib": 1384
+        }
+      ],
+      "wall_ns": 1875554,
+      "peak_kib": 1384
+    }
+  }
+}

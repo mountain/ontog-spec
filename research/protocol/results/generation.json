@@ -1,0 +1,144 @@
+{
+  "cpu": 1,
+  "method": "Fresh processes. First excluded, median wall and max wait4 peak RSS, including file I/O and process startup. Warm file cache.",
+  "benchmarks": {
+    "inspect": {
+      "first_process": {
+        "wall_ns": 1549874,
+        "peak_kib": 1276
+      },
+      "trials": [
+        {
+          "wall_ns": 1754269,
+          "peak_kib": 1280
+        },
+        {
+          "wall_ns": 2580628,
+          "peak_kib": 1208
+        },
+        {
+          "wall_ns": 1810051,
+          "peak_kib": 1240
+        },
+        {
+          "wall_ns": 1986160,
+          "peak_kib": 1208
+        },
+        {
+          "wall_ns": 2267222,
+          "peak_kib": 1280
+        },
+        {
+          "wall_ns": 1973829,
+          "peak_kib": 1208
+        },
+        {
+          "wall_ns": 1967709,
+          "peak_kib": 1208
+        },
+        {
+          "wall_ns": 2930013,
+          "peak_kib": 1240
+        },
+        {
+          "wall_ns": 1894011,
+          "peak_kib": 1240
+        }
+      ],
+      "wall_ns": 1973829,
+      "peak_kib": 1280
+    },
+    "issue": {
+      "first_process": {
+        "wall_ns": 6324605,
+        "peak_kib": 2004
+      },
+      "trials": [
+        {
+          "wall_ns": 5321554,
+          "peak_kib": 1956
+        },
+        {
+          "wall_ns": 3817505,
+          "peak_kib": 1940
+        },
+        {
+          "wall_ns": 4204967,
+          "peak_kib": 1996
+        },
+        {
+          "wall_ns": 3781868,
+          "peak_kib": 1924
+        },
+        {
+          "wall_ns": 3646675,
+          "peak_kib": 1956
+        },
+        {
+          "wall_ns": 3824550,
+          "peak_kib": 1988
+        },
+        {
+          "wall_ns": 3505186,
+          "peak_kib": 2004
+        },
+        {
+          "wall_ns": 3884705,
+          "peak_kib": 1988
+        },
+        {
+          "wall_ns": 4473357,
+          "peak_kib": 1988
+        }
+      ],
+      "wall_ns": 3824550,
+      "peak_kib": 2004
+    },
+    "audit": {
+      "first_process": {
+        "wall_ns": 66765471,
+        "peak_kib": 13184
+      },
+      "trials": [
+        {
+          "wall_ns": 254134164,
+          "peak_kib": 13184
+        },
+        {
+          "wall_ns": 175141514,
+          "peak_kib": 13184
+        },
+        {
+          "wall_ns": 117796487,
+          "peak_kib": 13184
+        },
+        {
+          "wall_ns": 138282703,
+          "peak_kib": 13184
+        },
+        {
+          "wall_ns": 141104764,
+          "peak_kib": 13184
+        },
+        {
+          "wall_ns": 136074566,
+          "peak_kib": 13184
+        },
+        {
+          "wall_ns": 128989975,
+          "peak_kib": 13184
+        },
+        {
+          "wall_ns": 204800411,
+          "peak_kib": 13184
+        },
+        {
+          "wall_ns": 99485425,
+          "peak_kib": 13184
+        }
+      ],
+      "wall_ns": 138282703,
+      "peak_kib": 13184
+    }
+  }
+}

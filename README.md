@@ -43,3 +43,5 @@ This checks five baseline library digests and prepares the cases. To test an imp
 [R0 · Reading and writing structured collections](research/r0/README.md) (non-normative)
 
 [F0 · Distinctions, indications and checked equations](research/form/README.md) (non-normative)
+
+[P0 · Observations, functions and protocol obligations](research/protocol/README.md) (non-normative)

@@ -1,0 +1,16 @@
+[package]
+name = "ontog-protocol"
+version = "0.0.2-alpha.1"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "P0: generate observer-relative obligations at verification time"
+
+[dependencies]
+ontog-s0 = { path = "../../lsp" }
+ontog-form = { path = "../form" }
+ontog-r0 = { path = "../r0" }
+ontog-runtime = { path = "runtime" }
+
+[workspace]
+exclude = ["runtime"]

@@ -1,0 +1,366 @@
+# P0. Rows, ordered composition and ordinary template slots only.
+checking.schema {
+    {relation:observations}｜{relation:functions}｜{relation:steps}｜{relation:laws}｜{relation:protocols}｜{relation:domains}｜{relation:bindings}
+
+    observations.relation
+    functions.relation
+    steps.relation
+    laws.relation
+    protocols.relation
+    domains.relation
+    bindings.relation
+}
+
+observations.relation {
+    {observation:name}｜{kind:subject}｜{reading:by}
+
+    fields
+    object
+    value
+
+    meaning
+    wire
+    decoded
+
+    original
+    wire
+    bytes
+
+    members
+    tickets
+    set
+
+    probability
+    tickets
+    mass
+
+    positions
+    tickets
+    trace
+}
+
+functions.relation {
+    {function:name}｜{kind:input}｜{kind:output}｜{reading:by}
+
+    read
+    wire
+    annotated
+    read
+
+    forget-spelling
+    annotated
+    object
+    forget
+
+    write
+    object
+    wire
+    write
+
+    write-back
+    annotated
+    wire
+    restore
+
+    calling
+    tickets
+    tickets
+    contract
+
+    decode
+    wire
+    object
+    compose
+
+    canonicalize
+    wire
+    wire
+    compose
+
+    round-trip
+    object
+    object
+    compose
+
+    reproduce
+    wire
+    wire
+    compose
+}
+
+# Within each function, follow its rows in order.
+steps.relation {
+    {function:owner}｜{function:call}
+
+    decode
+    read
+
+    decode
+    forget-spelling
+
+    canonicalize
+    decode
+
+    canonicalize
+    write
+
+    round-trip
+    write
+
+    round-trip
+    decode
+
+    reproduce
+    read
+
+    reproduce
+    write-back
+}
+
+# Read a sequence of slots from left to right. Input denotes no step.
+laws.relation {
+    {law:name}｜{reading:given}｜{template:left}｜{template:right}
+
+    preserve
+    same-input
+    {function:f}
+    {function:input}
+
+    stabilize
+    same-input
+    {function:f}{function:f}
+    {function:f}
+
+    coincide
+    same-object
+    {function:f}
+    {function:f}
+}
+
+# A protocol requires every one of its records.
+protocols.relation {
+    {protocol:name}｜{law:require}｜{observation:through}
+
+    codec
+    preserve
+    fields
+
+    editor
+    preserve
+    original
+
+    normalizer
+    preserve
+    meaning
+
+    normalizer
+    stabilize
+    original
+
+    normalizer
+    coincide
+    original
+
+    set
+    preserve
+    members
+
+    draw
+    preserve
+    members
+
+    draw
+    preserve
+    probability
+
+    replay
+    preserve
+    members
+
+    replay
+    preserve
+    probability
+
+    replay
+    preserve
+    positions
+}
+
+domains.relation {
+    {domain:name}｜{kind:kind}｜{name:source}
+
+    weather
+    object
+    weather-csv
+
+    cities
+    object
+    places-csv
+
+    briefing
+    object
+    brief-zh
+
+    weather-text
+    wire
+    weather-csv
+
+    source
+    wire
+    source
+
+    all-bags
+    tickets
+    small.relation
+
+    balanced
+    tickets
+    balanced.relation
+
+    singleton
+    tickets
+    repeated.relation
+
+    distinct
+    tickets
+    distinct.relation
+}
+
+# Bind a function to a contract on an explicit domain. No expected outcomes.
+bindings.relation {
+    {name:entry}｜{function:use}｜{protocol:under}｜{domain:on}
+
+    weather-roundtrip
+    round-trip
+    codec
+    weather
+
+    city-roundtrip
+    round-trip
+    codec
+    cities
+
+    brief-roundtrip
+    round-trip
+    codec
+    briefing
+
+    source-editor
+    reproduce
+    editor
+    source
+
+    weather-editor
+    reproduce
+    editor
+    weather-text
+
+    normalize-weather
+    canonicalize
+    normalizer
+    weather-text
+
+    normalize-as-editor
+    canonicalize
+    editor
+    weather-text
+
+    reproduce-as-normalizer
+    reproduce
+    normalizer
+    weather-text
+
+    as-set
+    calling
+    set
+    all-bags
+
+    as-draw
+    calling
+    draw
+    all-bags
+
+    balanced-draw
+    calling
+    draw
+    balanced
+
+    balanced-replay
+    calling
+    replay
+    balanced
+
+    repeated-replay
+    calling
+    replay
+    singleton
+
+    distinct-replay
+    calling
+    replay
+    distinct
+}
+
+small.relation {
+    {tickets:population}
+
+    A
+
+    B
+
+    AA
+
+    AB
+
+    BA
+
+    BB
+
+    AAA
+
+    AAB
+
+    ABA
+
+    ABB
+
+    BAA
+
+    BAB
+
+    BBA
+
+    BBB
+}
+
+balanced.relation {
+    {tickets:population}
+
+    AABB
+
+    BBAA
+
+    AAABBB
+
+    BBBAAA
+}
+
+repeated.relation {
+    {tickets:population}
+
+    AA
+
+    BB
+}
+
+distinct.relation {
+    {tickets:population}
+
+    A
+
+    B
+
+    AB
+
+    BA
+}

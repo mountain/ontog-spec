@@ -1,0 +1,8 @@
+{
+  "entries": 9,
+  "profile_sha256": "c3f6cc0792828aa226a77e32c3e3d94d95fda69b7325618222152788becec0bc",
+  "database_sha256": "2907e1e702e92d328e1e15dfbe88c1eeaad36f6db010c09074964d091a551f31",
+  "plan_sha256": "478c1acc0efb2034f497a1183f73ecb401eb6560cab192b56e3c7b7a8b80e291",
+  "binary_sha256": "9e69507d816525acc15ee7b84358958a06aff0ecfe881aed6425cce13583040d",
+  "rustc": "rustc 1.89.0 (29483883e 2025-08-04)"
+}

@@ -1,0 +1,322 @@
+{
+  "method": "One first-process observation followed by alternating, repeated fresh processes with warm file cache. No OS cache eviction. Inputs already resident. Median times and maximum wait4 peak KiB exclude the first observation. Wall includes fork, exec, setup, verification and exit with captured output. M0.7 reports setup and verification separately. Independent counting, trace, replay and negative tests are untimed.",
+  "cpu": 1,
+  "python": "3.12.16",
+  "arch": "x86_64",
+  "database_bytes": 76063,
+  "database_sha256": "2907e1e702e92d328e1e15dfbe88c1eeaad36f6db010c09074964d091a551f31",
+  "proofscaffold_sha256": "65c0e68edf5d5c46043599c0794be44a48f7143dff9da82f05e4cabe6ede93e5",
+  "m07_binary_sha256": "72cbe59600ef0a734a38cf6d77f2462d49e31f989eb01651848f287d8ed11b73",
+  "m07_trace_and_replay_sha256": "bf714fa7f1adaaf9d2315e31fa77200c06528b5aac1eae5aceec0e792977111c",
+  "matched_theorems": [
+    "left-unit",
+    "reflect",
+    "generate",
+    "position-open",
+    "integrate",
+    "right-top",
+    "iterate",
+    "calling",
+    "crossing",
+    "take-blank",
+    "take-mark",
+    "guard-mark",
+    "guard-join",
+    "cases",
+    "part-1",
+    "o13",
+    "part-2",
+    "o14",
+    "part-3",
+    "o15",
+    "part-4",
+    "o16",
+    "part-5",
+    "o17",
+    "part-6",
+    "o18",
+    "part-7",
+    "o19",
+    "part-8",
+    "o20",
+    "part-9",
+    "part-10",
+    "part-11",
+    "o21",
+    "part-12",
+    "part-13",
+    "part-14",
+    "o22",
+    "part-15",
+    "part-16",
+    "part-17",
+    "o23",
+    "part-18",
+    "part-19",
+    "part-20",
+    "o24",
+    "part-21",
+    "o25",
+    "part-22",
+    "o26",
+    "o27",
+    "o28",
+    "o29",
+    "o30",
+    "o31",
+    "o32",
+    "o33",
+    "o34",
+    "o35",
+    "o36",
+    "o37",
+    "o38",
+    "o39",
+    "o40",
+    "part-23",
+    "o55",
+    "part-24",
+    "o56",
+    "part-25",
+    "part-26",
+    "part-27",
+    "o57",
+    "part-28",
+    "part-29",
+    "part-30",
+    "o58",
+    "o63",
+    "o64",
+    "o65",
+    "o66",
+    "o75",
+    "o76",
+    "o81",
+    "o82",
+    "o83",
+    "o84",
+    "o1",
+    "o2",
+    "o3",
+    "o4",
+    "o5",
+    "o6",
+    "o7",
+    "o8",
+    "o9",
+    "o10",
+    "o11",
+    "o12",
+    "o41",
+    "o42",
+    "o43",
+    "o44",
+    "o45",
+    "o46",
+    "o47",
+    "o48",
+    "o49",
+    "o50",
+    "o51",
+    "o52",
+    "o53",
+    "o54",
+    "o59",
+    "o60",
+    "o61",
+    "o62",
+    "o67",
+    "o68",
+    "o69",
+    "o70",
+    "o71",
+    "o72",
+    "o73",
+    "o74",
+    "o77",
+    "o78",
+    "o79",
+    "o80",
+    "o85",
+    "o86",
+    "o87",
+    "o88",
+    "o89",
+    "o90",
+    "o91",
+    "o92"
+  ],
+  "counters": {
+    "axioms": 60,
+    "checks": 1496,
+    "dependencies": 1026,
+    "events": 5848,
+    "most_events": [
+      "part-27",
+      236
+    ],
+    "most_nodes": [
+      "part-27",
+      158
+    ],
+    "nodes": 5165,
+    "proofs": 3658,
+    "reads": 0,
+    "retained_edges": 1026,
+    "retained_graphs": 0,
+    "saves": 0,
+    "steps": 10918,
+    "theorems": 136
+  },
+  "independent_counts": {
+    "axioms": 60,
+    "theorems": 136,
+    "steps": 10918,
+    "checks": 1496,
+    "dependencies": 1026,
+    "saves": 0,
+    "reads": 0
+  },
+  "negative_controls": {
+    "missing-reflect-step": {
+      "m07": "Error: Custom { kind: InvalidData, error: \"reflect: stack underflow\" }",
+      "proofscaffold": "MMError: stack underflow"
+    },
+    "changed-cases-target": {
+      "m07": "Error: Custom { kind: InvalidData, error: \"cases: claim-mismatch cases at token 2\" }",
+      "proofscaffold": "MMError: assertion proved doesn't match"
+    },
+    "spelling-false-equality": {
+      "m07": "Error: Custom { kind: InvalidData, error: \"o9: claim-mismatch o9 at token 0\" }",
+      "proofscaffold": "MMError: assertion proved doesn't match"
+    },
+    "mass-false-equality": {
+      "m07": "Error: Custom { kind: InvalidData, error: \"o48: claim-mismatch o48 at token 1\" }",
+      "proofscaffold": "MMError: assertion proved doesn't match"
+    },
+    "trace-false-equality": {
+      "m07": "Error: Custom { kind: InvalidData, error: \"o71: claim-mismatch o71 at token 1\" }",
+      "proofscaffold": "MMError: assertion proved doesn't match"
+    }
+  },
+  "benchmarks": {
+    "m07": {
+      "first_process": {
+        "wall_ns": 48670362,
+        "peak_kib": 4536,
+        "verify_ns": 16917377,
+        "setup_ns": 24712571
+      },
+      "median": {
+        "wall_ns": 29010322,
+        "verify_ns": 11671285,
+        "setup_ns": 16042980
+      },
+      "peak_kib": 4628,
+      "trials": [
+        {
+          "wall_ns": 28972483,
+          "peak_kib": 4500,
+          "verify_ns": 11902528,
+          "setup_ns": 14346600
+        },
+        {
+          "wall_ns": 34179045,
+          "peak_kib": 4628,
+          "verify_ns": 18704085,
+          "setup_ns": 12238018
+        },
+        {
+          "wall_ns": 28900401,
+          "peak_kib": 4552,
+          "verify_ns": 8579273,
+          "setup_ns": 16111465
+        },
+        {
+          "wall_ns": 27831212,
+          "peak_kib": 4520,
+          "verify_ns": 7930358,
+          "setup_ns": 17706815
+        },
+        {
+          "wall_ns": 29010322,
+          "peak_kib": 4492,
+          "verify_ns": 11671285,
+          "setup_ns": 14277824
+        },
+        {
+          "wall_ns": 34108188,
+          "peak_kib": 4524,
+          "verify_ns": 9665194,
+          "setup_ns": 16625120
+        },
+        {
+          "wall_ns": 27216906,
+          "peak_kib": 4628,
+          "verify_ns": 11947283,
+          "setup_ns": 12845547
+        },
+        {
+          "wall_ns": 37925055,
+          "peak_kib": 4512,
+          "verify_ns": 16467701,
+          "setup_ns": 16846007
+        },
+        {
+          "wall_ns": 30621201,
+          "peak_kib": 4512,
+          "verify_ns": 11060834,
+          "setup_ns": 16042980
+        }
+      ]
+    },
+    "proofscaffold": {
+      "first_process": {
+        "wall_ns": 181749812,
+        "peak_kib": 10492
+      },
+      "median": {
+        "wall_ns": 104318042
+      },
+      "peak_kib": 10496,
+      "trials": [
+        {
+          "wall_ns": 179491531,
+          "peak_kib": 10496
+        },
+        {
+          "wall_ns": 101594170,
+          "peak_kib": 10492
+        },
+        {
+          "wall_ns": 92390335,
+          "peak_kib": 10492
+        },
+        {
+          "wall_ns": 104318042,
+          "peak_kib": 10496
+        },
+        {
+          "wall_ns": 101082382,
+          "peak_kib": 10492
+        },
+        {
+          "wall_ns": 95878283,
+          "peak_kib": 10492
+        },
+        {
+          "wall_ns": 112954311,
+          "peak_kib": 10492
+        },
+        {
+          "wall_ns": 114391101,
+          "peak_kib": 10496
+        },
+        {
+          "wall_ns": 260342157,
+          "peak_kib": 10492
+        }
+      ]
+    }
+  }
+}

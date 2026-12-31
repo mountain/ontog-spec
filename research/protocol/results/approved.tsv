@@ -1,0 +1,9 @@
+weather-roundtrip	object	weather-csv	write read forget
+city-roundtrip	object	places-csv	write read forget
+brief-roundtrip	object	brief-zh	write read forget
+source-editor	wire	source	read restore
+weather-editor	wire	weather-csv	read restore
+normalize-weather	wire	weather-csv	read forget write
+as-set	tickets	A,B,AA,AB,BA,BB,AAA,AAB,ABA,ABB,BAA,BAB,BBA,BBB	contract
+balanced-draw	tickets	AABB,BBAA,AAABBB,BBBAAA	contract
+distinct-replay	tickets	A,B,AB,BA	contract

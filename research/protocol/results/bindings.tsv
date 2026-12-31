@@ -1,0 +1,15 @@
+entry	function	protocol	domain	ops	obligations	failed
+weather-roundtrip	round-trip	codec	weather	write read forget	1	0
+city-roundtrip	round-trip	codec	cities	write read forget	1	0
+brief-roundtrip	round-trip	codec	briefing	write read forget	1	0
+source-editor	reproduce	editor	source	read restore	1	0
+weather-editor	reproduce	editor	weather-text	read restore	1	0
+normalize-weather	canonicalize	normalizer	weather-text	read forget write	3	0
+normalize-as-editor	canonicalize	editor	weather-text	read forget write	1	1
+reproduce-as-normalizer	reproduce	normalizer	weather-text	read restore	3	1
+as-set	calling	set	all-bags	contract	14	0
+as-draw	calling	draw	all-bags	contract	28	6
+balanced-draw	calling	draw	balanced	contract	8	0
+balanced-replay	calling	replay	balanced	contract	12	4
+repeated-replay	calling	replay	singleton	contract	6	2
+distinct-replay	calling	replay	distinct	contract	12	0

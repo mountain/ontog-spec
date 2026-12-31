@@ -1,0 +1,81 @@
+# The names of an individual, a concept and a vocabulary can coexist.
+# This profile reads concept and city as facts. No subclass inference.
+parts.schemeta {
+    {relation:whole}｜{relation:part}
+
+    ontog
+    facts
+
+    schemeta
+    facts
+
+    relation
+    facts
+
+    city
+    facts
+
+    concept
+    facts
+
+    vocabulary
+    alternatives
+
+    article
+    sequence
+}
+
+hangzhou.city {
+    {city:id}｜{name:zh}｜{name:en}
+
+    zhejiang-hangzhou
+    杭州
+    Hangzhou
+}
+
+city.concept {
+    {name:zh}｜{name:en}
+
+    城市
+    City
+}
+
+# Three chances, two identities.
+city.vocabulary {
+    {word:zh}｜{word:en}
+
+    杭州
+    Hangzhou
+
+    杭州
+    Hangzhou
+
+    宁波
+    Ningbo
+}
+
+# A finite extension, with one occurrence for each ID in this fixture.
+cities.relation {
+    {city:member}
+
+    zhejiang-hangzhou
+
+    zhejiang-ningbo
+}
+
+province-city.relation {
+    {province:p}｜{city:c}
+
+    zhejiang
+    zhejiang-hangzhou
+
+    zhejiang
+    zhejiang-ningbo
+}
+
+arrival.article {
+    {template:zh}｜{template:en}
+
+    抵达{city.vocabulary:destination}。
+    Arriving in {city.vocabulary:destination}.
+}

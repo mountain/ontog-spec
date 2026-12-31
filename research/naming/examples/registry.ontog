@@ -1,0 +1,18 @@
+# Experimental C5-style seed. A single row reproduces its own header.
+# The usage index below is separate from this source-to-pattern seed.
+schemata.schema {
+    {file:source}｜{text:pattern}
+
+    schemata.schema
+    {file:source}｜{text:pattern}
+}
+
+schemata.relation {
+    {operation:use}｜{relation:schema}
+
+    read
+    source.schema
+
+    render
+    presentation.schema
+}

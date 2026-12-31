@@ -1,0 +1,13 @@
+Slot | explicit kind in arrival.article keeps bilingual mass 2/3; ambiguous short slot rejected
+Identity | city.concept + city.vocabulary: ambiguous city; both explicit names work
+Multiplicity | vocabulary: 2 paths, mass 2/3 before and after pluralization; facts: 3 occurrences, 2 IDs
+Set | no implicit .set reading in the facts/vocabulary profile
+Projection | L1: 9 city IDs, 9 English occurrences, 8 distinct spellings, 2 IDs for Suzhou
+Cascade | 256 seeds equal text, choice trees and next RNG state; paired reverse 1/4, 1/4, 1/2; inconsistent pair 0
+Sharing | two aliases, one role: mixed provinces mass 0; two roles: 1/4
+Weather | 512 paired runs, one shared invocation, no law for headline, one for bilingual span; identical projections, traces and RNG state
+Mass | Hangzhou showers: 2 x (1/2 x 1/3) = 1/3; conditioned on Hangzhou: 2 x (1/1 x 1/3) = 2/3
+Call role | w and other: 2 separate invocations
+Key role | c to city without by-city: rejected (unknown role c); synchronized local choices: 512 paired runs identical
+S0 | relation references 6 -> 8; two added targets: source.schema, presentation.schema; profile reload identical; changed schema role rejected
+Self-description | seed reproduces header; schemata is ambiguous across kinds, both explicit names resolve

@@ -1,0 +1,32 @@
+{
+  "after": {
+    "geo/cn": "sha256:8d5e5fde34ba5f42e4a402d7434332c0c99b7ba22eb25f24c58f0498c50839a5",
+    "geometry": "sha256:cb5c3fcc6468bb39bfbece3bb8ee11f40f207a753e4568b362aa1f87cd7410e5",
+    "math": "sha256:cc7bafe213f7f44e439ec2a5773863f0d898754318836714023c9e23182aa7a5",
+    "proof": "sha256:dbca5622f464f39af9ec81bfa00d6e3405629dcb8fa2e6f34832d7f330e6c453",
+    "weather": "sha256:211e05c4d515899ceecd4acec545f560738c164183c265fdf79f5395fdf6e1ec"
+  },
+  "alias_and_literal_preserved": true,
+  "baseline_files_including_lock": 7,
+  "before": {
+    "geo/cn": "sha256:8d5e5fde34ba5f42e4a402d7434332c0c99b7ba22eb25f24c58f0498c50839a5",
+    "geometry": "sha256:0fab01ad5514e3db8bca201a8868c0d4e6b37b72863703e797264f84962ecbc1",
+    "math": "sha256:cc7bafe213f7f44e439ec2a5773863f0d898754318836714023c9e23182aa7a5",
+    "proof": "sha256:b905678d32ecf0ec22cc28bb8779337ab4a9fb574f53a8797ca63ea42262e547",
+    "weather": "sha256:a580bb9b36825b9fbae50fd0e8b8d877f6c04d113353f2d2071e12c546de3fe1"
+  },
+  "changed_pins": [
+    "geometry",
+    "proof",
+    "weather"
+  ],
+  "cross_directory_collision_rejected": true,
+  "equal_success_stdout": 24,
+  "legacy_or_mixed_rejections": 6,
+  "original_cases": 48,
+  "profile_files": 6,
+  "same_rejection_category": 24,
+  "seed": "schemata.schema",
+  "staged_cases": 48,
+  "stale_pins_rejected": true
+}

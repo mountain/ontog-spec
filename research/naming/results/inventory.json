@@ -1,0 +1,283 @@
+{
+  "engine.manifests": {
+    "files": 56,
+    "occurrences": {
+      "dotted_suffix.schemeta": 70
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {
+      "imports.schemeta": 33,
+      "libraries.schemeta": 6,
+      "mounts.schemeta": 17
+    },
+    "with_legacy_tokens_excluding_comments_and_compounds": 14
+  },
+  "engine.modules.catalog/demos": {
+    "files": 19,
+    "occurrences": {
+      "definitions": 209
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {},
+    "with_legacy_tokens_excluding_comments_and_compounds": 0
+  },
+  "engine.modules.catalog/history": {
+    "files": 7,
+    "occurrences": {
+      "declared_kind.schemeta": 1,
+      "definitions": 70
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {},
+    "with_legacy_tokens_excluding_comments_and_compounds": 1
+  },
+  "engine.modules.catalog/index.ontog": {
+    "files": 1,
+    "occurrences": {
+      "compound.schemeta": 2,
+      "definitions": 1
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {},
+    "with_legacy_tokens_excluding_comments_and_compounds": 0
+  },
+  "engine.modules.catalog/sources": {
+    "files": 77,
+    "occurrences": {
+      "bare_field.schemeta": 9,
+      "comments.schema": 4,
+      "declared_instance.schemeta": 2,
+      "declared_kind.schemeta": 92,
+      "definitions": 847,
+      "dotted_instance.schemeta": 2,
+      "dotted_suffix.schemeta": 2,
+      "header_type.schema": 1,
+      "header_type.schemeta": 23
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {},
+    "with_legacy_tokens_excluding_comments_and_compounds": 38
+  },
+  "engine.modules.research": {
+    "files": 33,
+    "occurrences": {
+      "bare_field.schemeta": 1,
+      "comments.schemeta": 1,
+      "declared_kind.schemeta": 27,
+      "definitions": 109,
+      "dotted_suffix.schemeta": 1
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {},
+    "with_legacy_tokens_excluding_comments_and_compounds": 17
+  },
+  "engine.modules.total": {
+    "files": 137,
+    "occurrences": {
+      "bare_field.schemeta": 10,
+      "comments.schema": 4,
+      "comments.schemeta": 1,
+      "compound.schemeta": 2,
+      "declared_instance.schemeta": 2,
+      "declared_kind.schemeta": 120,
+      "definitions": 1236,
+      "dotted_instance.schemeta": 2,
+      "dotted_suffix.schemeta": 3,
+      "header_type.schema": 1,
+      "header_type.schemeta": 23
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {},
+    "with_legacy_tokens_excluding_comments_and_compounds": 56
+  },
+  "engine.profile": {
+    "files": 6,
+    "occurrences": {
+      "bare_field.schemeta": 1,
+      "dotted_instance.schemeta": 1,
+      "dotted_suffix.schemeta": 1
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {
+      "choices.schemeta": 1,
+      "links.schemeta": 1,
+      "parts.schemeta": 1,
+      "predicates.schemeta": 1,
+      "schemeta.schemeta": 1,
+      "slots.schemeta": 1
+    },
+    "with_legacy_tokens_excluding_comments_and_compounds": 2
+  },
+  "engine.rust_review_lines": {
+    "catalog/demos/bridge.rs": [
+      185
+    ],
+    "catalog/history/number-host/src/export.rs": [
+      73,
+      112
+    ],
+    "catalog/layout.rs": [
+      11,
+      15
+    ],
+    "research/ontog-kind/src/flow/check.rs": [
+      82
+    ],
+    "research/ontog-kind/src/flow/contract.rs": [
+      66
+    ],
+    "research/ontog-kind/src/flow/machine.rs": [
+      74,
+      75,
+      76,
+      128
+    ],
+    "research/ontog-kind/src/flow/plan.rs": [
+      134,
+      192,
+      316
+    ],
+    "research/ontog-kind/src/flow/prove.rs": [
+      44,
+      322,
+      329
+    ],
+    "research/ontog-kind/src/lib.rs": [
+      232
+    ],
+    "research/ontog-kind/src/module.rs": [
+      75,
+      147,
+      149,
+      151,
+      169,
+      170
+    ],
+    "wd1/src/bootstrap.rs": [
+      10,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      85
+    ],
+    "wd1/src/catalog.rs": [
+      67,
+      104,
+      252,
+      256
+    ],
+    "wd1/src/library.rs": [
+      29,
+      43
+    ],
+    "wd1/src/mount.rs": [
+      10,
+      11,
+      12,
+      112,
+      124,
+      177,
+      219
+    ],
+    "wd1/src/reading.rs": [
+      65,
+      66,
+      67,
+      68
+    ],
+    "wd1/src/structure.rs": [
+      31,
+      34
+    ]
+  },
+  "spec.case_ids_with_legacy_text": [
+    "N20-alias-operation",
+    "N21-relocate",
+    "N25-missing-target",
+    "N26-duplicate-import",
+    "N28-parent",
+    "N29-overlap",
+    "N31-reexport",
+    "N32-cyclic-parts",
+    "N34-unknown-parent",
+    "N35-inline-link",
+    "L02-relocated",
+    "L03-altered-import",
+    "L05-duplicate",
+    "L06-incomplete",
+    "L07-unknown"
+  ],
+  "spec.corpus": {
+    "files": 24,
+    "occurrences": {
+      "bare_field.schemeta": 1
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {
+      "anhui-city.vocabulary": 1,
+      "anhui-suzhou-district.vocabulary": 1,
+      "chords.construction": 1,
+      "chords.law": 2,
+      "cities.relation": 1,
+      "double.article": 1,
+      "hash.relation": 1,
+      "imports.schemeta": 3,
+      "jiangsu-city.vocabulary": 2,
+      "jiangsu-suzhou-district.vocabulary": 1,
+      "known.relation": 1,
+      "mounts.schemeta": 1,
+      "parts.schemeta": 1,
+      "place.article": 1,
+      "predicates.schemeta": 1,
+      "product.predicate": 1,
+      "province.vocabulary": 1,
+      "sum.predicate": 1,
+      "today.article": 1,
+      "weighted.vocabulary": 1
+    },
+    "with_legacy_tokens_excluding_comments_and_compounds": 1
+  },
+  "spec.locks": {
+    "files": 1,
+    "occurrences": {},
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {
+      "libraries.schemeta": 1
+    },
+    "with_legacy_tokens_excluding_comments_and_compounds": 0
+  },
+  "spec.profile": {
+    "files": 6,
+    "occurrences": {
+      "bare_field.schemeta": 1,
+      "dotted_instance.schemeta": 1,
+      "dotted_suffix.schemeta": 1
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {
+      "choices.schemeta": 1,
+      "links.schemeta": 1,
+      "parts.schemeta": 1,
+      "predicates.schemeta": 1,
+      "schemeta.schemeta": 1,
+      "slots.schemeta": 1
+    },
+    "with_legacy_tokens_excluding_comments_and_compounds": 2
+  },
+  "spec.s0": {
+    "files": 1,
+    "occurrences": {
+      "declared_instance.schemata": 1,
+      "declared_kind.schema": 2,
+      "definitions": 7,
+      "dotted_suffix.schema": 2,
+      "header_role.schema": 1
+    },
+    "same_module_or_sibling_collisions": [],
+    "standalone_names": {},
+    "with_legacy_tokens_excluding_comments_and_compounds": 0
+  }
+}

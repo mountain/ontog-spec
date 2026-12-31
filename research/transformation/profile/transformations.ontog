@@ -1,0 +1,288 @@
+# O3. Choose a law and the meaning of "same" independently.
+transformation.schema {
+    {relation:composition}｜{relation:decisions}｜{relation:identity}｜{relation:protocols}｜{relation:scopes}｜{relation:menu}｜{relation:capitals}
+
+    composition.relation
+    decisions.relation
+    identity.relation
+    protocols.relation
+    scopes.relation
+    available.relation
+    capitals.relation
+}
+
+# Applies to the previous and next transformation, if both exist.
+composition.relation {
+    {protocol:name}｜{relation:between}
+
+    reuse
+    same-transformation
+
+    change
+    different-transformation
+
+    free
+    any-transformation
+}
+
+decisions.relation {
+    {relation:name}｜{decision:equal}｜{decision:distinct}
+
+    same-transformation
+    allow
+    reject
+
+    different-transformation
+    reject
+    allow
+
+    any-transformation
+    allow
+    allow
+}
+
+identity.relation {
+    {identity:name}｜{basis:over}｜{observation:compare}
+
+    name
+    declaration
+    name
+
+    effect
+    reachable
+    state
+
+    observation
+    initial
+    reading
+
+    context
+    free
+    substitution
+}
+
+protocols.relation {
+    {protocol:name}｜{protocol:law}｜{identity:by}
+
+    free
+    free
+    name
+
+    reuse-name
+    reuse
+    name
+
+    change-name
+    change
+    name
+
+    reuse-effect
+    reuse
+    effect
+
+    change-effect
+    change
+    effect
+
+    reuse-observation
+    reuse
+    observation
+
+    change-observation
+    change
+    observation
+
+    # These two protocols consume the substitution relation proved for free.
+    reuse-context
+    reuse
+    context
+
+    change-context
+    change
+    context
+}
+
+# Each scope starts at the designated inputs of its kind.
+scopes.relation {
+    {scope:name}｜{kind:input}｜{feature:observe}
+
+    city-names
+    city
+    english
+
+    city-service
+    city
+    english
+
+    positive
+    divisor
+    value
+
+    signed
+    divisor
+    value
+
+    indications
+    form
+    b
+
+    valuations
+    form
+    b
+}
+
+# City entries. Fields in the header identify the destination.
+# Each template reads the source before any field changes.
+preserve-order.transformation {
+    {city:english}｜{city:front}
+
+    {english}
+    {front}
+}
+
+reverse-ties.transformation {
+    {city:english}｜{city:front}
+
+    {english}
+    {back}
+}
+
+# A declared composition is one call for the surrounding protocol.
+reverse-twice.transformation {
+    {transformation:step}
+
+    reverse-ties
+
+    reverse-ties
+}
+
+capital.transformation {
+    {city:english}
+
+    {capital}
+}
+
+capitals.relation {
+    {province:province}｜{city:capital}
+
+    zhejiang
+    Hangzhou
+
+    jiangsu
+    Nanjing
+
+    anhui
+    Hefei
+}
+
+# Signed representations of the positive divisors of 360.
+keep-sign.transformation {
+    {divisor:magnitude}｜{divisor:sign}
+
+    {magnitude}
+    {sign}
+}
+
+magnitude.transformation {
+    {divisor:magnitude}｜{divisor:sign}
+
+    {magnitude}
+    positive
+}
+
+negate.transformation {
+    {divisor:magnitude}｜{divisor:sign}
+
+    {magnitude}
+    {opposite}
+}
+
+# F0 formulas. Each row computes the new b and c simultaneously.
+read-b.transformation {
+    {form:b}｜{form:c}
+
+    b
+    c
+}
+
+repeat-b.transformation {
+    {form:b}｜{form:c}
+
+    bb
+    c
+}
+
+opposite-c.transformation {
+    {form:b}｜{form:c}
+
+    (c)
+    c
+}
+
+copy-b-to-c.transformation {
+    {form:b}｜{form:c}
+
+    b
+    b
+}
+
+available.relation {
+    {scope:within}｜{transformation:member}
+
+    city-names
+    preserve-order
+
+    city-names
+    reverse-ties
+
+    city-names
+    reverse-twice
+
+    city-service
+    preserve-order
+
+    city-service
+    reverse-ties
+
+    city-service
+    reverse-twice
+
+    city-service
+    capital
+
+    positive
+    keep-sign
+
+    positive
+    magnitude
+
+    signed
+    keep-sign
+
+    signed
+    magnitude
+
+    signed
+    negate
+
+    indications
+    read-b
+
+    indications
+    repeat-b
+
+    indications
+    opposite-c
+
+    valuations
+    read-b
+
+    valuations
+    repeat-b
+
+    valuations
+    opposite-c
+
+    valuations
+    copy-b-to-c
+}

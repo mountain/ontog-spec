@@ -1,0 +1,1578 @@
+successors.relation {
+    {scope:within}｜{protocol:under}｜{transformation:previous}｜{transformation:next}
+
+    city-names
+    free
+    preserve-order
+    preserve-order
+
+    city-names
+    free
+    preserve-order
+    reverse-ties
+
+    city-names
+    free
+    preserve-order
+    reverse-twice
+
+    city-names
+    free
+    reverse-ties
+    preserve-order
+
+    city-names
+    free
+    reverse-ties
+    reverse-ties
+
+    city-names
+    free
+    reverse-ties
+    reverse-twice
+
+    city-names
+    free
+    reverse-twice
+    preserve-order
+
+    city-names
+    free
+    reverse-twice
+    reverse-ties
+
+    city-names
+    free
+    reverse-twice
+    reverse-twice
+
+    city-names
+    reuse-name
+    preserve-order
+    preserve-order
+
+    city-names
+    reuse-name
+    reverse-ties
+    reverse-ties
+
+    city-names
+    reuse-name
+    reverse-twice
+    reverse-twice
+
+    city-names
+    change-name
+    preserve-order
+    reverse-ties
+
+    city-names
+    change-name
+    preserve-order
+    reverse-twice
+
+    city-names
+    change-name
+    reverse-ties
+    preserve-order
+
+    city-names
+    change-name
+    reverse-ties
+    reverse-twice
+
+    city-names
+    change-name
+    reverse-twice
+    preserve-order
+
+    city-names
+    change-name
+    reverse-twice
+    reverse-ties
+
+    city-names
+    reuse-effect
+    preserve-order
+    preserve-order
+
+    city-names
+    reuse-effect
+    preserve-order
+    reverse-twice
+
+    city-names
+    reuse-effect
+    reverse-ties
+    reverse-ties
+
+    city-names
+    reuse-effect
+    reverse-twice
+    preserve-order
+
+    city-names
+    reuse-effect
+    reverse-twice
+    reverse-twice
+
+    city-names
+    change-effect
+    preserve-order
+    reverse-ties
+
+    city-names
+    change-effect
+    reverse-ties
+    preserve-order
+
+    city-names
+    change-effect
+    reverse-ties
+    reverse-twice
+
+    city-names
+    change-effect
+    reverse-twice
+    reverse-ties
+
+    city-names
+    reuse-observation
+    preserve-order
+    preserve-order
+
+    city-names
+    reuse-observation
+    preserve-order
+    reverse-ties
+
+    city-names
+    reuse-observation
+    preserve-order
+    reverse-twice
+
+    city-names
+    reuse-observation
+    reverse-ties
+    preserve-order
+
+    city-names
+    reuse-observation
+    reverse-ties
+    reverse-ties
+
+    city-names
+    reuse-observation
+    reverse-ties
+    reverse-twice
+
+    city-names
+    reuse-observation
+    reverse-twice
+    preserve-order
+
+    city-names
+    reuse-observation
+    reverse-twice
+    reverse-ties
+
+    city-names
+    reuse-observation
+    reverse-twice
+    reverse-twice
+
+    city-names
+    reuse-context
+    preserve-order
+    preserve-order
+
+    city-names
+    reuse-context
+    preserve-order
+    reverse-ties
+
+    city-names
+    reuse-context
+    preserve-order
+    reverse-twice
+
+    city-names
+    reuse-context
+    reverse-ties
+    preserve-order
+
+    city-names
+    reuse-context
+    reverse-ties
+    reverse-ties
+
+    city-names
+    reuse-context
+    reverse-ties
+    reverse-twice
+
+    city-names
+    reuse-context
+    reverse-twice
+    preserve-order
+
+    city-names
+    reuse-context
+    reverse-twice
+    reverse-ties
+
+    city-names
+    reuse-context
+    reverse-twice
+    reverse-twice
+
+    city-service
+    free
+    preserve-order
+    preserve-order
+
+    city-service
+    free
+    preserve-order
+    reverse-ties
+
+    city-service
+    free
+    preserve-order
+    reverse-twice
+
+    city-service
+    free
+    preserve-order
+    capital
+
+    city-service
+    free
+    reverse-ties
+    preserve-order
+
+    city-service
+    free
+    reverse-ties
+    reverse-ties
+
+    city-service
+    free
+    reverse-ties
+    reverse-twice
+
+    city-service
+    free
+    reverse-ties
+    capital
+
+    city-service
+    free
+    reverse-twice
+    preserve-order
+
+    city-service
+    free
+    reverse-twice
+    reverse-ties
+
+    city-service
+    free
+    reverse-twice
+    reverse-twice
+
+    city-service
+    free
+    reverse-twice
+    capital
+
+    city-service
+    free
+    capital
+    preserve-order
+
+    city-service
+    free
+    capital
+    reverse-ties
+
+    city-service
+    free
+    capital
+    reverse-twice
+
+    city-service
+    free
+    capital
+    capital
+
+    city-service
+    reuse-name
+    preserve-order
+    preserve-order
+
+    city-service
+    reuse-name
+    reverse-ties
+    reverse-ties
+
+    city-service
+    reuse-name
+    reverse-twice
+    reverse-twice
+
+    city-service
+    reuse-name
+    capital
+    capital
+
+    city-service
+    change-name
+    preserve-order
+    reverse-ties
+
+    city-service
+    change-name
+    preserve-order
+    reverse-twice
+
+    city-service
+    change-name
+    preserve-order
+    capital
+
+    city-service
+    change-name
+    reverse-ties
+    preserve-order
+
+    city-service
+    change-name
+    reverse-ties
+    reverse-twice
+
+    city-service
+    change-name
+    reverse-ties
+    capital
+
+    city-service
+    change-name
+    reverse-twice
+    preserve-order
+
+    city-service
+    change-name
+    reverse-twice
+    reverse-ties
+
+    city-service
+    change-name
+    reverse-twice
+    capital
+
+    city-service
+    change-name
+    capital
+    preserve-order
+
+    city-service
+    change-name
+    capital
+    reverse-ties
+
+    city-service
+    change-name
+    capital
+    reverse-twice
+
+    city-service
+    reuse-effect
+    preserve-order
+    preserve-order
+
+    city-service
+    reuse-effect
+    preserve-order
+    reverse-twice
+
+    city-service
+    reuse-effect
+    reverse-ties
+    reverse-ties
+
+    city-service
+    reuse-effect
+    reverse-twice
+    preserve-order
+
+    city-service
+    reuse-effect
+    reverse-twice
+    reverse-twice
+
+    city-service
+    reuse-effect
+    capital
+    capital
+
+    city-service
+    change-effect
+    preserve-order
+    reverse-ties
+
+    city-service
+    change-effect
+    preserve-order
+    capital
+
+    city-service
+    change-effect
+    reverse-ties
+    preserve-order
+
+    city-service
+    change-effect
+    reverse-ties
+    reverse-twice
+
+    city-service
+    change-effect
+    reverse-ties
+    capital
+
+    city-service
+    change-effect
+    reverse-twice
+    reverse-ties
+
+    city-service
+    change-effect
+    reverse-twice
+    capital
+
+    city-service
+    change-effect
+    capital
+    preserve-order
+
+    city-service
+    change-effect
+    capital
+    reverse-ties
+
+    city-service
+    change-effect
+    capital
+    reverse-twice
+
+    city-service
+    reuse-observation
+    preserve-order
+    preserve-order
+
+    city-service
+    reuse-observation
+    preserve-order
+    reverse-ties
+
+    city-service
+    reuse-observation
+    preserve-order
+    reverse-twice
+
+    city-service
+    reuse-observation
+    reverse-ties
+    preserve-order
+
+    city-service
+    reuse-observation
+    reverse-ties
+    reverse-ties
+
+    city-service
+    reuse-observation
+    reverse-ties
+    reverse-twice
+
+    city-service
+    reuse-observation
+    reverse-twice
+    preserve-order
+
+    city-service
+    reuse-observation
+    reverse-twice
+    reverse-ties
+
+    city-service
+    reuse-observation
+    reverse-twice
+    reverse-twice
+
+    city-service
+    reuse-observation
+    capital
+    capital
+
+    city-service
+    change-observation
+    preserve-order
+    capital
+
+    city-service
+    change-observation
+    reverse-ties
+    capital
+
+    city-service
+    change-observation
+    reverse-twice
+    capital
+
+    city-service
+    change-observation
+    capital
+    preserve-order
+
+    city-service
+    change-observation
+    capital
+    reverse-ties
+
+    city-service
+    change-observation
+    capital
+    reverse-twice
+
+    city-service
+    reuse-context
+    preserve-order
+    preserve-order
+
+    city-service
+    reuse-context
+    preserve-order
+    reverse-twice
+
+    city-service
+    reuse-context
+    reverse-ties
+    reverse-ties
+
+    city-service
+    reuse-context
+    reverse-twice
+    preserve-order
+
+    city-service
+    reuse-context
+    reverse-twice
+    reverse-twice
+
+    city-service
+    reuse-context
+    capital
+    capital
+
+    city-service
+    change-context
+    preserve-order
+    reverse-ties
+
+    city-service
+    change-context
+    preserve-order
+    capital
+
+    city-service
+    change-context
+    reverse-ties
+    preserve-order
+
+    city-service
+    change-context
+    reverse-ties
+    reverse-twice
+
+    city-service
+    change-context
+    reverse-ties
+    capital
+
+    city-service
+    change-context
+    reverse-twice
+    reverse-ties
+
+    city-service
+    change-context
+    reverse-twice
+    capital
+
+    city-service
+    change-context
+    capital
+    preserve-order
+
+    city-service
+    change-context
+    capital
+    reverse-ties
+
+    city-service
+    change-context
+    capital
+    reverse-twice
+
+    positive
+    free
+    keep-sign
+    keep-sign
+
+    positive
+    free
+    keep-sign
+    magnitude
+
+    positive
+    free
+    magnitude
+    keep-sign
+
+    positive
+    free
+    magnitude
+    magnitude
+
+    positive
+    reuse-name
+    keep-sign
+    keep-sign
+
+    positive
+    reuse-name
+    magnitude
+    magnitude
+
+    positive
+    change-name
+    keep-sign
+    magnitude
+
+    positive
+    change-name
+    magnitude
+    keep-sign
+
+    positive
+    reuse-effect
+    keep-sign
+    keep-sign
+
+    positive
+    reuse-effect
+    keep-sign
+    magnitude
+
+    positive
+    reuse-effect
+    magnitude
+    keep-sign
+
+    positive
+    reuse-effect
+    magnitude
+    magnitude
+
+    positive
+    reuse-observation
+    keep-sign
+    keep-sign
+
+    positive
+    reuse-observation
+    keep-sign
+    magnitude
+
+    positive
+    reuse-observation
+    magnitude
+    keep-sign
+
+    positive
+    reuse-observation
+    magnitude
+    magnitude
+
+    positive
+    reuse-context
+    keep-sign
+    keep-sign
+
+    positive
+    reuse-context
+    keep-sign
+    magnitude
+
+    positive
+    reuse-context
+    magnitude
+    keep-sign
+
+    positive
+    reuse-context
+    magnitude
+    magnitude
+
+    signed
+    free
+    keep-sign
+    keep-sign
+
+    signed
+    free
+    keep-sign
+    magnitude
+
+    signed
+    free
+    keep-sign
+    negate
+
+    signed
+    free
+    magnitude
+    keep-sign
+
+    signed
+    free
+    magnitude
+    magnitude
+
+    signed
+    free
+    magnitude
+    negate
+
+    signed
+    free
+    negate
+    keep-sign
+
+    signed
+    free
+    negate
+    magnitude
+
+    signed
+    free
+    negate
+    negate
+
+    signed
+    reuse-name
+    keep-sign
+    keep-sign
+
+    signed
+    reuse-name
+    magnitude
+    magnitude
+
+    signed
+    reuse-name
+    negate
+    negate
+
+    signed
+    change-name
+    keep-sign
+    magnitude
+
+    signed
+    change-name
+    keep-sign
+    negate
+
+    signed
+    change-name
+    magnitude
+    keep-sign
+
+    signed
+    change-name
+    magnitude
+    negate
+
+    signed
+    change-name
+    negate
+    keep-sign
+
+    signed
+    change-name
+    negate
+    magnitude
+
+    signed
+    reuse-effect
+    keep-sign
+    keep-sign
+
+    signed
+    reuse-effect
+    magnitude
+    magnitude
+
+    signed
+    reuse-effect
+    negate
+    negate
+
+    signed
+    change-effect
+    keep-sign
+    magnitude
+
+    signed
+    change-effect
+    keep-sign
+    negate
+
+    signed
+    change-effect
+    magnitude
+    keep-sign
+
+    signed
+    change-effect
+    magnitude
+    negate
+
+    signed
+    change-effect
+    negate
+    keep-sign
+
+    signed
+    change-effect
+    negate
+    magnitude
+
+    signed
+    reuse-observation
+    keep-sign
+    keep-sign
+
+    signed
+    reuse-observation
+    keep-sign
+    magnitude
+
+    signed
+    reuse-observation
+    magnitude
+    keep-sign
+
+    signed
+    reuse-observation
+    magnitude
+    magnitude
+
+    signed
+    reuse-observation
+    negate
+    negate
+
+    signed
+    change-observation
+    keep-sign
+    negate
+
+    signed
+    change-observation
+    magnitude
+    negate
+
+    signed
+    change-observation
+    negate
+    keep-sign
+
+    signed
+    change-observation
+    negate
+    magnitude
+
+    signed
+    reuse-context
+    keep-sign
+    keep-sign
+
+    signed
+    reuse-context
+    magnitude
+    magnitude
+
+    signed
+    reuse-context
+    negate
+    negate
+
+    signed
+    change-context
+    keep-sign
+    magnitude
+
+    signed
+    change-context
+    keep-sign
+    negate
+
+    signed
+    change-context
+    magnitude
+    keep-sign
+
+    signed
+    change-context
+    magnitude
+    negate
+
+    signed
+    change-context
+    negate
+    keep-sign
+
+    signed
+    change-context
+    negate
+    magnitude
+
+    indications
+    free
+    read-b
+    read-b
+
+    indications
+    free
+    read-b
+    repeat-b
+
+    indications
+    free
+    read-b
+    opposite-c
+
+    indications
+    free
+    repeat-b
+    read-b
+
+    indications
+    free
+    repeat-b
+    repeat-b
+
+    indications
+    free
+    repeat-b
+    opposite-c
+
+    indications
+    free
+    opposite-c
+    read-b
+
+    indications
+    free
+    opposite-c
+    repeat-b
+
+    indications
+    free
+    opposite-c
+    opposite-c
+
+    indications
+    reuse-name
+    read-b
+    read-b
+
+    indications
+    reuse-name
+    repeat-b
+    repeat-b
+
+    indications
+    reuse-name
+    opposite-c
+    opposite-c
+
+    indications
+    change-name
+    read-b
+    repeat-b
+
+    indications
+    change-name
+    read-b
+    opposite-c
+
+    indications
+    change-name
+    repeat-b
+    read-b
+
+    indications
+    change-name
+    repeat-b
+    opposite-c
+
+    indications
+    change-name
+    opposite-c
+    read-b
+
+    indications
+    change-name
+    opposite-c
+    repeat-b
+
+    indications
+    reuse-effect
+    read-b
+    read-b
+
+    indications
+    reuse-effect
+    read-b
+    repeat-b
+
+    indications
+    reuse-effect
+    read-b
+    opposite-c
+
+    indications
+    reuse-effect
+    repeat-b
+    read-b
+
+    indications
+    reuse-effect
+    repeat-b
+    repeat-b
+
+    indications
+    reuse-effect
+    repeat-b
+    opposite-c
+
+    indications
+    reuse-effect
+    opposite-c
+    read-b
+
+    indications
+    reuse-effect
+    opposite-c
+    repeat-b
+
+    indications
+    reuse-effect
+    opposite-c
+    opposite-c
+
+    indications
+    reuse-observation
+    read-b
+    read-b
+
+    indications
+    reuse-observation
+    read-b
+    repeat-b
+
+    indications
+    reuse-observation
+    read-b
+    opposite-c
+
+    indications
+    reuse-observation
+    repeat-b
+    read-b
+
+    indications
+    reuse-observation
+    repeat-b
+    repeat-b
+
+    indications
+    reuse-observation
+    repeat-b
+    opposite-c
+
+    indications
+    reuse-observation
+    opposite-c
+    read-b
+
+    indications
+    reuse-observation
+    opposite-c
+    repeat-b
+
+    indications
+    reuse-observation
+    opposite-c
+    opposite-c
+
+    indications
+    reuse-context
+    read-b
+    read-b
+
+    indications
+    reuse-context
+    read-b
+    repeat-b
+
+    indications
+    reuse-context
+    read-b
+    opposite-c
+
+    indications
+    reuse-context
+    repeat-b
+    read-b
+
+    indications
+    reuse-context
+    repeat-b
+    repeat-b
+
+    indications
+    reuse-context
+    repeat-b
+    opposite-c
+
+    indications
+    reuse-context
+    opposite-c
+    read-b
+
+    indications
+    reuse-context
+    opposite-c
+    repeat-b
+
+    indications
+    reuse-context
+    opposite-c
+    opposite-c
+
+    valuations
+    free
+    read-b
+    read-b
+
+    valuations
+    free
+    read-b
+    repeat-b
+
+    valuations
+    free
+    read-b
+    opposite-c
+
+    valuations
+    free
+    read-b
+    copy-b-to-c
+
+    valuations
+    free
+    repeat-b
+    read-b
+
+    valuations
+    free
+    repeat-b
+    repeat-b
+
+    valuations
+    free
+    repeat-b
+    opposite-c
+
+    valuations
+    free
+    repeat-b
+    copy-b-to-c
+
+    valuations
+    free
+    opposite-c
+    read-b
+
+    valuations
+    free
+    opposite-c
+    repeat-b
+
+    valuations
+    free
+    opposite-c
+    opposite-c
+
+    valuations
+    free
+    opposite-c
+    copy-b-to-c
+
+    valuations
+    free
+    copy-b-to-c
+    read-b
+
+    valuations
+    free
+    copy-b-to-c
+    repeat-b
+
+    valuations
+    free
+    copy-b-to-c
+    opposite-c
+
+    valuations
+    free
+    copy-b-to-c
+    copy-b-to-c
+
+    valuations
+    reuse-name
+    read-b
+    read-b
+
+    valuations
+    reuse-name
+    repeat-b
+    repeat-b
+
+    valuations
+    reuse-name
+    opposite-c
+    opposite-c
+
+    valuations
+    reuse-name
+    copy-b-to-c
+    copy-b-to-c
+
+    valuations
+    change-name
+    read-b
+    repeat-b
+
+    valuations
+    change-name
+    read-b
+    opposite-c
+
+    valuations
+    change-name
+    read-b
+    copy-b-to-c
+
+    valuations
+    change-name
+    repeat-b
+    read-b
+
+    valuations
+    change-name
+    repeat-b
+    opposite-c
+
+    valuations
+    change-name
+    repeat-b
+    copy-b-to-c
+
+    valuations
+    change-name
+    opposite-c
+    read-b
+
+    valuations
+    change-name
+    opposite-c
+    repeat-b
+
+    valuations
+    change-name
+    opposite-c
+    copy-b-to-c
+
+    valuations
+    change-name
+    copy-b-to-c
+    read-b
+
+    valuations
+    change-name
+    copy-b-to-c
+    repeat-b
+
+    valuations
+    change-name
+    copy-b-to-c
+    opposite-c
+
+    valuations
+    reuse-effect
+    read-b
+    read-b
+
+    valuations
+    reuse-effect
+    read-b
+    repeat-b
+
+    valuations
+    reuse-effect
+    repeat-b
+    read-b
+
+    valuations
+    reuse-effect
+    repeat-b
+    repeat-b
+
+    valuations
+    reuse-effect
+    opposite-c
+    opposite-c
+
+    valuations
+    reuse-effect
+    copy-b-to-c
+    copy-b-to-c
+
+    valuations
+    change-effect
+    read-b
+    opposite-c
+
+    valuations
+    change-effect
+    read-b
+    copy-b-to-c
+
+    valuations
+    change-effect
+    repeat-b
+    opposite-c
+
+    valuations
+    change-effect
+    repeat-b
+    copy-b-to-c
+
+    valuations
+    change-effect
+    opposite-c
+    read-b
+
+    valuations
+    change-effect
+    opposite-c
+    repeat-b
+
+    valuations
+    change-effect
+    opposite-c
+    copy-b-to-c
+
+    valuations
+    change-effect
+    copy-b-to-c
+    read-b
+
+    valuations
+    change-effect
+    copy-b-to-c
+    repeat-b
+
+    valuations
+    change-effect
+    copy-b-to-c
+    opposite-c
+
+    valuations
+    reuse-observation
+    read-b
+    read-b
+
+    valuations
+    reuse-observation
+    read-b
+    repeat-b
+
+    valuations
+    reuse-observation
+    read-b
+    opposite-c
+
+    valuations
+    reuse-observation
+    read-b
+    copy-b-to-c
+
+    valuations
+    reuse-observation
+    repeat-b
+    read-b
+
+    valuations
+    reuse-observation
+    repeat-b
+    repeat-b
+
+    valuations
+    reuse-observation
+    repeat-b
+    opposite-c
+
+    valuations
+    reuse-observation
+    repeat-b
+    copy-b-to-c
+
+    valuations
+    reuse-observation
+    opposite-c
+    read-b
+
+    valuations
+    reuse-observation
+    opposite-c
+    repeat-b
+
+    valuations
+    reuse-observation
+    opposite-c
+    opposite-c
+
+    valuations
+    reuse-observation
+    opposite-c
+    copy-b-to-c
+
+    valuations
+    reuse-observation
+    copy-b-to-c
+    read-b
+
+    valuations
+    reuse-observation
+    copy-b-to-c
+    repeat-b
+
+    valuations
+    reuse-observation
+    copy-b-to-c
+    opposite-c
+
+    valuations
+    reuse-observation
+    copy-b-to-c
+    copy-b-to-c
+
+    valuations
+    reuse-context
+    read-b
+    read-b
+
+    valuations
+    reuse-context
+    read-b
+    repeat-b
+
+    valuations
+    reuse-context
+    repeat-b
+    read-b
+
+    valuations
+    reuse-context
+    repeat-b
+    repeat-b
+
+    valuations
+    reuse-context
+    opposite-c
+    opposite-c
+
+    valuations
+    reuse-context
+    copy-b-to-c
+    copy-b-to-c
+
+    valuations
+    change-context
+    read-b
+    opposite-c
+
+    valuations
+    change-context
+    read-b
+    copy-b-to-c
+
+    valuations
+    change-context
+    repeat-b
+    opposite-c
+
+    valuations
+    change-context
+    repeat-b
+    copy-b-to-c
+
+    valuations
+    change-context
+    opposite-c
+    read-b
+
+    valuations
+    change-context
+    opposite-c
+    repeat-b
+
+    valuations
+    change-context
+    opposite-c
+    copy-b-to-c
+
+    valuations
+    change-context
+    copy-b-to-c
+    read-b
+
+    valuations
+    change-context
+    copy-b-to-c
+    repeat-b
+
+    valuations
+    change-context
+    copy-b-to-c
+    opposite-c
+}

@@ -51,3 +51,5 @@ python3 conformance/check.py
 [O1 · 区分充分，就能认出同一个对象吗？](research/identity/README.zh-CN.md)（非规范性研究）
 
 [O2 · 从变化过程辨认同一实体](research/continuity/README.zh-CN.md)（非规范性研究）
+
+[O3 · 变换的同一性与上下文中的替换](research/transformation/README.zh-CN.md)（非规范性研究）

@@ -51,3 +51,5 @@ This checks five baseline library digests and prepares the cases. To test an imp
 [O1 · When do distinctions determine identity?](research/identity/README.md) (non-normative)
 
 [O2 · Identity through a sequence of changes](research/continuity/README.md) (non-normative)
+
+[O3 · Transformation identity and substitution in context](research/transformation/README.md) (non-normative)

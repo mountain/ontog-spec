@@ -1,0 +1,56 @@
+# One clock, one world, several observations of the same publication.
+# 单一时钟驱动一个世界。每种观察都指向同一次发布。
+broadcast.schema {
+    {name:program}｜{relation:loop}｜{state:start}｜{relation:observers}｜{milliseconds:period}｜{number:history}
+
+    life.ontog
+    cycle.relation
+    ready
+    observers.relation
+    500
+    32
+}
+
+cycle.relation {
+    {state:from}｜{action:perform}｜{state:to}
+
+    ready
+    publish
+    visible
+
+    visible
+    wait
+    due
+
+    due
+    advance
+    ready
+}
+
+observers.relation {
+    {port:destination}｜{form:representation}｜{protocol:delivery}
+
+    console
+    text
+    each
+
+    state.map
+    json
+    double-buffer
+
+    latest.json
+    json
+    replace
+
+    /latest.json
+    json
+    latest
+
+    /events
+    json
+    replay
+
+    /
+    html
+    observe
+}

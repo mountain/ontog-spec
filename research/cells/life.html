@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OntoG · 生命游戏 / Life</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;color:#192f36;background:#f0f2eb;font:15px/1.6 system-ui,"Noto Sans CJK SC",sans-serif}
+main{margin:auto;max-width:1060px;padding:19px 28px 32px}
+header,.row,nav,.controls,.legend{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid #c7cfc9;padding-bottom:12px}
+.brand{font:600 23px Georgia,serif}.mono,small,code{font:14px/1.55 ui-monospace,monospace}
+small{letter-spacing:1px;color:#536966}h1{font:600 clamp(27px,3.5vw,40px)/1.3 Georgia,"Noto Serif CJK SC",serif;margin:20px 0 2px}
+p{margin:4px 0 15px;color:#405a5d}h2{font-size:17px;margin:0}
+button,select{padding:8px 14px;font:inherit;font-size:14px;border-radius:9px;border:1px solid #c1d0c8;cursor:pointer;background:#fff;color:inherit}
+button:hover,select:hover{border-color:#0b775e}button:focus-visible,textarea:focus-visible{outline:3px solid #db9448}
+.primary{background:#126651;border-color:#126651;color:white}.primary:hover{background:#0b5344}
+nav>*{margin-left:10px}.bench{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.panel{border:1px solid #d9e3da;border-radius:18px;padding:17px 22px;background:white}
+.panel .mono{color:#52736b}.board{display:grid;gap:4px;width:min(100%,288px);margin:14px auto}
+.cell{min-width:0;border:0;display:flex;align-items:center;justify-content:center;aspect-ratio:1;position:relative;background:#e6ede8;padding:0;border-radius:10%;color:#395348;box-shadow:inset 0 0 0 1px #132e3110}
+.cell.on{background:#117866;color:white}.cell.born{background:#e6a54b;color:#53310b}.cell.lost:after{content:"";position:absolute;left:12%;top:12%;right:12%;bottom:12%;border:1.5px dashed #548173;border-radius:10%}
+.cell span{position:absolute;font:12px monospace;z-index:1}.board button:hover{box-shadow:inset 0 0 0 2px #e6a54b}
+.legend{font-size:13px;color:#415c5d;justify-content:center}.legend>*{margin:0 7px}.dot{display:inline-block;border-radius:2px;height:11px;width:11px;background:#117866;vertical-align:middle;margin-right:5px}.gold{background:#e6a54b}
+.dash{background:none;border:1px dashed #548173}
+.controls{margin:12px 0}.controls button,.controls select{margin:3px 5px 3px 0}
+.detail{background:#16343c;color:#f8f8ee;border-radius:16px;padding:18px 22px;display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
+.detail p{color:#d0e2e1;font-size:13px;margin:6px 0}.detail small{color:#9bc9bd}
+textarea{font:15px/1.85 monospace;border-radius:8px;background:#0f282f;color:#f4fcdf;border:1px solid #45616a;width:100%;resize:vertical;padding:9px 12px;display:block;margin-top:8px}
+#status{font-size:13px;min-height:22px;color:#e0efb8;white-space:pre-line;overflow-wrap:anywhere}.detail button{background:#e5f6c2;border:none;color:#173335;margin:8px 6px 0 0}.detail button.alt{background:transparent;border:1px solid #aec4c1;color:white}
+#formula{font:14px/1.6 monospace;color:#a9d8ca;margin-top:6px}
+[lang=en] .zh,[lang=zh-CN] .en{display:none}
+@supports not (aspect-ratio:1){.cell:before{content:"";display:block;padding-top:100%}}
+@media(max-width:750px){main{padding:14px}.panel{padding:13px}.detail{grid-template-columns:1fr;gap:10px}.bench{gap:8px}.board{gap:2px}.panel .row{display:block}h2{font-size:15px}.mono,small{font-size:12px}textarea{font-size:13px}.legend>*{margin:0 2px}.legend{font-size:12px}.cell span{font-size:10px}.controls button,.controls select{padding:7px 9px}.detail{padding:14px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">OntoG　<small>CA · 01</small></div><nav><label><input id="counts" type="checkbox"><span class="zh"> 邻居数</span><span class="en"> Counts</span></label><button id="locale">EN</button></nav></header>
+<h1><span class="zh">生命游戏</span><span class="en">The Game of Life</span></h1>
+<p id="info" hidden></p><p id="intro"><span class="zh">点左边的格子改变生死。右边的每一格只读左边，整代算完再发布。</span><span class="en">Toggle cells on the left. Every cell on the right reads the same generation before publication.</span></p>
+<div class="bench">
+<section class="panel"><div class="row"><h2 id="old" hidden><span class="zh">上次发布</span><span class="en">Previous</span></h2><h2 id="prev"><span class="zh">当前代 · 读</span><span class="en">Current · read</span></h2><span class="mono" id="g"></span></div><div class="board" id="left"></div><div id="metric" class="legend"></div></section>
+<section class="panel"><div class="row"><h2 id="now" hidden><span class="zh">本次发布</span><span class="en">Current</span></h2><h2 id="candidate"><span class="zh">候选代 · 写</span><span class="en">Candidate · write</span></h2><span class="mono" id="next"></span></div><div class="board" id="right"></div><div class="legend"><span><i class="dot"></i><span class="zh">存活</span><span class="en">Stays</span></span><span><i class="dot gold"></i><span class="zh">新生</span><span class="en">Birth</span></span><span><i class="dot dash"></i><span class="zh">消亡</span><span class="en">Death</span></span></div></section>
+</div>
+<div class="controls"><div><button id="live" hidden></button><button id="step" class="primary"></button><button id="auto"></button><button id="reset"></button></div><select id="seed" aria-label="Pattern / 图案"><option></option><option></option><option></option><option></option></select></div>
+<section class="detail">
+<div><div class="row"><h2><span class="zh">改写规则</span><span class="en">Rewrite the rules</span></h2><small>life.relation</small></div><div id="formula"></div><textarea id="rules" aria-label="Rules / 规则" rows="3" spellcheck="false"></textarea></div>
+<div><h2><span class="zh">试一试</span><span class="en">Try a change</span></h2>
+<p><span class="zh">删去第二句，再应用。横排中间的活格还能留下吗？规则区每行对应一条记录，未匹配的格子变为死格。</span><span class="en">Remove line two and apply. Does the center survive? Each line gives one record. A cell without a match dies.</span></p>
+<div id="status" role="status"></div><button id="apply"></button><button id="restore" class="alt"></button><button id="save" class="alt"></button></div>
+</section>
+</main>
+<script type="application/json" id="module">
+"# Birth at three. Survival at two or three. The schema gives the fallback.\nlife.relation {\n    {cell:before}格有{count:neighbors}个活邻居，下一代为{cell:after}格。\n\n    死格有3个活邻居，下一代为活格。\n\n    活格有2个活邻居，下一代为活格。\n\n    活格有3个活邻居，下一代为活格。\n}\n\n# Read the old generation throughout the step. Outside the board is dead.\n# 只读上一代，越界按死格处理。未匹配的格子下一代为死格。\nworld.schema {\n    {relation:rule}｜{relation:mask}｜{relation:seed}｜{cell:counted}｜{cell:outside}｜{cell:otherwise}\n\n    life.relation\n    moore.relation\n    blinker.relation\n    O\n    .\n    .\n}\n\nmoore.relation {\n    {text:row}\n\n    OOO\n\n    O.O\n\n    OOO\n}\n\nblinker.relation {\n    {text:row}\n\n    .....\n\n    .....\n\n    .OOO.\n\n    .....\n\n    .....\n}\n\ncell.relation {\n    {cell:id}｜{name:zh}｜{name:en}\n\n    .\n    死\n    dead\n\n    O\n    活\n    live\n}\n\ncount.relation {\n    {count:id}｜{name:zh}\n\n    0\n    0\n\n    1\n    1\n\n    2\n    2\n\n    3\n    3\n\n    4\n    4\n\n    5\n    5\n\n    6\n    6\n\n    7\n    7\n\n    8\n    8\n}\n"
+</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), source=JSON.parse($("module").textContent);
+const defs=Object.create(null);
+for(const block of source.replace(/^ *#[ \t].*$/gm,"").matchAll(/^([\w-]+\.[\w-]+) \{\n([\s\S]*?)^\}/gm)){
+  const [header,...rows]=block[2].trim().split(/\n\s*\n/).map(x=>x.trim());
+  defs[block[1]]={header,rows};
+}
+function records(name){
+  const {header,rows}=defs[name], keys=Array.from(header.matchAll(/\{\w+:([\w-]+)\}/g),m=>m[1]);
+  return rows.map(row=>{const v=row.split(/\n/).map(s=>s.trim());return Object.fromEntries(keys.map((k,i)=>[k,v[i]]))});
+}
+const spec=records("world.schema")[0], original=defs[spec.rule], alive=spec.counted, dead=spec.otherwise;
+const initial=defs[spec.seed].rows, mask=defs[spec.mask].rows;
+const offsets=[];
+mask.forEach((row,y)=>Array.from(row).forEach((x,i)=>{if(x===alive)offsets.push([y-(mask.length>>1),i-(row.length>>1)])}));
+const slot=/\{(\w+):([\w-]+)\}/g;
+const slots=Array.from(original.header.matchAll(slot));
+const dictionaries=slots.map(s=>new Map(records(s[1]+".relation").map(r=>[r.zh,r.id])));
+const escapeRegex=x=>x.replace(/[.*+?^$()|[\]\\]/g,"\\$&");
+let pattern="^",last=0;
+slots.forEach((s,i)=>{
+  pattern+=escapeRegex(original.header.slice(last,s.index))+"("+Array.from(dictionaries[i].keys(),escapeRegex).join("|")+")";
+  last=s.index+s[0].length;
+});
+const match=new RegExp(pattern+escapeRegex(original.header.slice(last))+"$");
+let en=location.hash==="#en", grid, future, generation=0, timer=null, rows=original.rows.slice(), saved;
+const tr=(zh,english)=>en?english:zh;
+function compile(lines){
+  const out=new Map();
+  lines.forEach((line,i)=>{
+    const fields=line.match(match);
+    if(!fields)throw Error(tr("第 "+(i+1)+" 行与句式不符","Check sentence "+(i+1)));
+    const bind=Object.fromEntries(slots.map((s,j)=>[s[2],dictionaries[j].get(fields[j+1])]));
+    const key=bind.before+bind.neighbors;
+    if(out.has(key))throw Error(tr("重复条件","Duplicate condition"));
+    out.set(key,bind.after);
+  });
+  return out;
+}
+let table=compile(rows);
+function count(board,y,x){
+  let n=0;for(const [dy,dx] of offsets){
+    const r=board[y+dy],cell=r&&r[x+dx]!==undefined?r[x+dx]:spec.outside;
+    if(cell===alive)n++;
+  }return n;
+}
+function evolve(board){
+  return board.map((r,y)=>Array.from(r,(cell,x)=>table.get(cell+count(board,y,x))||spec.otherwise).join(""));
+}
+const online=location.protocol==="http:"&&location.hostname==="127.0.0.1"&&location.pathname==="/";
+let feed=null, synced=false, following=false;
+const patterns=[initial,[".....","..OO.","..OO.",".....","....."],
+  [".........","..O......","...O.....",".OOO.....",".........",".........",".........",".........","........."],
+  Array(7).fill(".......")];
+function board(id,cells,preview){
+  const node=$(id);node.textContent="";
+  node.style.gridTemplateColumns="repeat("+cells[0].length+",1fr)";
+  node.style.gridTemplateRows="repeat("+cells.length+",1fr)";
+  node.style.height=Math.floor(node.clientWidth*cells.length/cells[0].length)+"px";
+  cells.forEach((row,y)=>Array.from(row).forEach((v,x)=>{
+    const editable=!preview&&!following;
+    const cell=document.createElement(editable?"button":"div");
+    const was=grid[y][x]===alive;
+    const n=count(grid,y,x);
+    cell.className="cell"+(v===alive?" on":"")+(preview&&was!==(v===alive)?was?" lost":" born":"");
+    cell.title="("+x+","+y+") · "+tr("活邻居 ","neighbors ")+n;
+    if(editable){
+      cell.setAttribute("aria-label",cell.title);cell.setAttribute("aria-pressed",String(was));
+      cell.onclick=()=>{stop();grid=grid.slice();grid[y]=row.slice(0,x)+(was?dead:alive)+row.slice(x+1);
+        generation=0;saved=grid.slice();future=evolve(grid);paint()};
+    }
+    if(!preview&&$("counts").checked){
+      const num=document.createElement("span");num.textContent=n;cell.append(num);
+    }
+    node.append(cell);
+  }));
+}
+function paint(){
+  const N=grid.join("").split(alive).length-1;
+  $("metric").textContent=tr("存活 ","Live ")+N+"  /  "+grid.length*grid[0].length;
+  $("g").textContent="g"+generation;
+  $("next").textContent="g"+(generation+(following&&!synced?0:1));
+  board("left",grid,false);board("right",future,true);
+  $("auto").textContent=timer?tr("暂停","Pause"):tr("连续演化","Play");
+}
+function stop(){clearInterval(timer);timer=null}
+function step(){grid=future;generation++;future=evolve(grid);paint()}
+function start(seed){
+  stop();saved=seed.slice();grid=saved.slice();generation=0;future=evolve(grid);paint();
+}
+function lang(){
+  document.documentElement.lang=en?"en":"zh-CN";
+  $("locale").textContent=tr("EN","中文");$("step").textContent=tr("发布下一代","Publish next");
+  $("reset").textContent=tr("复位","Reset");$("apply").textContent=tr("应用规则","Apply");
+  $("restore").textContent=tr("恢复规则","Restore");$("save").textContent=tr("导出源码","Export");
+  $("formula").textContent=original.header;
+  const choices=en?["Blinker","Block","Glider","Empty board"]:["闪烁器","静止方块","滑翔机","空白棋盘"];
+  choices.forEach((x,i)=>$("seed").options[i].textContent=x);
+  $("live").textContent=following?tr("切到本地实验","Local experiment"):tr("跟随服务端","Follow server");
+  $("live").hidden=!online;
+  document.querySelector(".detail").hidden=following;
+  $("intro").hidden=following;$("info").hidden=!following;
+  $("prev").hidden=following;$("candidate").hidden=following;
+  $("old").hidden=!following;$("now").hidden=!following;
+  for(const name of ["auto","step","seed","reset"])$(name).hidden=following;
+  paint();
+}
+function apply(){
+  stop();paint();
+  const r=$("rules").value.split("\n").map(x=>x.trim()).filter(Boolean);
+  try{
+    if(!r.length)throw Error(tr("需要一条规则","Enter a rule"));
+    const nextTable=compile(r);
+    table=nextTable;rows=r;future=evolve(grid);paint();
+    $("status").textContent=tr("已应用，当前代不变。","Applied. The current generation is unchanged.");
+  }catch(e){$("status").textContent=e.message+tr("，仍沿用上次规则。",". Keeping the previous rules.")}
+}
+$("apply").onclick=apply;
+$("rules").oninput=()=>{stop();paint();$("status").textContent=tr("编辑中，尚未应用。","Editing. Not yet applied.")};
+$("restore").onclick=()=>{$("rules").value=original.rows.join("\n");apply()};
+$("counts").onchange=paint;
+$("locale").onclick=()=>{en=!en;lang()};
+$("step").onclick=()=>{stop();step()};
+$("auto").onclick=()=>{if(timer)stop();else timer=setInterval(step,540);paint()};
+$("reset").onclick=()=>start(saved);
+$("seed").onchange=()=>start(patterns[$("seed").selectedIndex]);
+function block(name,list){return name+" {\n    "+defs[name].header+"\n\n    "+list.join("\n\n    ")+"\n}"}
+function exportText(){
+  const edit=(src,name,list)=>{const a=src.indexOf(name+" {");const end=src.indexOf("\n}",a);
+    return src.slice(0,a)+block(name,list)+src.slice(end+2)};
+  return edit(edit(source,spec.rule,rows),spec.seed,grid);
+}
+$("save").onclick=()=>{
+  const a=document.createElement("a");a.download="life.ontog";
+  a.href=URL.createObjectURL(new Blob([exportText()],{type:"text/plain;charset=utf-8"}));a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+function follow(){
+  stop();following=true;synced=false;lang();
+  let last=null;
+  feed=new EventSource("/events");
+  const update=e=>{
+    const f=JSON.parse(e.data);
+    synced=!!last&&e.type==="frame"&&last.generation+1===f.generation;
+    grid=synced?last.rows:f.rows;future=f.rows;generation=synced?last.generation:f.generation;last=f;
+    $("info").textContent="SSE  /events   ·   "+tr("已发布 ","Published ")+"g"+f.generation+
+      (synced?"":"  ·  "+tr("同步快照","Snapshot"));
+    document.title="OntoG · SSE · g"+f.generation;paint();
+  };
+  feed.addEventListener("frame",update);feed.addEventListener("reset",update);
+  feed.onerror=()=>{$("info").textContent=tr("正在重连…","Reconnecting…")};
+}
+$("live").onclick=()=>{
+  if(following){feed.close();following=false;start(future);lang()}
+  else follow();
+};
+$("rules").value=rows.join("\n");start(initial);lang();
+window.addEventListener("resize",paint);
+if(online)follow();
+if(location.hash==="#test"){
+  try{
+    const check=(b,m)=>{if(!b)throw Error(m)};
+    check(future[1]==="..O.."&&future[2]==="..O..","vertical");
+    step();step();check(grid.join("")===initial.join(""),"period");
+    for(let bits=0;bits<512;bits++){
+      const a=[0,1,2].map(y=>[0,1,2].map(x=>bits&(1<<(3*y+x))?"O":".").join(""));
+      const n=a.join("").split("O").length-1-Number(!!(bits&16));
+      check((evolve(a)[1][1]==="O")===(n===3||n===2&&!!(bits&16)),"mask "+bits);
+    }
+    $("rules").value=rows[0]+"\n"+rows[2];apply();check(future[2]===".....","edit");
+    $("rules").value="bad";apply();check(future[2]===".....","reject");
+    $("restore").click();start(initial);
+    check(exportText()===source,"source");document.title="PASS 512";
+  }catch(e){document.title="FAIL "+e.message}
+}
+</script>
+</body>
+</html>

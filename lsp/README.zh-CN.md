@@ -2,7 +2,7 @@
 
 [English](README.md) · [读取规则](profile/source.ontog) · [工作草案](../spec/core.zh-CN.md) · [原始测量](reports/s0-bench.json)
 
-2026-12-31，`ontog-spec` 的非规范性研究。Rust 库和命令行工具读取 v0.0.2 实验布局，也能处理正在编辑的字节缓冲区。WD1 和引擎保持原样。完整的 LSP 服务、增量编辑、从字节偏移到客户端所用位置编码的换算，还有待实现。
+2026-12-31，`ontog-spec` 的非规范性研究。Rust 库和命令行工具读取 v0.0.2 实验布局，也能处理正在编辑的字节缓冲区。WD1 和引擎保持原样。[S1 实验](../research/cells/README.zh-CN.md)另用 Python 实现了通过标准输入输出通信的服务，接受 UTF-16 范围编辑，随后重读整个缓冲区。
 
 ## 单复数取决于所指
 

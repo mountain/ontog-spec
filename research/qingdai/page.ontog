@@ -1,0 +1,8 @@
+step.relation {
+    {text:west}｜{text:east}｜{text:zh}｜{text:en}
+
+    {(qingdai.ontog):step}
+    {(qingdai.ontog):step}
+    {(qingdai.ontog):step}
+    {(qingdai.ontog):step}
+}

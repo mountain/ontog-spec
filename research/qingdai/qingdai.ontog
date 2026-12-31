@@ -1,0 +1,107 @@
+{numbers.ontog}
+
+# Two equal cells, one step. The west starts warmer.
+# 两个等热容格子，西暖东凉。每步只读同一代。
+exchange.law {
+    {template:zh}｜{template:math}
+
+    {n:east} 与 {n:gap} 的和为 {n:west}。
+    {n:east} + {n:gap} = {n:west}
+
+    {n:parts} 与 {n:transfer} 的积为 {n:gap}。
+    {n:parts} × {n:transfer} = {n:gap}
+
+    {n:next-west} 与 {n:transfer} 的和为 {n:west}。
+    {n:next-west} + {n:transfer} = {n:west}
+
+    {n:east} 与 {n:transfer} 的和为 {n:next-east}。
+    {n:east} + {n:transfer} = {n:next-east}
+}
+
+coupling.relation {
+    {n:parts}
+
+    4
+}
+
+# Both readings must give the same total. / 两代的总和必须相同。
+balance.law {
+    {template:zh}｜{template:math}
+
+    {n:west} 与 {n:east} 的和为 {n:total}。
+    {n:west} + {n:east} = {n:total}
+
+    {n:next-west} 与 {n:next-east} 的和为 {n:total}。
+    {n:next-west} + {n:next-east} = {n:total}
+}
+
+next.relation {
+    {template:west}｜{template:east}｜{template:zh}｜{template:en}
+
+    {n:next-west}
+    {n:next-east}
+    西格 {n:west} → {n:next-west}，东格 {n:east} → {n:next-east}。
+    West {n:west} → {n:next-west}, east {n:east} → {n:next-east}.
+}
+
+entry.relation {
+    {relation:root}｜{relation:rules}
+
+    coupling.relation
+    exchange.law
+}
+
+inputs.relation {
+    {name:input}｜{template:binding}｜{reading:reading}
+
+    west
+    {n:west}
+    bind
+
+    east
+    {n:east}
+    bind
+}
+
+outputs.relation {
+    {name:output}｜{relation:source}｜{role:column}｜{form:form}
+
+    west
+    next.relation
+    west
+    text
+
+    east
+    next.relation
+    east
+    text
+
+    zh
+    next.relation
+    zh
+    text
+
+    en
+    next.relation
+    en
+    text
+}
+
+# Check before feeding outputs into the next call.
+# 核对候选结果后，再把输出交给下一次调用。
+step.schema {
+    {relation:feedback}｜{relation:check}
+
+    feedback.relation
+    balance.law
+}
+
+feedback.relation {
+    {name:output}｜{name:input}
+
+    west
+    west
+
+    east
+    east
+}

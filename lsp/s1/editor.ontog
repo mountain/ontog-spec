@@ -1,0 +1,33 @@
+# Trusted editor profile. An open source buffer cannot change this catalog.
+# 编辑器的可信配置。正在编辑的源码不能改写此表。
+editor.schema {
+    {relation:requests}
+
+    requests.relation
+}
+
+# Each static request advertises a capability and selects a view of one snapshot.
+# 每项静态请求声明能力，选择同一份快照上的观察。
+requests.relation {
+    {method:ask}｜{capability:offer}｜{observation:answer}
+
+    textDocument/documentSymbol
+    documentSymbolProvider
+    definitions
+
+    textDocument/definition
+    definitionProvider
+    local-targets
+
+    textDocument/documentHighlight
+    documentHighlightProvider
+    equal-slots
+
+    textDocument/hover
+    hoverProvider
+    description
+
+    textDocument/completion
+    completionProvider
+    role-names
+}

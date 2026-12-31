@@ -1,0 +1,73 @@
+# The deterministic positive-integer fragment of the ontog-kind profile.
+evaluation.schemeta {
+    {kind:kind}｜{name:entry}｜{name:inputs}｜{name:outputs}｜{name:forms}｜{name:providers}
+
+    ontog
+    entry.relation
+    inputs.relation
+    outputs.relation
+    representations.relation
+    providers.schemeta
+}
+
+providers.schemeta {
+    {kind:binding}｜{role:provider}
+
+    n
+    rules
+}
+
+representations.relation {
+    {form:form}｜{reading:reading}｜{media:media}｜{layout:layout}
+
+    text
+    text
+    text/plain
+    paragraphs
+}
+
+parts.schemeta {
+    {relation:whole}｜{relation:part}
+
+    ontog
+    facts
+
+    schemeta
+    facts
+
+    schema
+    facts
+
+    relation
+    facts
+
+    predicate
+    facts
+
+    law
+    conditions
+}
+
+predicates.schemeta {
+    {relation:conditions}｜{relation:predicate}
+
+    conditions
+    sum
+
+    conditions
+    product
+}
+
+sum.predicate {
+    {template:zh}｜{template:math}
+
+    {v:1} 与 {v:2} 的和为 {v:3}。
+    {v:1} + {v:2} = {v:3}
+}
+
+product.predicate {
+    {template:zh}｜{template:math}
+
+    {v:1} 与 {v:2} 的积为 {v:3}。
+    {v:1} × {v:2} = {v:3}
+}

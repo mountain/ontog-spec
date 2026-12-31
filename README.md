@@ -36,6 +36,8 @@ These notes explore questions outside WD1. They introduce no conformance require
 2. [0002 · Identity across forms](docs/0002-identity-across-forms.md) asks when a program can recognize one object across memory, files and streams.
 3. [0003 · Storage, access and computation](docs/0003-storage-access-and-computation.md) asks when a protocol permits moving bytes, moving a computation or answering from verified summaries.
 
+[A running example](research/cells/README.md) applies 0003 to a cellular automaton, two temperatures and an editor buffer.
+
 ## Check the examples
 
 ~~~sh

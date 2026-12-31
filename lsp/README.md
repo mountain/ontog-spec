@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md) · [Reader profile](profile/source.ontog) · [Draft](../spec/core.md) · [Measurements](reports/s0-bench.json)
 
-Non-normative editor research in `ontog-spec`, 2026-12-31. This Rust library and CLI read the experimental v0.0.2 module layout, including incomplete buffers. There is no change to WD1 or the engine. An LSP server, incremental edits and conversions from byte offsets to negotiated editor positions are future work.
+Non-normative editor research in `ontog-spec`, 2026-12-31. This Rust library and CLI read the experimental v0.0.2 module layout, including incomplete buffers. There is no change to WD1 or the engine. The [S1 experiment](../research/cells/README.md) now has a separate Python stdio server that accepts UTF-16 range edits and reparses the buffer.
 
 ## Which thing is singular?
 

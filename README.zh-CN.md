@@ -36,6 +36,8 @@ Rain in {{p}-city:c}, {province:p}.
 2. [0002 · 贯穿多种形式的同一性](docs/0002-identity-across-forms.zh-CN.md)追问程序凭什么能跨越内存、文件和流认出同一个对象。
 3. [0003 · 存储、访问与计算](docs/0003-storage-access-and-computation.zh-CN.md)讨论协议在什么条件下允许搬运字节、把计算送到数据所在处，或凭已核验的摘要直接作答。
 
+[可运行的示例](research/cells/README.zh-CN.md)把 0003 用于元胞自动机、两格温度和编辑缓冲区。
+
 ## 检查示例
 
 ~~~sh

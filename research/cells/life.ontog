@@ -1,0 +1,90 @@
+# Birth at three. Survival at two or three. The schema gives the fallback.
+life.relation {
+    {cell:before}格有{count:neighbors}个活邻居，下一代为{cell:after}格。
+
+    死格有3个活邻居，下一代为活格。
+
+    活格有2个活邻居，下一代为活格。
+
+    活格有3个活邻居，下一代为活格。
+}
+
+# Read the old generation throughout the step. Outside the board is dead.
+# 只读上一代，越界按死格处理。未匹配的格子下一代为死格。
+world.schema {
+    {relation:rule}｜{relation:mask}｜{relation:seed}｜{cell:counted}｜{cell:outside}｜{cell:otherwise}
+
+    life.relation
+    moore.relation
+    blinker.relation
+    O
+    .
+    .
+}
+
+moore.relation {
+    {text:row}
+
+    OOO
+
+    O.O
+
+    OOO
+}
+
+blinker.relation {
+    {text:row}
+
+    .....
+
+    .....
+
+    .OOO.
+
+    .....
+
+    .....
+}
+
+cell.relation {
+    {cell:id}｜{name:zh}｜{name:en}
+
+    .
+    死
+    dead
+
+    O
+    活
+    live
+}
+
+count.relation {
+    {count:id}｜{name:zh}
+
+    0
+    0
+
+    1
+    1
+
+    2
+    2
+
+    3
+    3
+
+    4
+    4
+
+    5
+    5
+
+    6
+    6
+
+    7
+    7
+
+    8
+    8
+}

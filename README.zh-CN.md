@@ -45,3 +45,5 @@ python3 conformance/check.py
 [F0 · 区分、指示与等式核验](research/form/README.zh-CN.md)（非规范性研究）
 
 [P0 · 观察、函数与协议的证明义务](research/protocol/README.zh-CN.md)（非规范性研究）
+
+[O0 · 区分、指示与对象](research/foundation/README.zh-CN.md)（非规范性研究）

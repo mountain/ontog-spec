@@ -1,0 +1,13 @@
+[package]
+name = "ontog-foundation"
+version = "0.0.2-alpha.1"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "O0: finite distinctions, indications and substitution under observations"
+
+[dependencies]
+ontog-form = { path = "../form" }
+ontog-r0 = { path = "../r0" }
+
+[workspace]

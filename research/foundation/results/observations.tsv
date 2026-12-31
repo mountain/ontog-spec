@@ -1,0 +1,16 @@
+domain	observation	question	points	classes	determined	first	second	answer1	answer2
+cities	english	province	9	8	false	jiangsu-suzhou	anhui-suzhou	jiangsu	anhui
+cities	english	in-zhejiang	9	8	true	-	-	-	-
+cities	qualified	id	9	9	true	-	-	-	-
+cities	province-only	id	9	3	false	zhejiang-hangzhou	zhejiang-ningbo	zhejiang-hangzhou	zhejiang-ningbo
+divisors	primes	four	24	8	false	2	4	false	true
+divisors	primes	even	24	8	true	-	-	-	-
+divisors	powers	id	24	24	true	-	-	-	-
+divisors	code	id	24	24	true	-	-	-	-
+extended	powers	id	25	24	false	8	16	8	16
+signed	powers	magnitude	48	24	true	-	-	-	-
+signed	powers	positive	48	24	false	1	-1	true	false
+points	region	just-ningbo	3	2	false	hangzhou	ningbo	false	true
+points	region-and-hangzhou	just-ningbo	3	3	true	-	-	-	-
+points	region-and-hangzhou	c	3	3	true	-	-	-	-
+# even-divisor via even: 18 of 24 [2,4,6,8,10,12,18,20,24,30,36,40,60,72,90,120,180,360]

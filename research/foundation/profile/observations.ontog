@@ -1,0 +1,188 @@
+# An observation reads a selection of named features. A question asks
+# whether one more feature is determined by the observed values.
+comparison.schema {
+    {relation:observations}｜{relation:questions}｜{relation:tests}｜{relation:forms}｜{relation:admissions}
+
+    observations.relation
+    questions.relation
+    tests.relation
+    forms.relation
+    admissions.relation
+}
+
+observations.relation {
+    {observation:by}｜{name:read}
+
+    english
+    en
+
+    qualified
+    en
+
+    qualified
+    province
+
+    province-only
+    province
+
+    primes
+    two
+
+    primes
+    three
+
+    primes
+    five
+
+    powers
+    two
+
+    powers
+    four
+
+    powers
+    eight
+
+    powers
+    three
+
+    powers
+    nine
+
+    powers
+    five
+
+    code
+    four
+
+    code
+    middle
+
+    code
+    three
+
+    code
+    nine
+
+    code
+    five
+
+    region
+    a
+
+    region-and-hangzhou
+    a
+
+    region-and-hangzhou
+    b
+}
+
+questions.relation {
+    {name:domain}｜{observation:by}｜{name:ask}
+
+    cities
+    english
+    province
+
+    cities
+    english
+    in-zhejiang
+
+    cities
+    qualified
+    id
+
+    cities
+    province-only
+    id
+
+    divisors
+    primes
+    four
+
+    divisors
+    primes
+    even
+
+    divisors
+    powers
+    id
+
+    divisors
+    code
+    id
+
+    extended
+    powers
+    id
+
+    signed
+    powers
+    magnitude
+
+    signed
+    powers
+    positive
+
+    points
+    region
+    just-ningbo
+
+    points
+    region-and-hangzhou
+    just-ningbo
+
+    points
+    region-and-hangzhou
+    c
+}
+
+# Test whether the positive threshold divides the current integer.
+tests.relation {
+    {name:test}｜{integer:factor}｜{role:as}
+
+    two
+    2
+    a
+
+    four
+    4
+    b
+
+    eight
+    8
+    c
+
+    three
+    3
+    d
+
+    nine
+    9
+    e
+
+    five
+    5
+    f
+}
+
+# Use F0's existing notation here. This a is local to the divisibility
+# input, independent of the a in the F0 geography profile.
+forms.relation {
+    {name:feature}｜{form:expression}
+
+    middle
+    ((a)c)
+
+    even
+    a
+}
+
+# This explicit adoption makes a test serve as an admission condition.
+# No other test automatically becomes a kind.
+admissions.relation {
+    {kind:accept}｜{name:when}
+
+    even-divisor
+    even
+}

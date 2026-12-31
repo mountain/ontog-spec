@@ -1,0 +1,12 @@
+[package]
+name = "ontog-r0"
+version = "0.0.2-alpha.1"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "R0: two directions over named records and ordered collections"
+
+[dependencies]
+ontog-s0 = { path = "../../lsp" }
+
+[workspace]

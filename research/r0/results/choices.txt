@@ -1,0 +1,9 @@
+WD1 geography | 9 R0 records, all four columns matched by the independent reader
+WD1 weighted | 1024 seeds, Hangzhou/Hangzhou/Ningbo position counts [356, 337, 331]
+WD1 cascade | 1024 seeds, 3 leaves under two Suzhou branches
+OntoG weather all | 1024 seeds, eligible row counts [174, 171, 168, 511]
+OntoG weather hangzhou | 1024 seeds, eligible row counts [341, 343, 340]
+OntoG weather showers | 1024 seeds, eligible row counts [507, 517]
+OntoG weather nanjing | 1024 seeds, eligible row counts [1024]
+8192 R0 weather read-backs of the original bilingual bytes matched the sampled objects.
+6144 paired runs: bilingual bytes, selected paths and final 624 RNG words + index matched.

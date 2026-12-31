@@ -1,0 +1,30 @@
+# S0 physical pieces. A signature occurs only at offset zero.
+# For line endings the last byte alone also counts as a break.
+# A comment starts after indentation, before a space or tab.
+tokens.relation {
+    {reading:rule}｜{word:match}｜{kind:part}
+
+    signature
+    239 187 191
+    bom
+
+    line
+    13 10
+    line
+
+    whitespace
+    unicode
+    space
+
+    comment
+    #
+    comment
+
+    separate
+    {}[]():
+    mark
+
+    otherwise
+    any
+    text
+}

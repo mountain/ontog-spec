@@ -1,0 +1,18 @@
+{'files': 137, 'bytes': 2180075, 'roundtrip': {'sum_ns': 43612001, 'peak': 5172}, 'convert': {'sum_ns': 68379383, 'peak': 13396}, 's0': {'sum_ns': 69901263, 'peak': 20596}}
+startup 281733 1544
+places-9 327 first=0.37us/1.50MiB visit=2.40us/1.50MiB read=2.63us/1.50MiB write=1.20us/1.50MiB roundtrip=3.64us/1.52MiB convert=3.40us/1.50MiB
+places-900 32700 first=0.37us/1.53MiB visit=234.91us/1.54MiB read=332.27us/1.64MiB write=103.01us/1.67MiB roundtrip=372.59us/1.54MiB convert=404.84us/1.54MiB
+places-90000 3270000 first=0.37us/4.62MiB visit=28401.61us/4.62MiB read=37552.51us/20.36MiB write=13461.99us/23.61MiB roundtrip=41974.84us/7.76MiB convert=39954.28us/8.79MiB
+weather-4 88 first=0.29us/1.50MiB visit=0.93us/1.50MiB read=0.99us/1.50MiB write=0.55us/1.50MiB roundtrip=1.48us/1.50MiB convert=1.44us/1.50MiB
+weather-400 8800 first=0.29us/1.51MiB visit=85.96us/1.51MiB read=99.11us/1.53MiB write=39.84us/1.55MiB roundtrip=127.61us/1.51MiB convert=123.18us/1.52MiB
+weather-40000 880000 first=0.29us/2.34MiB visit=10468.80us/2.34MiB read=13526.17us/9.30MiB write=5041.84us/10.22MiB roundtrip=14411.08us/3.20MiB convert=14784.78us/3.34MiB
+zh 323 first=0.42us/1.50MiB visit=1.49us/1.50MiB read=1.51us/1.50MiB write=1.31us/1.50MiB roundtrip=2.81us/1.50MiB convert=1.99us/1.50MiB
+en 406 first=0.43us/1.50MiB visit=1.63us/1.50MiB read=1.66us/1.50MiB write=1.37us/1.51MiB roundtrip=3.07us/1.51MiB convert=2.14us/1.50MiB
+brief-zh 23 project=0.42us/1.50MiB
+brief-zh-document 118 first=0.34us/1.52MiB visit=0.35us/1.50MiB read=0.37us/1.50MiB write=0.43us/1.50MiB roundtrip=0.78us/1.50MiB convert=0.52us/1.50MiB
+brief-en 23 project=0.45us/1.50MiB
+brief-en-document 160 first=0.34us/1.50MiB visit=0.35us/1.50MiB read=0.37us/1.50MiB write=0.45us/1.51MiB roundtrip=0.82us/1.51MiB convert=0.53us/1.51MiB
+noncanonical 57 first=0.42us/1.50MiB visit=0.76us/1.51MiB read=0.85us/1.50MiB write=0.24us/1.51MiB roundtrip=1.01us/1.50MiB
+unfinished 79 first=0.11us/1.50MiB visit=0.53us/1.50MiB read=1.64us/1.50MiB write=1.54us/1.50MiB roundtrip=1.53us/1.50MiB convert=2.32us/1.50MiB
+largest 1819677 first=0.11us/3.24MiB visit=12332.03us/3.24MiB read=82706.56us/92.62MiB write=48306.11us/94.48MiB roundtrip=37262.38us/5.05MiB convert=71067.84us/13.09MiB s0=76687.90us/20.12MiB
+binary 10302048 convert=165678.92us/13.16MiB

@@ -1,0 +1,192 @@
+# A single interface chooses both directions. The default shares the layouts.
+io.schema {
+    {relation:reader}｜{relation:writer}｜{relation:structure}｜{relation:collection}｜{relation:labels}｜{relation:laws}
+
+    forms.relation
+    forms.relation
+    structures.relation
+    collections.relation
+    labels.relation
+    laws.relation
+}
+
+structures.relation {
+    {name:structure}｜{template:fields}
+
+    place
+    {text:province}｜{text:city}｜{text:zh}｜{text:en}
+
+    observation
+    {text:place}｜{text:outlook}｜{integer:low}｜{integer:high}
+
+    piece
+    {text:part}｜{bytes:spelling}
+}
+
+# Collection membership and random choice are independent.
+collections.relation {
+    {name:collection}｜{name:structure}｜{reading:keep}｜{reading:choose}｜{role:key}
+
+    places
+    place
+    list
+    group
+    province
+
+    gazetteer
+    place
+    unique
+    none
+    city
+
+    readings
+    observation
+    list
+    group
+    place
+
+    today
+    observation
+    one
+    none
+    place
+
+    pieces
+    piece
+    list
+    none
+    part
+}
+
+# Frames delimit successive records. The same template is read and printed.
+forms.relation {
+    {name:form}｜{name:collection}｜{reading:frame}｜{template:pattern}
+
+    places-csv
+    places
+    csv
+    {csv:province},{csv:city},{csv:zh},{csv:en}
+
+    places-bin
+    places
+    packed
+    {utf8le:province}{utf8le:city}{utf8le:zh}{utf8le:en}
+
+    places-rows
+    places
+    paragraphs
+    {text:province}｜{text:city}｜{text:zh}｜{text:en}
+
+    city-index
+    gazetteer
+    csv
+    {csv:province},{csv:city},{csv:zh},{csv:en}
+
+    weather-csv
+    readings
+    csv
+    {csv:place},{csv:outlook},{csv:low},{csv:high}
+
+    weather-bin
+    readings
+    packed
+    {utf8le:place}{utf8le:outlook}{i16le:low}{i16le:high}
+
+    zh
+    readings
+    lines
+    {city-zh:place}今日{sky-zh:outlook}，最低气温{decimal:low}℃，最高气温{decimal:high}℃，昼夜温差{decimal:span}℃。
+
+    en
+    readings
+    lines
+    {sky-en:outlook} in {city-en:place} today, with a low of {decimal:low}°C and a high of {decimal:high}°C. The temperature range is {decimal:span}°C.
+
+    single
+    today
+    csv
+    {csv:place},{csv:outlook},{csv:low},{csv:high}
+
+    brief-zh
+    today
+    document
+    {city-zh:place}今日{sky-zh:outlook}，最低气温{decimal:low}℃，最高气温{decimal:high}℃。｜昼夜温差{decimal:span}℃，早晚出行可备一件薄外套。
+
+    brief-en
+    today
+    document
+    {sky-en:outlook} in {city-en:place} today, with a low of {decimal:low}°C and a high of {decimal:high}°C.｜Temperatures will vary by {decimal:span}°C. A light jacket may come in handy early and late in the day.
+
+    source
+    pieces
+    tokens.relation
+    {raw:spelling}
+
+    archive
+    pieces
+    packed
+    {utf8le:part}{bytesle:spelling}
+}
+
+# Only forms mentioning the result ask for this difference.
+laws.relation {
+    {name:structure}｜{operation:use}｜{role:left}｜{role:right}｜{role:result}
+
+    observation
+    difference
+    high
+    low
+    span
+}
+
+labels.relation {
+    {name:codec}｜{relation:table}｜{role:key}｜{role:label}
+
+    city-zh
+    cities.relation
+    city
+    zh
+
+    city-en
+    cities.relation
+    city
+    en
+
+    sky-zh
+    skies.relation
+    sky
+    zh
+
+    sky-en
+    skies.relation
+    sky
+    en
+}
+
+cities.relation {
+    {city:city}｜{word:zh}｜{word:en}
+
+    hangzhou
+    杭州
+    Hangzhou
+
+    nanjing
+    南京
+    Nanjing
+}
+
+skies.relation {
+    {sky:sky}｜{word:zh}｜{word:en}
+
+    showers
+    阵雨
+    Showers
+
+    clear
+    晴
+    Clear skies
+
+    cloudy
+    多云
+    Cloudy skies
+}

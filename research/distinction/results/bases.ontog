@@ -1,0 +1,2418 @@
+bases.relation {
+    {kind:unknown}｜{scope:within}｜{input:from}｜{protocol:under}｜{observation:read}｜{experiment:ask}
+
+    object
+    city-names
+    initial
+    free
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    reuse-name
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    change-name
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    reuse-effect
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    change-effect
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    reuse-observation
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    change-observation
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    reuse-context
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    change-context
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    one-step
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    either-name
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    reuse-then-change
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    change-then-reuse
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    two-steps
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    reuse-twice
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    change-twice
+    reading
+    ε
+
+    object
+    city-names
+    initial
+    either-order
+    reading
+    ε
+
+    object
+    city-names
+    reachable
+    free
+    reading
+    ε
+
+    transformation
+    city-names
+    initial
+    reuse-name
+    reading
+    杭州 · preserve-order □
+
+    transformation
+    city-names
+    initial
+    reuse-name
+    reading
+    杭州 · reverse-ties □
+
+    transformation
+    city-names
+    initial
+    change-name
+    reading
+    杭州 · preserve-order □
+
+    transformation
+    city-names
+    initial
+    change-name
+    reading
+    杭州 · reverse-ties □
+
+    transformation
+    city-names
+    initial
+    reuse-effect
+    reading
+    杭州 · preserve-order □
+
+    transformation
+    city-names
+    initial
+    change-effect
+    reading
+    杭州 · preserve-order □
+
+    transformation
+    city-names
+    initial
+    either-name
+    reading
+    杭州 · preserve-order preserve-order □
+
+    transformation
+    city-names
+    initial
+    either-name
+    reading
+    杭州 · preserve-order reverse-ties □
+
+    transformation
+    city-names
+    initial
+    reuse-then-change
+    reading
+    杭州 · preserve-order reverse-ties □
+
+    transformation
+    city-names
+    initial
+    reuse-then-change
+    reading
+    杭州 · preserve-order reverse-twice □
+
+    transformation
+    city-names
+    initial
+    change-then-reuse
+    reading
+    杭州 · preserve-order preserve-order □
+
+    transformation
+    city-names
+    initial
+    change-then-reuse
+    reading
+    杭州 · reverse-ties reverse-ties □
+
+    transformation
+    city-names
+    initial
+    reuse-twice
+    reading
+    杭州 · preserve-order reverse-ties □
+
+    transformation
+    city-names
+    initial
+    reuse-twice
+    reading
+    杭州 · preserve-order reverse-twice □
+
+    transformation
+    city-names
+    initial
+    change-twice
+    reading
+    杭州 · preserve-order preserve-order □
+
+    transformation
+    city-names
+    initial
+    change-twice
+    reading
+    杭州 · reverse-ties reverse-ties □
+
+    transformation
+    city-names
+    initial
+    either-order
+    reading
+    杭州 · preserve-order preserve-order reverse-ties □
+
+    transformation
+    city-names
+    initial
+    either-order
+    reading
+    杭州 · preserve-order preserve-order reverse-twice □
+
+    transformation
+    city-names
+    initial
+    any
+    reading
+    reuse-name · 杭州 · preserve-order □
+
+    transformation
+    city-names
+    initial
+    any
+    reading
+    reuse-name · 杭州 · reverse-ties □
+
+    protocol
+    city-names
+    initial
+    -
+    admission
+    preserve-order preserve-order
+
+    protocol
+    city-names
+    initial
+    -
+    admission
+    preserve-order reverse-ties
+
+    protocol
+    city-names
+    initial
+    -
+    admission
+    preserve-order preserve-order reverse-ties
+
+    protocol
+    city-names
+    initial
+    -
+    admission
+    preserve-order reverse-twice preserve-order
+
+    protocol
+    city-names
+    initial
+    -
+    admission
+    preserve-order reverse-ties reverse-ties preserve-order
+
+    protocol
+    city-names
+    initial
+    -
+    admission
+    preserve-order reverse-ties reverse-ties reverse-ties
+
+    object
+    city-service
+    initial
+    free
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    free
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    reuse-name
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    reuse-name
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    change-name
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    change-name
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    reuse-effect
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    reuse-effect
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    change-effect
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    change-effect
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    reuse-observation
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    reuse-observation
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    change-observation
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    change-observation
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    reuse-context
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    reuse-context
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    change-context
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    change-context
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    one-step
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    one-step
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    either-name
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    either-name
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    reuse-then-change
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    reuse-then-change
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    change-then-reuse
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    change-then-reuse
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    two-steps
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    two-steps
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    reuse-twice
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    reuse-twice
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    change-twice
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    change-twice
+    reading
+    capital
+
+    object
+    city-service
+    initial
+    either-order
+    reading
+    ε
+
+    object
+    city-service
+    initial
+    either-order
+    reading
+    capital
+
+    object
+    city-service
+    reachable
+    free
+    reading
+    ε
+
+    object
+    city-service
+    reachable
+    free
+    reading
+    capital
+
+    transformation
+    city-service
+    initial
+    free
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    free
+    reading
+    苏州 · □ capital
+
+    transformation
+    city-service
+    initial
+    reuse-name
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    reuse-name
+    reading
+    杭州 · preserve-order □
+
+    transformation
+    city-service
+    initial
+    reuse-name
+    reading
+    杭州 · reverse-ties □
+
+    transformation
+    city-service
+    initial
+    change-name
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    change-name
+    reading
+    苏州 · preserve-order □ capital
+
+    transformation
+    city-service
+    initial
+    reuse-effect
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    reuse-effect
+    reading
+    杭州 · preserve-order □
+
+    transformation
+    city-service
+    initial
+    change-effect
+    reading
+    宁波 · preserve-order □
+
+    transformation
+    city-service
+    initial
+    reuse-observation
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    change-observation
+    reading
+    苏州 · □ capital
+
+    transformation
+    city-service
+    initial
+    reuse-context
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    reuse-context
+    reading
+    杭州 · preserve-order □
+
+    transformation
+    city-service
+    initial
+    change-context
+    reading
+    宁波 · preserve-order □
+
+    transformation
+    city-service
+    initial
+    one-step
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    either-name
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    either-name
+    reading
+    苏州 · preserve-order □ capital
+
+    transformation
+    city-service
+    initial
+    reuse-then-change
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    reuse-then-change
+    reading
+    苏州 · preserve-order reverse-twice □ capital
+
+    transformation
+    city-service
+    initial
+    change-then-reuse
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    change-then-reuse
+    reading
+    苏州 · preserve-order □ capital
+
+    transformation
+    city-service
+    initial
+    two-steps
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    two-steps
+    reading
+    苏州 · □ capital
+
+    transformation
+    city-service
+    initial
+    reuse-twice
+    reading
+    杭州 · preserve-order reverse-twice □
+
+    transformation
+    city-service
+    initial
+    reuse-twice
+    reading
+    苏州 · reverse-ties □ capital
+
+    transformation
+    city-service
+    initial
+    change-twice
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    change-twice
+    reading
+    苏州 · preserve-order preserve-order □ capital
+
+    transformation
+    city-service
+    initial
+    either-order
+    reading
+    宁波 · □
+
+    transformation
+    city-service
+    initial
+    either-order
+    reading
+    苏州 · preserve-order reverse-twice □ capital
+
+    transformation
+    city-service
+    initial
+    any
+    reading
+    free · 宁波 · □
+
+    transformation
+    city-service
+    initial
+    any
+    reading
+    change-name · 苏州 · preserve-order □ capital
+
+    protocol
+    city-service
+    initial
+    -
+    admission
+    preserve-order preserve-order
+
+    protocol
+    city-service
+    initial
+    -
+    admission
+    preserve-order reverse-ties
+
+    protocol
+    city-service
+    initial
+    -
+    admission
+    preserve-order reverse-twice
+
+    protocol
+    city-service
+    initial
+    -
+    admission
+    preserve-order preserve-order reverse-ties
+
+    protocol
+    city-service
+    initial
+    -
+    admission
+    preserve-order capital preserve-order
+
+    protocol
+    city-service
+    initial
+    -
+    admission
+    preserve-order reverse-ties reverse-ties preserve-order
+
+    protocol
+    city-service
+    initial
+    -
+    admission
+    preserve-order reverse-ties reverse-ties reverse-ties
+
+    object
+    positive
+    initial
+    free
+    reading
+    ε
+
+    object
+    positive
+    initial
+    reuse-name
+    reading
+    ε
+
+    object
+    positive
+    initial
+    change-name
+    reading
+    ε
+
+    object
+    positive
+    initial
+    reuse-effect
+    reading
+    ε
+
+    object
+    positive
+    initial
+    change-effect
+    reading
+    ε
+
+    object
+    positive
+    initial
+    reuse-observation
+    reading
+    ε
+
+    object
+    positive
+    initial
+    change-observation
+    reading
+    ε
+
+    object
+    positive
+    initial
+    reuse-context
+    reading
+    ε
+
+    object
+    positive
+    initial
+    change-context
+    reading
+    ε
+
+    object
+    positive
+    initial
+    one-step
+    reading
+    ε
+
+    object
+    positive
+    initial
+    either-name
+    reading
+    ε
+
+    object
+    positive
+    initial
+    reuse-then-change
+    reading
+    ε
+
+    object
+    positive
+    initial
+    change-then-reuse
+    reading
+    ε
+
+    object
+    positive
+    initial
+    two-steps
+    reading
+    ε
+
+    object
+    positive
+    initial
+    reuse-twice
+    reading
+    ε
+
+    object
+    positive
+    initial
+    change-twice
+    reading
+    ε
+
+    object
+    positive
+    initial
+    either-order
+    reading
+    ε
+
+    object
+    positive
+    reachable
+    free
+    reading
+    ε
+
+    object
+    positive
+    initial
+    free
+    divides
+    2 ∣ x
+
+    object
+    positive
+    initial
+    free
+    divides
+    3 ∣ x
+
+    object
+    positive
+    initial
+    free
+    divides
+    4 ∣ x
+
+    object
+    positive
+    initial
+    free
+    divides
+    5 ∣ x
+
+    object
+    positive
+    initial
+    free
+    divides
+    8 ∣ x
+
+    object
+    positive
+    initial
+    free
+    divides
+    9 ∣ x
+
+    transformation
+    positive
+    initial
+    reuse-name
+    reading
+    1 · keep-sign □
+
+    transformation
+    positive
+    initial
+    change-name
+    reading
+    1 · keep-sign □
+
+    transformation
+    positive
+    initial
+    either-name
+    reading
+    1 · keep-sign keep-sign □
+
+    transformation
+    positive
+    initial
+    reuse-then-change
+    reading
+    1 · keep-sign magnitude □
+
+    transformation
+    positive
+    initial
+    change-then-reuse
+    reading
+    1 · keep-sign keep-sign □
+
+    transformation
+    positive
+    initial
+    reuse-twice
+    reading
+    1 · keep-sign magnitude □
+
+    transformation
+    positive
+    initial
+    change-twice
+    reading
+    1 · keep-sign keep-sign □
+
+    transformation
+    positive
+    initial
+    either-order
+    reading
+    1 · keep-sign keep-sign magnitude □
+
+    transformation
+    positive
+    initial
+    any
+    reading
+    reuse-name · 1 · keep-sign □
+
+    protocol
+    positive
+    initial
+    -
+    admission
+    keep-sign keep-sign
+
+    protocol
+    positive
+    initial
+    -
+    admission
+    keep-sign magnitude
+
+    protocol
+    positive
+    initial
+    -
+    admission
+    keep-sign keep-sign keep-sign
+
+    protocol
+    positive
+    initial
+    -
+    admission
+    keep-sign keep-sign magnitude
+
+    protocol
+    positive
+    initial
+    -
+    admission
+    keep-sign keep-sign magnitude magnitude
+
+    protocol
+    positive
+    initial
+    -
+    admission
+    keep-sign magnitude keep-sign keep-sign
+
+    object
+    signed
+    initial
+    free
+    reading
+    ε
+
+    object
+    signed
+    initial
+    reuse-name
+    reading
+    ε
+
+    object
+    signed
+    initial
+    change-name
+    reading
+    ε
+
+    object
+    signed
+    initial
+    reuse-effect
+    reading
+    ε
+
+    object
+    signed
+    initial
+    change-effect
+    reading
+    ε
+
+    object
+    signed
+    initial
+    reuse-observation
+    reading
+    ε
+
+    object
+    signed
+    initial
+    change-observation
+    reading
+    ε
+
+    object
+    signed
+    initial
+    reuse-context
+    reading
+    ε
+
+    object
+    signed
+    initial
+    change-context
+    reading
+    ε
+
+    object
+    signed
+    initial
+    one-step
+    reading
+    ε
+
+    object
+    signed
+    initial
+    either-name
+    reading
+    ε
+
+    object
+    signed
+    initial
+    reuse-then-change
+    reading
+    ε
+
+    object
+    signed
+    initial
+    change-then-reuse
+    reading
+    ε
+
+    object
+    signed
+    initial
+    two-steps
+    reading
+    ε
+
+    object
+    signed
+    initial
+    reuse-twice
+    reading
+    ε
+
+    object
+    signed
+    initial
+    change-twice
+    reading
+    ε
+
+    object
+    signed
+    initial
+    either-order
+    reading
+    ε
+
+    object
+    signed
+    reachable
+    free
+    reading
+    ε
+
+    transformation
+    signed
+    initial
+    free
+    reading
+    1 · □
+
+    transformation
+    signed
+    initial
+    free
+    reading
+    1 · negate □
+
+    transformation
+    signed
+    initial
+    reuse-name
+    reading
+    1 · □
+
+    transformation
+    signed
+    initial
+    reuse-name
+    reading
+    1 · keep-sign □
+
+    transformation
+    signed
+    initial
+    change-name
+    reading
+    1 · keep-sign □
+
+    transformation
+    signed
+    initial
+    reuse-effect
+    reading
+    1 · □
+
+    transformation
+    signed
+    initial
+    reuse-effect
+    reading
+    1 · keep-sign □
+
+    transformation
+    signed
+    initial
+    change-effect
+    reading
+    1 · keep-sign □
+
+    transformation
+    signed
+    initial
+    reuse-observation
+    reading
+    1 · □
+
+    transformation
+    signed
+    initial
+    change-observation
+    reading
+    1 · negate □
+
+    transformation
+    signed
+    initial
+    reuse-context
+    reading
+    1 · □
+
+    transformation
+    signed
+    initial
+    reuse-context
+    reading
+    1 · keep-sign □
+
+    transformation
+    signed
+    initial
+    change-context
+    reading
+    1 · keep-sign □
+
+    transformation
+    signed
+    initial
+    one-step
+    reading
+    1 · □
+
+    transformation
+    signed
+    initial
+    either-name
+    reading
+    1 · keep-sign magnitude □
+
+    transformation
+    signed
+    initial
+    reuse-then-change
+    reading
+    1 · keep-sign magnitude □
+
+    transformation
+    signed
+    initial
+    change-then-reuse
+    reading
+    1 · keep-sign □ negate
+
+    transformation
+    signed
+    initial
+    two-steps
+    reading
+    1 · □
+
+    transformation
+    signed
+    initial
+    two-steps
+    reading
+    1 · negate □
+
+    transformation
+    signed
+    initial
+    reuse-twice
+    reading
+    1 · keep-sign □ negate
+
+    transformation
+    signed
+    initial
+    change-twice
+    reading
+    1 · keep-sign keep-sign □
+
+    transformation
+    signed
+    initial
+    either-order
+    reading
+    1 · keep-sign keep-sign magnitude □
+
+    transformation
+    signed
+    initial
+    any
+    reading
+    change-name · 1 · keep-sign □
+
+    protocol
+    signed
+    initial
+    -
+    admission
+    keep-sign keep-sign
+
+    protocol
+    signed
+    initial
+    -
+    admission
+    keep-sign magnitude
+
+    protocol
+    signed
+    initial
+    -
+    admission
+    keep-sign keep-sign magnitude
+
+    protocol
+    signed
+    initial
+    -
+    admission
+    keep-sign negate keep-sign
+
+    protocol
+    signed
+    initial
+    -
+    admission
+    keep-sign magnitude magnitude keep-sign
+
+    protocol
+    signed
+    initial
+    -
+    admission
+    keep-sign magnitude magnitude magnitude
+
+    object
+    sign-pair
+    initial
+    free
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    reuse-name
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    change-name
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    reuse-effect
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    change-effect
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    reuse-observation
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    change-observation
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    reuse-context
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    change-context
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    one-step
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    either-name
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    reuse-then-change
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    change-then-reuse
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    two-steps
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    reuse-twice
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    change-twice
+    reading
+    ε
+
+    object
+    sign-pair
+    initial
+    either-order
+    reading
+    ε
+
+    object
+    sign-pair
+    reachable
+    free
+    reading
+    ε
+
+    transformation
+    sign-pair
+    initial
+    free
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    reuse-name
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    change-name
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    reuse-effect
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    change-effect
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    reuse-observation
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    change-observation
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    reuse-context
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    change-context
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    one-step
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    either-name
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    reuse-then-change
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    change-then-reuse
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    two-steps
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    reuse-twice
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    change-twice
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    either-order
+    reading
+    1 · □
+
+    transformation
+    sign-pair
+    initial
+    any
+    reading
+    free · 1 · □
+
+    protocol
+    sign-pair
+    initial
+    -
+    admission
+    keep-sign keep-sign
+
+    protocol
+    sign-pair
+    initial
+    -
+    admission
+    keep-sign negate
+
+    protocol
+    sign-pair
+    initial
+    -
+    admission
+    keep-sign keep-sign keep-sign
+
+    protocol
+    sign-pair
+    initial
+    -
+    admission
+    keep-sign keep-sign negate
+
+    protocol
+    sign-pair
+    initial
+    -
+    admission
+    keep-sign keep-sign negate negate
+
+    protocol
+    sign-pair
+    initial
+    -
+    admission
+    keep-sign negate keep-sign keep-sign
+
+    object
+    indications
+    initial
+    free
+    reading
+    ε
+
+    object
+    indications
+    initial
+    reuse-name
+    reading
+    ε
+
+    object
+    indications
+    initial
+    change-name
+    reading
+    ε
+
+    object
+    indications
+    initial
+    reuse-effect
+    reading
+    ε
+
+    object
+    indications
+    initial
+    change-effect
+    reading
+    ε
+
+    object
+    indications
+    initial
+    reuse-observation
+    reading
+    ε
+
+    object
+    indications
+    initial
+    change-observation
+    reading
+    ε
+
+    object
+    indications
+    initial
+    reuse-context
+    reading
+    ε
+
+    object
+    indications
+    initial
+    change-context
+    reading
+    ε
+
+    object
+    indications
+    initial
+    one-step
+    reading
+    ε
+
+    object
+    indications
+    initial
+    either-name
+    reading
+    ε
+
+    object
+    indications
+    initial
+    reuse-then-change
+    reading
+    ε
+
+    object
+    indications
+    initial
+    change-then-reuse
+    reading
+    ε
+
+    object
+    indications
+    initial
+    two-steps
+    reading
+    ε
+
+    object
+    indications
+    initial
+    reuse-twice
+    reading
+    ε
+
+    object
+    indications
+    initial
+    change-twice
+    reading
+    ε
+
+    object
+    indications
+    initial
+    either-order
+    reading
+    ε
+
+    object
+    indications
+    reachable
+    free
+    reading
+    ε
+
+    transformation
+    indications
+    initial
+    reuse-name
+    reading
+    10 · read-b □
+
+    transformation
+    indications
+    initial
+    reuse-name
+    reading
+    10 · repeat-b □
+
+    transformation
+    indications
+    initial
+    change-name
+    reading
+    10 · read-b □
+
+    transformation
+    indications
+    initial
+    change-name
+    reading
+    10 · repeat-b □
+
+    transformation
+    indications
+    initial
+    either-name
+    reading
+    10 · read-b read-b □
+
+    transformation
+    indications
+    initial
+    either-name
+    reading
+    10 · read-b repeat-b □
+
+    transformation
+    indications
+    initial
+    reuse-then-change
+    reading
+    10 · read-b repeat-b □
+
+    transformation
+    indications
+    initial
+    reuse-then-change
+    reading
+    10 · read-b opposite-c □
+
+    transformation
+    indications
+    initial
+    change-then-reuse
+    reading
+    10 · read-b read-b □
+
+    transformation
+    indications
+    initial
+    change-then-reuse
+    reading
+    10 · repeat-b repeat-b □
+
+    transformation
+    indications
+    initial
+    reuse-twice
+    reading
+    10 · read-b repeat-b □
+
+    transformation
+    indications
+    initial
+    reuse-twice
+    reading
+    10 · read-b opposite-c □
+
+    transformation
+    indications
+    initial
+    change-twice
+    reading
+    10 · read-b read-b □
+
+    transformation
+    indications
+    initial
+    change-twice
+    reading
+    10 · repeat-b repeat-b □
+
+    transformation
+    indications
+    initial
+    either-order
+    reading
+    10 · read-b read-b repeat-b □
+
+    transformation
+    indications
+    initial
+    either-order
+    reading
+    10 · read-b read-b opposite-c □
+
+    transformation
+    indications
+    initial
+    any
+    reading
+    reuse-name · 10 · read-b □
+
+    transformation
+    indications
+    initial
+    any
+    reading
+    reuse-name · 10 · repeat-b □
+
+    protocol
+    indications
+    initial
+    -
+    admission
+    read-b read-b
+
+    protocol
+    indications
+    initial
+    -
+    admission
+    read-b repeat-b
+
+    protocol
+    indications
+    initial
+    -
+    admission
+    read-b read-b read-b
+
+    protocol
+    indications
+    initial
+    -
+    admission
+    read-b read-b repeat-b
+
+    protocol
+    indications
+    initial
+    -
+    admission
+    read-b read-b repeat-b repeat-b
+
+    protocol
+    indications
+    initial
+    -
+    admission
+    read-b repeat-b read-b read-b
+
+    object
+    valuations
+    initial
+    free
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    reuse-name
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    change-name
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    reuse-effect
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    change-effect
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    reuse-observation
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    change-observation
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    reuse-context
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    change-context
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    one-step
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    either-name
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    reuse-then-change
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    change-then-reuse
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    two-steps
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    reuse-twice
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    change-twice
+    reading
+    ε
+
+    object
+    valuations
+    initial
+    either-order
+    reading
+    ε
+
+    object
+    valuations
+    reachable
+    free
+    reading
+    ε
+
+    object
+    valuations
+    reachable
+    free
+    reading
+    opposite-c
+
+    transformation
+    valuations
+    initial
+    free
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    free
+    reading
+    10 · □ opposite-c
+
+    transformation
+    valuations
+    initial
+    reuse-name
+    reading
+    10 · read-b □
+
+    transformation
+    valuations
+    initial
+    reuse-name
+    reading
+    10 · repeat-b □
+
+    transformation
+    valuations
+    initial
+    reuse-name
+    reading
+    10 · opposite-c □
+
+    transformation
+    valuations
+    initial
+    change-name
+    reading
+    10 · read-b □
+
+    transformation
+    valuations
+    initial
+    change-name
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    reuse-effect
+    reading
+    10 · read-b □
+
+    transformation
+    valuations
+    initial
+    reuse-effect
+    reading
+    10 · opposite-c □
+
+    transformation
+    valuations
+    initial
+    change-effect
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    reuse-observation
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    reuse-observation
+    reading
+    10 · □ opposite-c
+
+    transformation
+    valuations
+    initial
+    reuse-context
+    reading
+    10 · read-b □
+
+    transformation
+    valuations
+    initial
+    reuse-context
+    reading
+    10 · opposite-c □
+
+    transformation
+    valuations
+    initial
+    change-context
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    either-name
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    either-name
+    reading
+    10 · read-b □ opposite-c
+
+    transformation
+    valuations
+    initial
+    reuse-then-change
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    reuse-then-change
+    reading
+    10 · read-b repeat-b □ opposite-c
+
+    transformation
+    valuations
+    initial
+    change-then-reuse
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    change-then-reuse
+    reading
+    10 · read-b □ opposite-c
+
+    transformation
+    valuations
+    initial
+    two-steps
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    two-steps
+    reading
+    10 · □ opposite-c
+
+    transformation
+    valuations
+    initial
+    reuse-twice
+    reading
+    10 · read-b □ repeat-b
+
+    transformation
+    valuations
+    initial
+    reuse-twice
+    reading
+    10 · read-b □ opposite-c
+
+    transformation
+    valuations
+    initial
+    change-twice
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    change-twice
+    reading
+    10 · read-b read-b □ opposite-c
+
+    transformation
+    valuations
+    initial
+    either-order
+    reading
+    10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    either-order
+    reading
+    10 · read-b repeat-b □ opposite-c
+
+    transformation
+    valuations
+    initial
+    any
+    reading
+    free · 10 · copy-b-to-c □
+
+    transformation
+    valuations
+    initial
+    any
+    reading
+    change-name · 10 · read-b □ opposite-c
+
+    protocol
+    valuations
+    initial
+    -
+    admission
+    read-b read-b
+
+    protocol
+    valuations
+    initial
+    -
+    admission
+    read-b repeat-b
+
+    protocol
+    valuations
+    initial
+    -
+    admission
+    read-b read-b repeat-b
+
+    protocol
+    valuations
+    initial
+    -
+    admission
+    read-b opposite-c read-b
+
+    protocol
+    valuations
+    initial
+    -
+    admission
+    read-b repeat-b repeat-b read-b
+
+    protocol
+    valuations
+    initial
+    -
+    admission
+    read-b repeat-b repeat-b repeat-b
+}

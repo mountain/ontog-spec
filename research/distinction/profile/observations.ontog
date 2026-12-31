@@ -1,0 +1,58 @@
+# All rows bind one unknown. Each probe starts a fresh run.
+distinction.schema {
+    {relation:experiments}｜{relation:costs}
+
+    experiments.relation
+    costs.relation
+}
+
+experiments.relation {
+    {kind:unknown}｜{scope:within}｜{input:from}｜{protocol:under}｜{observation:read}
+
+    object
+    all
+    initial
+    each
+    reading
+
+    object
+    all
+    reachable
+    free
+    reading
+
+    object
+    positive
+    initial
+    free
+    divides
+
+    transformation
+    all
+    initial
+    each
+    reading
+
+    # The experimenter may also choose the surrounding protocol.
+    transformation
+    all
+    initial
+    any
+    reading
+
+    protocol
+    all
+    initial
+    unknown
+    admission
+}
+
+costs.relation {
+    {strategy:name}｜{quantity:minimize}
+
+    fixed
+    count
+
+    adaptive
+    worst-depth
+}

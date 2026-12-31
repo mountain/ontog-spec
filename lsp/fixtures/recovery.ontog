@@ -1,0 +1,21 @@
+}
+not a declaration
+Invalid.Name {
+    {x:left}
+}
+
+empty.relation {
+    # no header
+}
+
+record.relation {
+    {text:same}｜{text:same}
+
+    one field only
+}
+
+record.relation {
+    {text:next}
+
+    trailing declaration
+}

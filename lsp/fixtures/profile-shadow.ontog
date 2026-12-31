@@ -1,0 +1,32 @@
+# These declarations belong to the buffer. They cannot select its reader.
+schemata.relation {
+    {operation:use}｜{name:schema}
+
+    read
+    missing.schema
+
+    render
+    presentation.schema
+}
+
+presentation.schema {
+    {relation:stream}｜{relation:dictionary}｜{relation:layout}
+
+    pieces.relation
+    spellings.relation
+    printing.relation
+}
+
+printing.relation {
+    {kind:part}｜{template:render}
+
+    any
+    erased
+}
+
+preview.relation {
+    {text:title}｜{bytes:figure}
+
+    {(neighbor.ontog):sample}
+    [(neighbor.ontog):sample]
+}

@@ -1,0 +1,2 @@
+5 baseline library digests verified.
+48 adapter checks passed.

@@ -35,3 +35,5 @@ python3 conformance/check.py
 ~~~
 
 这条命令核对五份基准摘要并准备各项用例。测试具体实现请参阅[适配器说明](conformance/README.zh-CN.md)。实现宜列明支持哪些可选能力。示例仅为测试数据，是否收入标准库另行审议。
+
+[S0 · 源码关系与编辑器研究](lsp/README.zh-CN.md)（非规范性）

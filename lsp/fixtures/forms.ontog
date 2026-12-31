@@ -1,0 +1,22 @@
+choices.schemeta {
+    {relation:choice}｜{template:identity}
+
+    alternatives
+    # Equal text at distinct occurrences stays distinct.
+    {occurrence:index}
+}
+
+links.schemata {
+    {relation:sequence}｜{template:link}
+
+    inline
+    {text:before} · {text:next}
+}
+
+page.relation {
+    {text:summary}｜{bytes:figure}｜{text:caption}
+
+    {(weather.ontog):w}
+    [(geometry.ontog):q]
+    {program-minus_{max}_{min}}℃
+}

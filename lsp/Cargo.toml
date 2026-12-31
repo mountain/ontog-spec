@@ -1,0 +1,9 @@
+[package]
+name = "ontog-s0"
+version = "0.0.2-alpha.1"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "Lossless, non-executing source relations for OntoG editor tools"
+
+[workspace]

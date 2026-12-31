@@ -1,0 +1,2 @@
+# Endings, indentation and incomplete final lines are test input.
+*.ontog -text -whitespace

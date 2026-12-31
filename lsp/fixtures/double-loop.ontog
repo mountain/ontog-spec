@@ -1,0 +1,46 @@
+# The controller can return to the initial configuration without input.
+flow.schemeta {
+    {relation:entry}｜{reading:mode}
+
+    pictures.relation
+    once
+}
+
+pictures.relation {
+    {port:from}｜{port:to}
+
+    [geometry:svg]
+    [_put:stdout]
+
+    [geometry:svg]
+    [_put:stdout]
+}
+
+transitions.relation {
+    {state:from}｜{action:apply}｜{event:on}｜{state:to}
+
+    present
+    resolve
+    ready
+    publish
+
+    publish
+    verbatim
+    done
+    stop
+
+    publish
+    verbatim
+    more
+    again
+
+    again
+    verbatim
+    more
+    again
+
+    again
+    verbatim
+    done
+    present
+}

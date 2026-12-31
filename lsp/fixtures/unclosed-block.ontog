@@ -1,0 +1,6 @@
+bulletin.article {
+    {template:zh}｜{template:en}
+
+    杭州今日晴。
+    # The second line exists. The closing brace does not.
+    Clear skies in Hangzhou today.

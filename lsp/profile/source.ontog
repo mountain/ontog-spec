@@ -1,0 +1,153 @@
+# A catalog names two individual schemas. The source being viewed
+# cannot replace this catalog or select an executable.
+schemata.relation {
+    {operation:use}｜{name:schema}
+
+    read
+    source.schema
+
+    render
+    presentation.schema
+}
+
+source.schema {
+    {state:start}｜{relation:steps}｜{relation:pairs}｜{relation:columns}｜{text:comment}｜{text:role}｜{text:divider}
+
+    outside
+    lines.relation
+    pairs.relation
+    columns.relation
+    #
+    :
+    ｜
+}
+
+# Rows are ordered. 'any' matches a remaining case. 'same' keeps the state.
+# A comment does not cut a record. Empty lines do.
+lines.relation {
+    {state:from}｜{event:on}｜{action:apply}｜{state:to}
+
+    any
+    comment
+    note
+    same
+
+    outside
+    blank
+    skip
+    same
+
+    outside
+    import
+    include
+    same
+
+    outside
+    open
+    enter
+    heading
+
+    outside
+    any
+    fragment
+    same
+
+    any
+    close
+    leave
+    outside
+
+    heading
+    blank
+    skip
+    same
+
+    heading
+    any
+    header
+    headed
+
+    headed
+    blank
+    skip
+    ready
+
+    headed
+    any
+    missing-gap
+    record
+
+    ready
+    blank
+    skip
+    same
+
+    ready
+    any
+    begin
+    record
+
+    record
+    blank
+    skip
+    ready
+
+    record
+    any
+    extend
+    same
+}
+
+# ASCII delimiters, as decimal byte values. A bare closing brace in a
+# definition may be mathematical data when indented more than its opening.
+pairs.relation {
+    {form:form}｜{byte:open}｜{byte:close}
+
+    text
+    123
+    125
+
+    bytes
+    91
+    93
+}
+
+# Only interpret expression candidates in designated columns.
+# A brace in a Metamath symbol sequence remains a literal.
+columns.relation {
+    {kind:column}｜{reading:as}
+
+    template
+    expression
+
+    port
+    expression
+
+    text
+    expression
+
+    bytes
+    expression
+
+    relation
+    reference
+
+    any
+    literal
+}
+
+presentation.schema {
+    {relation:stream}｜{relation:dictionary}｜{relation:layout}
+
+    pieces.relation
+    spellings.relation
+    printing.relation
+}
+
+# One rendering per piece. An earlier, more specific row can override it.
+printing.relation {
+    {kind:part}｜{template:render}
+
+    any
+    {text:value}
+}

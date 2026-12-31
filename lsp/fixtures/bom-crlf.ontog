@@ -1,0 +1,8 @@
+﻿# An indented definition and a tab margin.
+	salutation.article {
+	    {template:zh}｜{template:en}
+
+	    你好，{city:c}。
+	    # A comment inside the same record.
+	    Hello, {city:c}.
+	}

@@ -1,0 +1,3 @@
+repository=127 profile=1 fixture=15 generated=46
+189 exact round trips, 2178988 source bytes, 33789632 archive bytes.
+No stdin consumed. Import open/access monitor: passed

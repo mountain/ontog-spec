@@ -1,0 +1,15 @@
+{neighbor.ontog}
+
+flow.schemeta {
+    {relation:entry}｜{reading:mode}
+
+    echo.relation
+    chunks
+}
+
+echo.relation {
+    {port:from}｜{port:to}
+
+    [_get:stdin]
+    [_put:stdout]
+}

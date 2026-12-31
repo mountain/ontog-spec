@@ -35,3 +35,5 @@ python3 conformance/check.py
 ~~~
 
 This checks five baseline library digests and prepares the cases. To test an implementation, follow the [adapter instructions](conformance/README.md). Implementations should state which optional features they support. The examples are test data. Admission to the standard library is a separate editorial decision.
+
+[S0 · Static source relations and editor research](lsp/README.md) (non-normative)

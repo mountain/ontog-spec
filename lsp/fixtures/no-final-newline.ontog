@@ -1,0 +1,5 @@
+place.article {
+    {template:zh}
+
+    {provence:p}{{p}-city:c}{{c}-district:d}
+}

@@ -1,0 +1,24 @@
+# Hashes, closing braces and escapes are line-sensitive.
+literals.relation {
+    {text:item}
+
+    #
+    # A whole-line comment.
+    #	A tab also starts a comment.
+
+    #123
+
+    \# heading
+
+    \\# heading
+
+    /199#
+
+    }
+
+    \}
+
+    \\}
+
+    <svg><path stroke="#678" d="M0,0 L1,1"/></svg>
+}
